@@ -1,0 +1,1448 @@
+{
+  "id": "histoire-moines-eglises-villes",
+  "category": "histoire",
+  "subject": "Histoire",
+  "title": "Moines, églises et villes",
+  "subtitle": "XIe–XIIIe siècles",
+  "emoji": "⛪",
+  "color": "#d6885b",
+  "due": "2026-12-08",
+  "source": "Fiches CM1 « La vie quotidienne au Moyen-Âge XIe-XIIIe siècles » (activités n°4, 5 et 6)",
+  "schema": {
+    "asset": "lessons/assets/ville.svg",
+    "on": "sur le dessin"
+  },
+  "summary": [
+    "Au Moyen Âge, dans les monastères et les abbayes, vivent des moines. Ils consacrent leur vie à Dieu, à l'écart des autres hommes. L'abbaye de Cluny, en France, a été fondée du Xe au XIIe siècle.",
+    "Il y a deux grands styles d'architecture. L'art roman se développe du XIe au XIIe siècle. L'art gothique vient un peu plus tard, du XIIe au XIVe siècle. On les trouve dans les églises, les abbayes, les monastères et les cathédrales.",
+    "L'abbaye de Cluny est de style roman. La cathédrale Notre-Dame de Paris est de style gothique. Elle a été construite entre le XIIe et le XIVe siècle, au nord de la France.",
+    "Une église romane a des murs épais, de petites fenêtres, des arcs arrondis et des voûtes en pierre. Une église gothique est très haute, avec de grandes fenêtres, des vitraux, des arcs brisés et des arcs-boutants.",
+    "Dans les villes, l'Église est présente aussi. Elle joue un rôle important auprès des habitants : elle aide les pauvres, elle soigne les malades et elle enseigne.",
+    "Aux XIe, XIIe et XIIIe siècles, les villes se développent. Elles sont très animées, avec leurs marchés. Le commerce est la principale activité : on y trouve beaucoup de marchands et d'artisans.",
+    "La phrase à retenir : au Moyen Âge, les églises montrent l'importance de la religion, et les villes grandissent grâce aux marchés."
+  ],
+  "notions": [
+    {
+      "id": "moine",
+      "term": "moine",
+      "nom": "le moine",
+      "def": "homme qui consacre sa vie à Dieu, à l'écart des autres hommes",
+      "group": "mots",
+      "emoji": "🕯️",
+      "indice": "Il prie, il lit et il copie des livres dans un grand silence."
+    },
+    {
+      "id": "abbaye",
+      "term": "abbaye",
+      "nom": "l'abbaye",
+      "def": "grand monastère où vivent des moines",
+      "group": "mots",
+      "emoji": "📿",
+      "indice": "Elle a une grande église et un cloître. Cluny en est une très célèbre."
+    },
+    {
+      "id": "cluny",
+      "term": "abbaye de Cluny",
+      "nom": "l'abbaye de Cluny",
+      "def": "abbaye romane de France, fondée du Xe au XIIe siècle",
+      "emoji": "🏛️",
+      "noAuto": true
+    },
+    {
+      "id": "siecles",
+      "term": "siècles des styles",
+      "nom": "les siècles des styles",
+      "def": "roman : XIe et XIIe siècles ; gothique : XIIe au XIVe siècle ; villes : XIe au XIIIe siècle",
+      "emoji": "⏳",
+      "noAuto": true
+    },
+    {
+      "id": "art-roman",
+      "term": "art roman",
+      "nom": "l'art roman",
+      "def": "style d'église aux murs épais, aux petites fenêtres et aux arcs arrondis",
+      "group": "mots",
+      "emoji": "🧱",
+      "indice": "L'église paraît lourde et solide, et il y fait presque sombre."
+    },
+    {
+      "id": "art-gothique",
+      "term": "art gothique",
+      "nom": "l'art gothique",
+      "def": "style d'église très haute, aux arcs brisés et aux grands vitraux",
+      "group": "mots",
+      "emoji": "🪟",
+      "indice": "L'église monte vers le ciel et la lumière entre en couleurs."
+    },
+    {
+      "id": "signes-roman",
+      "term": "signes de l'église romane",
+      "nom": "les signes de l'église romane",
+      "def": "murs épais, petites fenêtres, arcs arrondis, voûtes en pierre, aspect simple et puissant",
+      "emoji": "🧱",
+      "noAuto": true
+    },
+    {
+      "id": "signes-gothique",
+      "term": "signes de l'église gothique",
+      "nom": "les signes de l'église gothique",
+      "def": "grande hauteur, grandes fenêtres et vitraux, arcs brisés, voûtes légères, arcs-boutants",
+      "emoji": "🪟",
+      "noAuto": true
+    },
+    {
+      "id": "role-eglise",
+      "term": "rôle de l'Église",
+      "nom": "le rôle de l'Église",
+      "def": "aider les pauvres, soigner les malades et enseigner",
+      "emoji": "🤝",
+      "noAuto": true
+    },
+    {
+      "id": "notre-dame",
+      "term": "Notre-Dame de Paris",
+      "nom": "Notre-Dame de Paris",
+      "def": "cathédrale gothique du nord de la France, construite du XIIe au XIVe siècle",
+      "emoji": "⛪",
+      "noAuto": true
+    },
+    {
+      "id": "cathedrale",
+      "term": "cathédrale",
+      "nom": "la cathédrale",
+      "def": "grande église de l'évêque, au cœur d'une ville",
+      "group": "mots",
+      "emoji": "⛪",
+      "indice": "C'est la plus grande église de la ville. Notre-Dame de Paris en est une."
+    },
+    {
+      "id": "ville-commerce",
+      "term": "villes et commerce",
+      "nom": "les villes et le commerce",
+      "def": "des villes animées par les marchés, où l'on trouve des marchands et des artisans",
+      "emoji": "🛒",
+      "noAuto": true
+    },
+    {
+      "id": "marchand",
+      "term": "marchand",
+      "nom": "le marchand",
+      "def": "personne qui achète et qui vend des produits",
+      "group": "mots",
+      "emoji": "🧺",
+      "indice": "Il installe son étal au marché pour vendre du tissu, du grain ou des épices."
+    },
+    {
+      "id": "artisan",
+      "term": "artisan",
+      "nom": "l'artisan",
+      "def": "personne qui fabrique des objets avec ses mains",
+      "group": "mots",
+      "emoji": "🔨",
+      "indice": "Le forgeron, le tisserand ou le potier font ce métier."
+    },
+    {
+      "id": "eglise",
+      "term": "église",
+      "nom": "l'église",
+      "def": "bâtiment où les habitants se réunissent pour prier",
+      "group": "ville",
+      "zone": "eglise",
+      "emoji": "⛪",
+      "indice": "Quand les cloches sonnent, les habitants s'y rendent pour la messe."
+    },
+    {
+      "id": "chateau",
+      "term": "château",
+      "nom": "le château",
+      "def": "demeure fortifiée du seigneur, qui domine la ville",
+      "group": "ville",
+      "zone": "chateau",
+      "emoji": "🏰",
+      "indice": "Un seigneur puissant y vit avec ses soldats et surveille les habitants."
+    },
+    {
+      "id": "moulin",
+      "term": "moulin à eau",
+      "nom": "le moulin à eau",
+      "def": "bâtiment où une grande roue, poussée par la rivière, écrase le grain",
+      "group": "ville",
+      "zone": "moulin",
+      "emoji": "⚙️",
+      "indice": "Au bord de la rivière, une roue tourne toute seule pour fabriquer la farine."
+    },
+    {
+      "id": "remparts",
+      "term": "remparts",
+      "nom": "les remparts",
+      "def": "hauts murs de pierre qui entourent la ville",
+      "group": "ville",
+      "zone": "remparts",
+      "emoji": "🧱",
+      "indice": "Pour attaquer la ville, l'ennemi doit d'abord franchir ces murs."
+    },
+    {
+      "id": "rues",
+      "term": "rues",
+      "nom": "les rues",
+      "def": "chemins entre les maisons, où l'on circule",
+      "group": "ville",
+      "zone": "rues",
+      "emoji": "🛤️",
+      "indice": "Les charrettes et les habitants y passent pour aller d'une maison à l'autre."
+    },
+    {
+      "id": "maisons",
+      "term": "maisons",
+      "nom": "les maisons",
+      "def": "bâtiments où habitent les familles de la ville",
+      "group": "ville",
+      "zone": "maisons",
+      "emoji": "🏠",
+      "indice": "Les familles y dorment, serrées les unes contre les autres."
+    },
+    {
+      "id": "marche",
+      "term": "place du marché",
+      "nom": "la place du marché",
+      "def": "grande place de la ville où l'on vend et où l'on achète",
+      "group": "ville",
+      "zone": "marche",
+      "emoji": "🛒",
+      "indice": "Chaque semaine, des étals y sont installés et la foule vient faire ses achats."
+    },
+    {
+      "id": "porte",
+      "term": "porte de la ville",
+      "nom": "la porte de la ville",
+      "def": "grande entrée de la ville, dans les remparts",
+      "group": "ville",
+      "zone": "porte",
+      "emoji": "🚪",
+      "indice": "Le soir, les gardes la ferment pour protéger les habitants."
+    },
+    {
+      "id": "tour",
+      "term": "tour de garde",
+      "nom": "la tour de garde",
+      "def": "tour des remparts d'où les gardes surveillent",
+      "group": "ville",
+      "zone": "tour",
+      "emoji": "🗼",
+      "indice": "Un soldat y monte pour guetter si un ennemi approche."
+    }
+  ],
+  "groups": {
+    "ville": {
+      "label": "un endroit de la ville médiévale",
+      "hint": "Trois réponses sont dans la ville. Cherche l'autre.",
+      "outsiders": [
+        "abbaye"
+      ]
+    }
+  },
+  "items": [
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "moine",
+        "abbaye"
+      ],
+      "q": "Qui vit dans les monastères et les abbayes ?",
+      "choices": [
+        "Des moines",
+        "Des chevaliers",
+        "Des marchands",
+        "Des paysans"
+      ],
+      "hint": "Ils prient beaucoup.",
+      "explain": "Les moines vivent dans les monastères et les abbayes."
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "moine"
+      ],
+      "q": "Pourquoi les moines vivent-ils à l'écart des autres hommes ?",
+      "choices": [
+        "Ils consacrent leur vie à Dieu",
+        "Ils ont peur de la guerre",
+        "Ils sont punis par le roi",
+        "Ils n'aiment pas les villes"
+      ],
+      "hint": "Pense à ce qui compte le plus pour eux.",
+      "explain": "Les moines consacrent leur vie à Dieu, à l'écart des autres hommes.",
+      "review": true
+    },
+    {
+      "type": "vf",
+      "diff": 1,
+      "notions": [
+        "moine",
+        "abbaye"
+      ],
+      "q": "Les moines vivent dans les châteaux forts.",
+      "answer": false,
+      "explain": "Ils vivent dans les monastères et les abbayes."
+    },
+    {
+      "type": "vf",
+      "diff": 1,
+      "notions": [
+        "moine"
+      ],
+      "q": "Les moines consacrent leur vie à Dieu.",
+      "answer": true,
+      "explain": "Oui, ils vivent à l'écart des autres hommes.",
+      "review": true
+    },
+    {
+      "type": "qcm",
+      "diff": 3,
+      "notions": [
+        "abbaye",
+        "moine"
+      ],
+      "q": "Lequel n'est PAS un lieu où vivent des moines ?",
+      "choices": [
+        "Le château fort",
+        "Le monastère",
+        "L'abbaye",
+        "L'abbaye de Cluny"
+      ],
+      "hint": "Un seul est la demeure d'un seigneur.",
+      "explain": "Le château est la demeure du seigneur. Les moines vivent dans les monastères et les abbayes."
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "cluny"
+      ],
+      "q": "Où se trouve l'abbaye de Cluny ?",
+      "choices": [
+        "En France",
+        "En Espagne",
+        "En Angleterre",
+        "En Italie"
+      ],
+      "hint": "C'est dans notre pays.",
+      "explain": "Cluny se situe en France."
+    },
+    {
+      "type": "qcm",
+      "diff": 3,
+      "notions": [
+        "cluny",
+        "siecles"
+      ],
+      "q": "À quels siècles l'abbaye de Cluny a-t-elle été fondée ?",
+      "choices": [
+        "Du Xe au XIIe siècle",
+        "Au Ve siècle",
+        "Du IXe au Xe siècle",
+        "Au XVe siècle"
+      ],
+      "hint": "C'est en plein Moyen Âge.",
+      "explain": "Cluny a été fondée du Xe au XIIe siècle."
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "cluny",
+        "art-roman"
+      ],
+      "q": "L'abbaye de Cluny est de quel style ?",
+      "choices": [
+        "L'art roman",
+        "L'art gothique",
+        "L'art moderne",
+        "L'art égyptien"
+      ],
+      "hint": "C'est le plus ancien des deux grands styles du Moyen Âge.",
+      "explain": "L'abbaye de Cluny est de style roman."
+    },
+    {
+      "type": "placer",
+      "layout": "relie",
+      "diff": 3,
+      "notions": [
+        "siecles",
+        "art-roman",
+        "art-gothique",
+        "ville-commerce"
+      ],
+      "q": "Relie chaque mot à ses siècles.",
+      "targets": [
+        {
+          "id": "a",
+          "label": "Du XIe au XIIe siècle"
+        },
+        {
+          "id": "b",
+          "label": "Du XIIe au XIVe siècle"
+        },
+        {
+          "id": "c",
+          "label": "Du XIe au XIIIe siècle"
+        }
+      ],
+      "tokens": [
+        {
+          "text": "L'art roman",
+          "target": "a"
+        },
+        {
+          "text": "L'art gothique",
+          "target": "b"
+        },
+        {
+          "text": "Les villes grandissent",
+          "target": "c"
+        }
+      ],
+      "explain": "Roman : XIe et XIIe. Gothique : XIIe au XIVe. Villes : XIe au XIIIe.",
+      "review": true
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "art-roman",
+        "art-gothique",
+        "siecles"
+      ],
+      "q": "Quel style d'église est le plus ancien ?",
+      "choices": [
+        "L'art roman",
+        "L'art gothique",
+        "Les deux en même temps",
+        "Aucun des deux"
+      ],
+      "hint": "Compare les siècles : XIe d'un côté, XIIe de l'autre.",
+      "explain": "L'art roman vient d'abord. L'art gothique arrive un peu plus tard."
+    },
+    {
+      "type": "qcm",
+      "diff": 3,
+      "notions": [
+        "notre-dame",
+        "siecles"
+      ],
+      "q": "Quand a été construite la cathédrale Notre-Dame de Paris ?",
+      "choices": [
+        "Entre le XIIe et le XIVe siècle",
+        "Au Ve siècle",
+        "Au XIIIe siècle seulement",
+        "Au XVe siècle"
+      ],
+      "hint": "Elle a mis très longtemps à être construite : de 1163 à 1345.",
+      "explain": "Notre-Dame a été construite entre 1163 et 1345, donc entre le XIIe et le XIVe siècle."
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "notre-dame"
+      ],
+      "q": "Où se situe la cathédrale Notre-Dame de Paris ?",
+      "choices": [
+        "Au nord de la France",
+        "Au sud de la France",
+        "En Italie",
+        "En Espagne"
+      ],
+      "hint": "Regarde la carte : Paris est en haut.",
+      "explain": "Notre-Dame de Paris est au nord de la France."
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "notre-dame",
+        "art-gothique"
+      ],
+      "q": "Notre-Dame de Paris est de quel style ?",
+      "choices": [
+        "L'art gothique",
+        "L'art roman",
+        "L'art moderne",
+        "L'art grec"
+      ],
+      "hint": "C'est une cathédrale très haute, pleine de vitraux.",
+      "explain": "Notre-Dame de Paris est de style gothique."
+    },
+    {
+      "type": "vf",
+      "diff": 2,
+      "notions": [
+        "art-roman",
+        "siecles"
+      ],
+      "q": "L'art roman se développe du XIe au XIIe siècle.",
+      "answer": true,
+      "explain": "L'art gothique vient un peu plus tard, du XIIe au XIVe siècle.",
+      "review": true
+    },
+    {
+      "type": "vf",
+      "diff": 2,
+      "notions": [
+        "art-gothique",
+        "siecles"
+      ],
+      "q": "L'art gothique apparaît avant l'art roman.",
+      "answer": false,
+      "explain": "L'art roman vient en premier. Le gothique arrive un peu plus tard."
+    },
+    {
+      "type": "vf",
+      "diff": 2,
+      "notions": [
+        "art-roman",
+        "art-gothique"
+      ],
+      "q": "On trouve l'art roman et l'art gothique dans les abbayes, les églises et les cathédrales.",
+      "answer": true,
+      "explain": "On les trouve partout : églises, abbayes, monastères et cathédrales."
+    },
+    {
+      "type": "placer",
+      "layout": "tri",
+      "diff": 2,
+      "notions": [
+        "signes-roman",
+        "signes-gothique",
+        "cluny",
+        "notre-dame"
+      ],
+      "q": "Range chaque élément dans le bon style.",
+      "targets": [
+        {
+          "id": "r",
+          "label": "Roman",
+          "emoji": "🧱",
+          "color": "#b5532f"
+        },
+        {
+          "id": "g",
+          "label": "Gothique",
+          "emoji": "🪟",
+          "color": "#3f7fd6"
+        }
+      ],
+      "tokens": [
+        {
+          "text": "l'abbaye de Cluny",
+          "target": "r"
+        },
+        {
+          "text": "murs épais",
+          "target": "r"
+        },
+        {
+          "text": "petites fenêtres",
+          "target": "r"
+        },
+        {
+          "text": "arcs arrondis",
+          "target": "r"
+        },
+        {
+          "text": "Notre-Dame de Paris",
+          "target": "g"
+        },
+        {
+          "text": "grande hauteur",
+          "target": "g"
+        },
+        {
+          "text": "grands vitraux",
+          "target": "g"
+        },
+        {
+          "text": "arcs brisés",
+          "target": "g"
+        }
+      ],
+      "explain": "Roman : solide et peu de lumière. Gothique : haut et lumineux.",
+      "sample": 6
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "signes-roman"
+      ],
+      "q": "Quelle église a des murs épais et de petites fenêtres ?",
+      "choices": [
+        "Une église romane",
+        "Une église gothique",
+        "Un château fort",
+        "Un moulin"
+      ],
+      "hint": "Il y fait presque sombre.",
+      "explain": "Une église romane a des murs épais et de petites fenêtres."
+    },
+    {
+      "type": "qcm",
+      "diff": 3,
+      "notions": [
+        "signes-roman"
+      ],
+      "q": "Pourquoi les murs d'une église romane sont-ils si épais ?",
+      "choices": [
+        "Le plafond en pierre est très lourd",
+        "Les moines aiment le froid",
+        "Les fenêtres sont immenses",
+        "Les murs sont couverts de vitraux"
+      ],
+      "hint": "Pense à ce que les murs doivent porter.",
+      "explain": "Le plafond en pierre est lourd : les murs doivent être solides."
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "signes-roman"
+      ],
+      "q": "Pourquoi y a-t-il peu de lumière dans une église romane ?",
+      "choices": [
+        "Les fenêtres sont petites",
+        "Il n'y a pas de fenêtres",
+        "Les vitraux sont noirs",
+        "Elle n'a pas de toit"
+      ],
+      "hint": "Regarde la taille des ouvertures dans les murs.",
+      "explain": "Les fenêtres sont petites : il y a peu de lumière à l'intérieur."
+    },
+    {
+      "type": "qcm",
+      "diff": 3,
+      "notions": [
+        "signes-roman"
+      ],
+      "q": "Comment s'appellent les arcs arrondis d'une église romane ?",
+      "choices": [
+        "Des arcs en plein cintre",
+        "Des ogives",
+        "Des arcs-boutants",
+        "Des vitraux"
+      ],
+      "hint": "Leur forme est un demi-cercle.",
+      "explain": "Les arcs arrondis s'appellent des arcs en plein cintre."
+    },
+    {
+      "type": "qcm",
+      "diff": 3,
+      "notions": [
+        "signes-roman"
+      ],
+      "q": "Lequel n'est PAS un signe d'une église romane ?",
+      "choices": [
+        "De très grandes fenêtres",
+        "Des murs épais",
+        "Des arcs arrondis",
+        "Un aspect simple et puissant"
+      ],
+      "hint": "Dans une église romane, la lumière entre peu.",
+      "explain": "Une église romane a de petites fenêtres, pas de très grandes."
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "signes-gothique"
+      ],
+      "q": "Qu'est-ce qui fait entrer la lumière dans une église gothique ?",
+      "choices": [
+        "De grandes fenêtres avec des vitraux",
+        "De toutes petites fenêtres",
+        "Des lampes à huile",
+        "Des trous dans le toit"
+      ],
+      "hint": "La lumière y est colorée.",
+      "explain": "Les grandes fenêtres sont remplies de vitraux colorés."
+    },
+    {
+      "type": "qcm",
+      "diff": 3,
+      "notions": [
+        "signes-gothique"
+      ],
+      "q": "Comment s'appellent les arcs en pointe d'une église gothique ?",
+      "choices": [
+        "Des arcs brisés, ou ogives",
+        "Des arcs en plein cintre",
+        "Des arcs de triomphe",
+        "Des arcs en bois"
+      ],
+      "hint": "Ils ne sont pas ronds.",
+      "explain": "Les arcs brisés s'appellent aussi des ogives."
+    },
+    {
+      "type": "qcm",
+      "diff": 3,
+      "notions": [
+        "signes-gothique"
+      ],
+      "q": "À quoi servent les contreforts et les arcs-boutants ?",
+      "choices": [
+        "À soutenir les murs",
+        "À faire entrer le vent",
+        "À décorer le toit",
+        "À fermer la porte"
+      ],
+      "hint": "Ils tiennent les murs de l'extérieur.",
+      "explain": "Ils soutiennent les murs. On peut alors les percer pour mettre de grandes fenêtres."
+    },
+    {
+      "type": "qcm",
+      "diff": 3,
+      "notions": [
+        "signes-gothique"
+      ],
+      "q": "Lequel n'est PAS un signe d'une église gothique ?",
+      "choices": [
+        "Des murs très épais et de petites fenêtres",
+        "Une grande hauteur",
+        "Des arcs brisés",
+        "Des vitraux colorés"
+      ],
+      "hint": "Une église gothique est haute et lumineuse.",
+      "explain": "Les murs épais et les petites fenêtres sont des signes de l'église romane."
+    },
+    {
+      "type": "vf",
+      "diff": 1,
+      "notions": [
+        "signes-gothique"
+      ],
+      "q": "Une église gothique est haute et lumineuse.",
+      "answer": true,
+      "explain": "Elle est très haute, avec de grands vitraux."
+    },
+    {
+      "type": "vf",
+      "diff": 2,
+      "notions": [
+        "signes-roman"
+      ],
+      "q": "Les voûtes d'une église romane sont légères.",
+      "answer": false,
+      "explain": "Les voûtes en pierre sont lourdes. C'est pour cela que les murs sont épais."
+    },
+    {
+      "type": "placer",
+      "layout": "phrase",
+      "diff": 2,
+      "notions": [
+        "cluny",
+        "art-roman"
+      ],
+      "q": "Reconstruis la phrase.",
+      "targets": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "tokens": [
+        {
+          "text": "L'abbaye de Cluny",
+          "target": "1"
+        },
+        {
+          "text": "est de style roman,",
+          "target": "2"
+        },
+        {
+          "text": "avec des murs épais.",
+          "target": "3"
+        }
+      ]
+    },
+    {
+      "type": "placer",
+      "layout": "phrase",
+      "diff": 2,
+      "notions": [
+        "notre-dame",
+        "art-gothique"
+      ],
+      "q": "Reconstruis la phrase.",
+      "targets": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "tokens": [
+        {
+          "text": "Notre-Dame de Paris",
+          "target": "1"
+        },
+        {
+          "text": "est une cathédrale",
+          "target": "2"
+        },
+        {
+          "text": "de style gothique.",
+          "target": "3"
+        }
+      ]
+    },
+    {
+      "type": "placer",
+      "layout": "relie",
+      "diff": 2,
+      "notions": [
+        "role-eglise"
+      ],
+      "q": "Relie chaque rôle de l'Église à ce qu'il fait.",
+      "targets": [
+        {
+          "id": "a",
+          "label": "Donner du pain à ceux qui ont faim"
+        },
+        {
+          "id": "b",
+          "label": "Soigner ceux qui sont malades"
+        },
+        {
+          "id": "c",
+          "label": "Apprendre à lire aux enfants"
+        }
+      ],
+      "tokens": [
+        {
+          "text": "Assistance aux pauvres",
+          "target": "a"
+        },
+        {
+          "text": "Assistance aux malades",
+          "target": "b"
+        },
+        {
+          "text": "Enseignement",
+          "target": "c"
+        }
+      ],
+      "explain": "Aider les pauvres, soigner les malades et enseigner."
+    },
+    {
+      "type": "placer",
+      "layout": "tri",
+      "diff": 2,
+      "notions": [
+        "role-eglise"
+      ],
+      "q": "Range chaque action : est-ce un rôle de l'Église, ou un intrus ?",
+      "targets": [
+        {
+          "id": "e",
+          "label": "Rôle de l'Église",
+          "emoji": "⛪",
+          "color": "#8e5bd6"
+        },
+        {
+          "id": "i",
+          "label": "Intrus",
+          "emoji": "❌",
+          "color": "#e0474c"
+        }
+      ],
+      "tokens": [
+        {
+          "text": "assistance aux malades",
+          "target": "e"
+        },
+        {
+          "text": "enseignement",
+          "target": "e"
+        },
+        {
+          "text": "assistance aux pauvres",
+          "target": "e"
+        },
+        {
+          "text": "cuisiner pour le roi",
+          "target": "i"
+        },
+        {
+          "text": "partir à la guerre",
+          "target": "i"
+        },
+        {
+          "text": "faire le pain du village",
+          "target": "i"
+        }
+      ],
+      "explain": "L'Église aide les pauvres, soigne les malades et enseigne. Les autres actions ne sont pas son rôle."
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "role-eglise"
+      ],
+      "q": "Un moine apprend à lire à un enfant. Quel rôle de l'Église est-ce ?",
+      "choices": [
+        "L'enseignement",
+        "L'assistance aux malades",
+        "L'assistance aux pauvres",
+        "Le commerce"
+      ],
+      "hint": "Pense à l'école.",
+      "explain": "Apprendre à lire, c'est l'enseignement."
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "role-eglise"
+      ],
+      "q": "Une religieuse soigne une personne alitée. Quel rôle de l'Église est-ce ?",
+      "choices": [
+        "L'assistance aux malades",
+        "L'enseignement",
+        "L'assistance aux pauvres",
+        "La guerre"
+      ],
+      "hint": "La personne est dans son lit.",
+      "explain": "Soigner quelqu'un, c'est l'assistance aux malades."
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "role-eglise"
+      ],
+      "q": "Un moine donne du pain à une femme sans argent. Quel rôle de l'Église est-ce ?",
+      "choices": [
+        "L'assistance aux pauvres",
+        "L'enseignement",
+        "L'assistance aux malades",
+        "Le commerce"
+      ],
+      "hint": "La femme n'a pas de quoi manger.",
+      "explain": "Aider ceux qui n'ont rien, c'est l'assistance aux pauvres."
+    },
+    {
+      "type": "qcm",
+      "diff": 3,
+      "notions": [
+        "role-eglise"
+      ],
+      "q": "Lequel n'est PAS un rôle de l'Église au Moyen Âge ?",
+      "choices": [
+        "Partir à la guerre",
+        "Soigner les malades",
+        "Aider les pauvres",
+        "Enseigner"
+      ],
+      "hint": "Pense à ce que font les moines et les religieuses.",
+      "explain": "L'Église soigne, aide et enseigne. Elle ne part pas à la guerre."
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "role-eglise",
+        "eglise"
+      ],
+      "q": "Dans les villes, que fait l'Église pour les habitants ?",
+      "choices": [
+        "Elle joue un rôle important auprès d'eux",
+        "Elle fabrique leurs objets",
+        "Elle vend leurs produits",
+        "Elle fait payer le marché"
+      ],
+      "hint": "Elle les aide de plusieurs façons.",
+      "explain": "Dans les villes, l'Église joue un rôle important auprès des habitants."
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "ville-commerce"
+      ],
+      "q": "Pourquoi les villes sont-elles très animées ?",
+      "choices": [
+        "À cause de leurs marchés",
+        "À cause de leurs châteaux",
+        "À cause de leurs abbayes",
+        "À cause de leurs champs"
+      ],
+      "hint": "Pense à ce qui attire la foule chaque semaine.",
+      "explain": "Les villes sont très animées avec leurs marchés, où l'on échange de nombreux produits."
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "ville-commerce"
+      ],
+      "q": "Quelle est la principale activité dans les villes ?",
+      "choices": [
+        "Le commerce",
+        "La guerre",
+        "La chasse",
+        "La pêche"
+      ],
+      "hint": "Pense aux marchés.",
+      "explain": "Le commerce est la principale activité des villes."
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "ville-commerce",
+        "marchand",
+        "artisan"
+      ],
+      "q": "Qui trouve-t-on en grand nombre dans les villes ?",
+      "choices": [
+        "Des marchands et des artisans",
+        "Des chevaliers seulement",
+        "Des moines seulement",
+        "Des seigneurs seulement"
+      ],
+      "hint": "Pense à ceux qui travaillent autour du marché.",
+      "explain": "On y trouve de nombreux marchands et artisans."
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "ville-commerce",
+        "art-gothique"
+      ],
+      "q": "Quel style se développe beaucoup dans les églises et les cathédrales des villes ?",
+      "choices": [
+        "L'art gothique",
+        "L'art roman",
+        "L'art moderne",
+        "L'art grec"
+      ],
+      "hint": "C'est le style qui vient un peu plus tard.",
+      "explain": "L'art gothique se développe beaucoup dans les églises et les cathédrales."
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "ville-commerce",
+        "siecles"
+      ],
+      "q": "Durant quels siècles les villes se développent-elles ?",
+      "choices": [
+        "Aux XIe, XIIe et XIIIe siècles",
+        "Au Ve siècle",
+        "Au XVe siècle",
+        "Au XXe siècle"
+      ],
+      "hint": "C'est la même période que les seigneuries et les cathédrales.",
+      "explain": "Les villes se développent du XIe au XIIIe siècle."
+    },
+    {
+      "type": "qcm",
+      "diff": 3,
+      "notions": [
+        "remparts",
+        "porte",
+        "tour"
+      ],
+      "q": "Dans la ville, qu'est-ce qui protège les habitants des ennemis ?",
+      "choices": [
+        "Les remparts, la porte et les tours",
+        "Le moulin à eau",
+        "La place du marché",
+        "Les étals"
+      ],
+      "hint": "Pense à ce qui entoure toute la ville.",
+      "explain": "Les remparts, la porte et les tours de garde protègent la ville."
+    },
+    {
+      "type": "qcm",
+      "diff": 3,
+      "notions": [
+        "moulin"
+      ],
+      "q": "Pourquoi le moulin à eau est-il au bord de la rivière ?",
+      "choices": [
+        "La roue tourne grâce à l'eau",
+        "Pour pêcher des poissons",
+        "Pour laver le linge",
+        "Pour arroser le château"
+      ],
+      "hint": "Qu'est-ce qui fait tourner la roue ?",
+      "explain": "La rivière pousse la roue, qui écrase le grain."
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "marche",
+        "marchand"
+      ],
+      "q": "Un marchand veut vendre son tissu. Où va-t-il dans la ville ?",
+      "choices": [
+        "Sur la place du marché",
+        "Dans le moulin à eau",
+        "Sur les remparts",
+        "Dans la tour de garde"
+      ],
+      "hint": "Il y a de nombreux étals et beaucoup de monde.",
+      "explain": "Les marchands vendent leurs produits sur la place du marché."
+    },
+    {
+      "type": "vf",
+      "diff": 1,
+      "notions": [
+        "remparts"
+      ],
+      "q": "Les villes du Moyen Âge sont entourées de remparts.",
+      "answer": true,
+      "explain": "Les remparts protègent la ville."
+    },
+    {
+      "type": "placer",
+      "layout": "phrase",
+      "diff": 2,
+      "notions": [
+        "ville-commerce"
+      ],
+      "q": "Reconstruis la phrase.",
+      "targets": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "tokens": [
+        {
+          "text": "Le commerce",
+          "target": "1"
+        },
+        {
+          "text": "est la principale activité",
+          "target": "2"
+        },
+        {
+          "text": "des villes.",
+          "target": "3"
+        }
+      ]
+    },
+    {
+      "type": "placer",
+      "layout": "phrase",
+      "diff": 3,
+      "notions": [
+        "role-eglise",
+        "eglise"
+      ],
+      "q": "Reconstruis la phrase.",
+      "targets": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "tokens": [
+        {
+          "text": "Dans les villes,",
+          "target": "1"
+        },
+        {
+          "text": "l'Église joue un rôle important",
+          "target": "2"
+        },
+        {
+          "text": "auprès des habitants.",
+          "target": "3"
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "mmev-moine",
+      "name": "Le moine",
+      "emoji": "🕯️",
+      "color": "#8e5bd6",
+      "notions": [
+        "moine",
+        "abbaye"
+      ],
+      "desc": "Il vit dans une abbaye et consacre sa vie à Dieu.",
+      "image": "moine"
+    },
+    {
+      "id": "mmev-cluny",
+      "name": "L'abbaye de Cluny",
+      "emoji": "🏛️",
+      "color": "#b5532f",
+      "notions": [
+        "cluny"
+      ],
+      "desc": "Une grande abbaye romane de France, fondée du Xe au XIIe siècle.",
+      "image": "cluny"
+    },
+    {
+      "id": "mmev-roman",
+      "name": "L'art roman",
+      "emoji": "🧱",
+      "color": "#a9754a",
+      "notions": [
+        "art-roman",
+        "signes-roman"
+      ],
+      "desc": "Des murs épais, de petites fenêtres et des arcs arrondis.",
+      "image": "art-roman"
+    },
+    {
+      "id": "mmev-gothique",
+      "name": "L'art gothique",
+      "emoji": "🪟",
+      "color": "#3f7fd6",
+      "notions": [
+        "art-gothique",
+        "signes-gothique"
+      ],
+      "desc": "Des églises hautes et lumineuses, avec des vitraux et des arcs brisés.",
+      "image": "art-gothique"
+    },
+    {
+      "id": "mmev-notre-dame",
+      "name": "Notre-Dame de Paris",
+      "emoji": "⛪",
+      "color": "#5b7fd6",
+      "notions": [
+        "notre-dame",
+        "cathedrale"
+      ],
+      "desc": "Une cathédrale gothique, construite du XIIe au XIVe siècle.",
+      "image": "notre-dame"
+    },
+    {
+      "id": "mmev-aide",
+      "name": "L'Église qui aide",
+      "emoji": "🤝",
+      "color": "#3fa34d",
+      "notions": [
+        "role-eglise"
+      ],
+      "desc": "Elle aide les pauvres, soigne les malades et enseigne.",
+      "image": "role-eglise"
+    },
+    {
+      "id": "mmev-marche",
+      "name": "Le marché",
+      "emoji": "🧺",
+      "color": "#e6b422",
+      "notions": [
+        "marche",
+        "marchand",
+        "artisan",
+        "ville-commerce"
+      ],
+      "desc": "Marchands et artisans font vivre la ville.",
+      "image": "marche"
+    },
+    {
+      "id": "mmev-remparts",
+      "name": "Les remparts",
+      "emoji": "🛡️",
+      "color": "#7d756a",
+      "notions": [
+        "remparts",
+        "porte",
+        "tour"
+      ],
+      "desc": "Des murs, une porte et des tours de garde protègent la ville.",
+      "image": "remparts"
+    },
+    {
+      "id": "mmev-moulin",
+      "name": "Le moulin à eau",
+      "emoji": "⚙️",
+      "color": "#2fa7a0",
+      "notions": [
+        "moulin"
+      ],
+      "desc": "La rivière fait tourner la roue qui écrase le grain.",
+      "image": "moulin"
+    },
+    {
+      "id": "mmev-legende",
+      "name": "Maître des villes et des églises",
+      "emoji": "👑",
+      "color": "#b8860b",
+      "notions": "all",
+      "level": 3,
+      "legend": true,
+      "desc": "Carte légendaire : tu connais toute la leçon sur le bout des doigts !",
+      "image": "companions/dragon-violet4"
+    }
+  ],
+  "images": {
+    "moine": {
+      "prompt": "a kind medieval monk in a brown hooded robe writing in a big book with a feather quill at a wooden desk, a candle beside him",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 42
+    },
+    "abbaye": {
+      "prompt": "a large medieval stone abbey with a bell tower and a cloister garden, monks in brown robes walking in the courtyard",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 7
+    },
+    "cluny": {
+      "prompt": "the great medieval abbey of Cluny seen from above: many stone buildings with round arches, a main church with several octagonal towers, green hills",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 42
+    },
+    "art-roman": {
+      "prompt": "a Romanesque stone church with thick walls, small round-arched windows and a round bell tower, countryside",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 42
+    },
+    "art-gothique": {
+      "prompt": "a tall Gothic cathedral with pointed arches, a big round stained glass rose window and flying buttresses, blue sky",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 42
+    },
+    "cathedrale": {
+      "prompt": "a big medieval cathedral in the middle of a town square, people walking in front",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 42
+    },
+    "notre-dame": {
+      "prompt": "a Gothic cathedral with two tall square towers, a rose window and a thin spire, on an island in a river, a city around it",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 42
+    },
+    "artisan": {
+      "prompt": "a medieval craftsman potter making a clay pot in his small workshop, shelves of pots behind him",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 11
+    },
+    "marchand": {
+      "prompt": "a medieval merchant behind his market stall selling colorful cloth and baskets, smiling",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 42
+    },
+    "role-eglise": {
+      "prompt": "three small scenes in one picture: a monk giving bread to a poor woman, a nun caring for a sick boy in bed, a monk teaching a child to read a big book",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 7
+    },
+    "eglise": {
+      "prompt": "a medieval town church with a bell tower, bells ringing, townspeople walking to it",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 42
+    },
+    "chateau": {
+      "prompt": "a medieval stone castle with round towers and a flag, on a hill above a town",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 42
+    },
+    "moulin": {
+      "prompt": "a medieval water mill with a big wooden wheel turning in a river, a small stone building, sacks of flour",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 42
+    },
+    "remparts": {
+      "prompt": "thick medieval stone town walls with battlements and a round guard tower, meadow in front",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 42
+    },
+    "rues": {
+      "prompt": "a narrow medieval town street with half-timbered houses, a cart and people walking",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 42
+    },
+    "maisons": {
+      "prompt": "a row of medieval half-timbered town houses with red roofs, flowers at the windows",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 42
+    },
+    "marche": {
+      "prompt": "a lively medieval market square with colorful stalls, fruits, bread, cloth and many people",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 42
+    },
+    "porte": {
+      "prompt": "a big medieval town gate in stone walls with a wooden door and a portcullis, two guards beside it",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 11
+    },
+    "tour": {
+      "prompt": "a medieval stone guard tower on a town wall, a guard with a spear looking far away from the top",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 42
+    }
+  }
+}
