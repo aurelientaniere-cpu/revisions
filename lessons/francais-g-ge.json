@@ -1,0 +1,1032 @@
+{
+  "id": "francais-g-ge",
+  "category": "orthographe",
+  "collections": [
+    "noel"
+  ],
+  "subject": "Français",
+  "title": "Écrire g ou ge",
+  "subtitle": "Le château de Bonaguil",
+  "emoji": "🏰",
+  "color": "#8a6d3b",
+  "due": "2027-01-05",
+  "ordered": true,
+  "newPerSession": 3,
+  "source": "Orthographe 9, « Écrire g ou ge » : guide du maître (dictée « Le château de Bonaguil », exercices d'entrainement, dictées flash), histoire des arts.",
+  "summary": [
+    "La lettre G fait le son je devant E et I : la région, larges.",
+    "Pour entendre le son je devant A, O, U, j'écris G, E : une vue plongeante, un plongeon. Le E ne se prononce pas.",
+    "Rappel : devant A, O, U, le G tout seul fait le son gue, comme dans gâteau.",
+    "Les huit mots à savoir écrire : châteaux, forts, habitants, hauteur, ainsi, plongeante, région, larges.",
+    "La dictée. Les châteaux forts protégeaient le seigneur et les habitants.",
+    "Les murs étaient larges et d'une grande hauteur.",
+    "Ainsi, du haut du donjon, on avait une vue plongeante sur toute la région.",
+    "Le château. Bonaguil est un château fort du Moyen Âge, dans le sud-ouest de la France.",
+    "Il a un donjon, des tours, de hauts remparts et sept ponts-levis.",
+    "Il n'a jamais été attaqué. Son nom viendrait de bonne aiguille, à cause du rocher pointu sur lequel il est bâti."
+  ],
+  "notions": [
+    {
+      "id": "g-ei",
+      "term": "g",
+      "nom": "G devant e et i : le son je",
+      "emoji": "🦒",
+      "def": "devant e et i, le G tout seul fait le son je : la région, larges, une girafe",
+      "noAuto": true,
+      "tip": "Pas besoin d'ajouter une lettre : genou, magie, région."
+    },
+    {
+      "id": "ge-aou",
+      "term": "ge",
+      "nom": "G, E devant a, o, u : le son je",
+      "emoji": "🍊",
+      "def": "pour entendre le son je devant a, o, u, j'écris G, E : une vue plongeante, un plongeon, il mangeait",
+      "noAuto": true,
+      "tip": "Le E ne se prononce pas. Sans lui, on entendrait le son gue, comme dans gâteau."
+    },
+    {
+      "id": "chateaux",
+      "term": "châteaux",
+      "nom": "les châteaux",
+      "emoji": "🏰",
+      "def": "de grandes maisons en pierre où vivaient les seigneurs",
+      "group": "ortho",
+      "noAuto": true,
+      "spell": "ch[â]t[eaux]",
+      "tip": "Un accent circonflexe sur le A. Puis E, A, U, et un X au pluriel, pas un S."
+    },
+    {
+      "id": "forts",
+      "term": "forts",
+      "nom": "forts",
+      "emoji": "💪",
+      "def": "solides, très difficiles à attaquer",
+      "group": "ortho",
+      "noAuto": true,
+      "spell": "for[ts]",
+      "tip": "Un T muet, qu'on entend dans forte. Puis un S au pluriel."
+    },
+    {
+      "id": "habitants",
+      "term": "habitants",
+      "nom": "les habitants",
+      "emoji": "🏘️",
+      "def": "les personnes qui vivent dans un endroit",
+      "group": "ortho",
+      "noAuto": true,
+      "spell": "[h]abitan[ts]",
+      "tip": "Un H muet au début, comme dans habiter. À la fin : A, N, T, puis un S au pluriel."
+    },
+    {
+      "id": "hauteur",
+      "term": "hauteur",
+      "nom": "la hauteur",
+      "emoji": "📏",
+      "def": "la taille de quelque chose, de bas en haut",
+      "group": "ortho",
+      "noAuto": true,
+      "spell": "[h][au]teur",
+      "tip": "Comme le mot haut : un H muet, puis A, U."
+    },
+    {
+      "id": "ainsi",
+      "term": "ainsi",
+      "nom": "ainsi",
+      "emoji": "👉",
+      "def": "de cette façon, comme cela",
+      "group": "ortho",
+      "noAuto": true,
+      "spell": "[ain][s]i",
+      "tip": "A, I, N au début, comme dans main. Puis un seul S."
+    },
+    {
+      "id": "plongeante",
+      "term": "plongeante",
+      "nom": "une vue plongeante",
+      "emoji": "🔭",
+      "def": "une vue de très haut, quand on regarde vers le bas",
+      "group": "ortho",
+      "noAuto": true,
+      "spell": "plon[ge]ante",
+      "tip": "G, E devant le A, pour garder le son je. Sans le E, on entendrait le son gue."
+    },
+    {
+      "id": "region",
+      "term": "région",
+      "nom": "la région",
+      "emoji": "🗺️",
+      "def": "une grande partie d'un pays",
+      "group": "ortho",
+      "noAuto": true,
+      "spell": "r[é][g]ion",
+      "tip": "Un accent aigu sur le E. Puis un G tout seul, parce qu'il est devant un I."
+    },
+    {
+      "id": "larges",
+      "term": "larges",
+      "nom": "larges",
+      "emoji": "↔️",
+      "def": "qui prennent beaucoup de place d'un côté à l'autre",
+      "group": "ortho",
+      "noAuto": true,
+      "spell": "lar[g]e[s]",
+      "tip": "Un G tout seul, parce qu'il est devant un E. Puis un S au pluriel."
+    }
+  ],
+  "cards": [
+    {
+      "id": "ge-g",
+      "name": "G comme girafe",
+      "emoji": "🦒",
+      "color": "#c98a2b",
+      "notions": [
+        "g-ei"
+      ],
+      "image": "g-ei",
+      "desc": "Girafe, genou, région : devant e et i, le G suffit."
+    },
+    {
+      "id": "ge-ge",
+      "name": "G, E comme plongeon",
+      "emoji": "🍊",
+      "color": "#5b7fd6",
+      "notions": [
+        "ge-aou"
+      ],
+      "image": "ge-aou",
+      "desc": "Plongeon, orangeade : devant a, o, u, j'écris G, E."
+    },
+    {
+      "id": "ge-chateaux",
+      "name": "Les châteaux forts",
+      "emoji": "🏰",
+      "color": "#d6735b",
+      "notions": [
+        "chateaux",
+        "forts"
+      ],
+      "image": "chateaux",
+      "desc": "Des châteaux forts, avec un X et un S au pluriel."
+    },
+    {
+      "id": "ge-habitants",
+      "name": "Les habitants",
+      "emoji": "🏘️",
+      "color": "#2f9e6a",
+      "notions": [
+        "habitants",
+        "region"
+      ],
+      "image": "habitants",
+      "desc": "Les habitants de la région venaient se cacher au château."
+    },
+    {
+      "id": "ge-plongeante",
+      "name": "La vue plongeante",
+      "emoji": "🔭",
+      "color": "#3fa3c4",
+      "notions": [
+        "plongeante",
+        "hauteur"
+      ],
+      "image": "plongeante",
+      "desc": "Du haut de la tour, quelle hauteur ! La vue est plongeante."
+    },
+    {
+      "id": "ge-larges",
+      "name": "Les larges fossés",
+      "emoji": "↔️",
+      "color": "#8e5bd6",
+      "notions": [
+        "larges",
+        "ainsi"
+      ],
+      "image": "larges",
+      "desc": "Les fossés sont larges : ainsi, personne ne peut passer."
+    },
+    {
+      "id": "ge-legende",
+      "name": "Le château de Bonaguil",
+      "emoji": "🏰",
+      "color": "#f5b700",
+      "notions": "all",
+      "level": 3,
+      "legend": true,
+      "image": "bonaguil",
+      "desc": "Tu connais toute la leçon : g et ge, les mots, et le château de Bonaguil !"
+    }
+  ],
+  "items": [
+    {
+      "type": "qcm",
+      "spell": true,
+      "diff": 2,
+      "notions": [
+        "chateaux"
+      ],
+      "q": "Quel mot est bien écrit ?",
+      "choices": [
+        "châteaux",
+        "châteaus",
+        "chateaux",
+        "châtaux",
+        "châtteaux",
+        "chatôx"
+      ],
+      "hint": "Au pluriel, les mots en E, A, U ne prennent pas un S.",
+      "explain": "On écrit : châteaux, avec un accent circonflexe et un X à la fin."
+    },
+    {
+      "type": "ecrire",
+      "mode": "copie",
+      "diff": 1.5,
+      "notions": [
+        "chateaux"
+      ],
+      "word": "châteaux",
+      "say": "Les châteaux ont de hautes tours."
+    },
+    {
+      "type": "ecrire",
+      "mode": "memo",
+      "diff": 2,
+      "notions": [
+        "chateaux"
+      ],
+      "word": "châteaux",
+      "say": "Les châteaux ont de hautes tours."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "chateaux"
+      ],
+      "word": "châteaux",
+      "say": "Les châteaux ont de hautes tours."
+    },
+    {
+      "type": "qcm",
+      "spell": true,
+      "diff": 2,
+      "notions": [
+        "forts"
+      ],
+      "q": "Quel mot est bien écrit ?",
+      "choices": [
+        "forts",
+        "fords",
+        "forst",
+        "faurts",
+        "phorts",
+        "fortz"
+      ],
+      "hint": "Pense au mot forte : on entend une lettre cachée.",
+      "explain": "On écrit : forts, avec un T muet et un S au pluriel."
+    },
+    {
+      "type": "ecrire",
+      "mode": "copie",
+      "diff": 1.5,
+      "notions": [
+        "forts"
+      ],
+      "word": "forts",
+      "say": "Les châteaux forts ont de hauts murs."
+    },
+    {
+      "type": "ecrire",
+      "mode": "memo",
+      "diff": 2,
+      "notions": [
+        "forts"
+      ],
+      "word": "forts",
+      "say": "Les châteaux forts ont de hauts murs."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "forts"
+      ],
+      "word": "forts",
+      "say": "Les châteaux forts ont de hauts murs."
+    },
+    {
+      "type": "qcm",
+      "spell": true,
+      "diff": 2,
+      "notions": [
+        "habitants"
+      ],
+      "q": "Quel mot est bien écrit ?",
+      "choices": [
+        "habitants",
+        "abitants",
+        "habitans",
+        "habittants",
+        "habitents",
+        "habitands"
+      ],
+      "hint": "Pense au verbe habiter : il commence par une lettre muette.",
+      "explain": "On écrit : habitants, avec un H au début, puis T et S à la fin."
+    },
+    {
+      "type": "ecrire",
+      "mode": "copie",
+      "diff": 1.5,
+      "notions": [
+        "habitants"
+      ],
+      "word": "habitants",
+      "say": "Les habitants se cachent dans le château."
+    },
+    {
+      "type": "ecrire",
+      "mode": "memo",
+      "diff": 2,
+      "notions": [
+        "habitants"
+      ],
+      "word": "habitants",
+      "say": "Les habitants se cachent dans le château."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "habitants"
+      ],
+      "word": "habitants",
+      "say": "Les habitants se cachent dans le château."
+    },
+    {
+      "type": "qcm",
+      "spell": true,
+      "diff": 2,
+      "notions": [
+        "hauteur"
+      ],
+      "q": "Quel mot est bien écrit ?",
+      "choices": [
+        "hauteur",
+        "hoteur",
+        "hauteure",
+        "hautteur",
+        "hôteur",
+        "aulteur"
+      ],
+      "hint": "Le mot haut est caché dedans.",
+      "explain": "On écrit : hauteur, avec un H, puis A, U, comme dans haut."
+    },
+    {
+      "type": "ecrire",
+      "mode": "copie",
+      "diff": 1.5,
+      "notions": [
+        "hauteur"
+      ],
+      "word": "hauteur",
+      "say": "La tour a une grande hauteur."
+    },
+    {
+      "type": "ecrire",
+      "mode": "memo",
+      "diff": 2,
+      "notions": [
+        "hauteur"
+      ],
+      "word": "hauteur",
+      "say": "La tour a une grande hauteur."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "hauteur"
+      ],
+      "word": "hauteur",
+      "say": "La tour a une grande hauteur."
+    },
+    {
+      "type": "qcm",
+      "spell": true,
+      "diff": 2,
+      "notions": [
+        "ainsi"
+      ],
+      "q": "Quel mot est bien écrit ?",
+      "choices": [
+        "ainsi",
+        "insi",
+        "ainssi",
+        "einsi",
+        "ainci",
+        "ainsit"
+      ],
+      "hint": "Le début s'écrit comme dans le mot main.",
+      "explain": "On écrit : ainsi, avec A, I, N, puis un seul S."
+    },
+    {
+      "type": "ecrire",
+      "mode": "copie",
+      "diff": 1.5,
+      "notions": [
+        "ainsi"
+      ],
+      "word": "ainsi",
+      "say": "Le pont se lève, ainsi personne ne peut entrer."
+    },
+    {
+      "type": "ecrire",
+      "mode": "memo",
+      "diff": 2,
+      "notions": [
+        "ainsi"
+      ],
+      "word": "ainsi",
+      "say": "Le pont se lève, ainsi personne ne peut entrer."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "ainsi"
+      ],
+      "word": "ainsi",
+      "say": "Le pont se lève, ainsi personne ne peut entrer."
+    },
+    {
+      "type": "qcm",
+      "spell": true,
+      "diff": 2,
+      "notions": [
+        "plongeante"
+      ],
+      "q": "Quel mot est bien écrit ?",
+      "choices": [
+        "plongeante",
+        "plongante",
+        "plonjante",
+        "plongeente",
+        "plonjeante",
+        "plongeantte"
+      ],
+      "hint": "Devant un A, le G tout seul ferait le son gue.",
+      "explain": "On écrit : plongeante, avec G, E devant le A."
+    },
+    {
+      "type": "ecrire",
+      "mode": "copie",
+      "diff": 1.5,
+      "notions": [
+        "plongeante"
+      ],
+      "word": "plongeante",
+      "say": "Du donjon, on a une vue plongeante."
+    },
+    {
+      "type": "ecrire",
+      "mode": "memo",
+      "diff": 2,
+      "notions": [
+        "plongeante"
+      ],
+      "word": "plongeante",
+      "say": "Du donjon, on a une vue plongeante."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "plongeante"
+      ],
+      "word": "plongeante",
+      "say": "Du donjon, on a une vue plongeante."
+    },
+    {
+      "type": "qcm",
+      "spell": true,
+      "diff": 2,
+      "notions": [
+        "region"
+      ],
+      "q": "Quel mot est bien écrit ?",
+      "choices": [
+        "région",
+        "réjion",
+        "régeion",
+        "réggion",
+        "régiont",
+        "raigion"
+      ],
+      "hint": "Devant un I, le G fait déjà le son je.",
+      "explain": "On écrit : région, avec un accent aigu et un G devant le I."
+    },
+    {
+      "type": "ecrire",
+      "mode": "copie",
+      "diff": 1.5,
+      "notions": [
+        "region"
+      ],
+      "word": "région",
+      "say": "Cette région est très belle."
+    },
+    {
+      "type": "ecrire",
+      "mode": "memo",
+      "diff": 2,
+      "notions": [
+        "region"
+      ],
+      "word": "région",
+      "say": "Cette région est très belle."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "region"
+      ],
+      "word": "région",
+      "say": "Cette région est très belle."
+    },
+    {
+      "type": "qcm",
+      "spell": true,
+      "diff": 2,
+      "notions": [
+        "larges"
+      ],
+      "q": "Quel mot est bien écrit ?",
+      "choices": [
+        "larges",
+        "larjes",
+        "larrges",
+        "largges",
+        "lareges",
+        "largeus"
+      ],
+      "hint": "Regarde la lettre après le son je : c'est un E.",
+      "explain": "On écrit : larges, avec un G devant le E et un S au pluriel."
+    },
+    {
+      "type": "ecrire",
+      "mode": "copie",
+      "diff": 1.5,
+      "notions": [
+        "larges"
+      ],
+      "word": "larges",
+      "say": "Les murs du château sont larges."
+    },
+    {
+      "type": "ecrire",
+      "mode": "memo",
+      "diff": 2,
+      "notions": [
+        "larges"
+      ],
+      "word": "larges",
+      "say": "Les murs du château sont larges."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "larges"
+      ],
+      "word": "larges",
+      "say": "Les murs du château sont larges."
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "ge-aou"
+      ],
+      "q": "Devant quelles lettres faut-il écrire G, E pour entendre le son je ?",
+      "choices": [
+        "A, O et U",
+        "E et I",
+        "Seulement I",
+        "Toutes les consonnes"
+      ],
+      "hint": "Pense à plongeante et à plongeon.",
+      "explain": "Devant A, O et U, j'écris G, E : plongeante, plongeon.",
+      "review": true
+    },
+    {
+      "type": "qcm",
+      "diff": 2.5,
+      "notions": [
+        "ge-aou"
+      ],
+      "q": "Pourquoi y a-t-il un E après le G dans « nous mangeons » ?",
+      "choices": [
+        "Pour garder le son je devant le O",
+        "Parce que le verbe est au pluriel",
+        "Pour faire le son gue",
+        "Parce qu'on entend le E"
+      ],
+      "hint": "Essaie de lire le mot sans ce E.",
+      "explain": "Sans le E, on lirait mangons, avec le son gue."
+    },
+    {
+      "type": "qcm",
+      "diff": 2.5,
+      "notions": [
+        "g-ei"
+      ],
+      "q": "Dans quel mot le G fait-il le son je sans aucune aide ?",
+      "choices": [
+        "une girafe",
+        "un gâteau",
+        "une gomme",
+        "une figure"
+      ],
+      "hint": "Cherche le mot où le G est devant un E ou un I.",
+      "explain": "Dans girafe, le G est devant un I : il fait le son je tout seul."
+    },
+    {
+      "type": "qcm",
+      "diff": 3,
+      "notions": [
+        "g-ei",
+        "ge-aou"
+      ],
+      "q": "Quel mot n'a PAS besoin d'un E après le G ?",
+      "choices": [
+        "la région",
+        "une vue plongeante",
+        "une nageoire",
+        "il bougeait"
+      ],
+      "hint": "Regarde la lettre qui suit le son je dans chaque mot.",
+      "explain": "Dans région, le G est devant un I : il suffit."
+    },
+    {
+      "type": "vf",
+      "diff": 2,
+      "notions": [
+        "ge-aou",
+        "plongeante"
+      ],
+      "q": "Dans « une vue plongeante », le E après le G se prononce.",
+      "answer": false,
+      "explain": "Il est muet : il sert seulement à garder le son je."
+    },
+    {
+      "type": "vf",
+      "diff": 2,
+      "notions": [
+        "g-ei",
+        "region"
+      ],
+      "q": "Dans « la région », le G tout seul suffit pour faire le son je.",
+      "answer": true,
+      "explain": "Il est devant un I."
+    },
+    {
+      "type": "placer",
+      "layout": "tri",
+      "diff": 2,
+      "sample": 8,
+      "notions": [
+        "g-ei",
+        "ge-aou"
+      ],
+      "q": "Range chaque mot. Regarde la lettre après le son je.",
+      "explain": "Devant E et I, le G suffit. Devant A, O et U, j'écris G, E.",
+      "targets": [
+        {
+          "id": "g",
+          "label": "g (devant e, i)",
+          "emoji": "🦒",
+          "color": "#c98a2b"
+        },
+        {
+          "id": "ge",
+          "label": "ge (devant a, o, u)",
+          "emoji": "🍊",
+          "color": "#5b7fd6"
+        }
+      ],
+      "tokens": [
+        {
+          "text": "région",
+          "target": "g"
+        },
+        {
+          "text": "larges",
+          "target": "g"
+        },
+        {
+          "text": "girafe",
+          "target": "g"
+        },
+        {
+          "text": "gilet",
+          "target": "g"
+        },
+        {
+          "text": "danger",
+          "target": "g"
+        },
+        {
+          "text": "genou",
+          "target": "g"
+        },
+        {
+          "text": "magie",
+          "target": "g"
+        },
+        {
+          "text": "léger",
+          "target": "g"
+        },
+        {
+          "text": "plongeante",
+          "target": "ge"
+        },
+        {
+          "text": "plongeon",
+          "target": "ge"
+        },
+        {
+          "text": "mangeons",
+          "target": "ge"
+        },
+        {
+          "text": "nageoire",
+          "target": "ge"
+        },
+        {
+          "text": "orangeade",
+          "target": "ge"
+        },
+        {
+          "text": "rangeait",
+          "target": "ge"
+        },
+        {
+          "text": "bougeait",
+          "target": "ge"
+        },
+        {
+          "text": "rongeur",
+          "target": "ge"
+        }
+      ]
+    },
+    {
+      "type": "placer",
+      "layout": "phrase",
+      "diff": 2,
+      "notions": [
+        "plongeante",
+        "region"
+      ],
+      "q": "Remets la phrase de la dictée dans l'ordre.",
+      "targets": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "tokens": [
+        {
+          "text": "Du haut du donjon,",
+          "target": "1"
+        },
+        {
+          "text": "on avait une vue plongeante",
+          "target": "2"
+        },
+        {
+          "text": "sur toute la région.",
+          "target": "3"
+        }
+      ]
+    },
+    {
+      "type": "trous",
+      "diff": 2,
+      "notions": [
+        "g-ei",
+        "ge-aou"
+      ],
+      "q": "G ou G, E ? Regarde la lettre qui suit.",
+      "text": [
+        "Le [rongeur|rongur|ronjeur] grignote un [fromage|fromagea|fromaje].",
+        "Le [pigeon|pigon|pijon] picore des [oranges|orangues|oranjes]."
+      ]
+    },
+    {
+      "type": "trous",
+      "diff": 2.5,
+      "notions": [
+        "region",
+        "larges",
+        "plongeante"
+      ],
+      "q": "Choisis la bonne orthographe.",
+      "text": [
+        "Dans cette [région|réjion|régeion], les fossés sont [larges|larjes|lareges].",
+        "Du donjon, la vue est [plongeante|plongante|plonjante]."
+      ]
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 2,
+      "notions": [
+        "ge-aou",
+        "plongeante"
+      ],
+      "text": "La tour offre une vue plon[ge]ante.",
+      "hint": "Devant un A, le G tout seul ferait le son gue."
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 2,
+      "notions": [
+        "g-ei",
+        "region"
+      ],
+      "text": "Le château domine toute la ré[g]ion.",
+      "hint": "Devant un I, le G fait quel son ?"
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 2,
+      "notions": [
+        "g-ei",
+        "larges"
+      ],
+      "text": "Les fossés du château sont très lar[g]es.",
+      "hint": "Regarde la lettre juste après le trou."
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 2,
+      "notions": [
+        "hauteur"
+      ],
+      "text": "Ce mur a une grande [h]auteur.",
+      "hint": "Pense au mot haut : il commence par une lettre muette."
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 2,
+      "notions": [
+        "chateaux"
+      ],
+      "text": "Les château[x] forts sont en pierre.",
+      "hint": "Les mots en E, A, U ont un pluriel spécial."
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 2,
+      "notions": [
+        "forts"
+      ],
+      "text": "Ces remparts sont très for[ts].",
+      "hint": "Pense au mot forte, et au pluriel."
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 2,
+      "notions": [
+        "habitants"
+      ],
+      "text": "Les habitan[ts] de la ville ont peur.",
+      "hint": "Il y a une lettre muette, puis la lettre du pluriel."
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 2.5,
+      "notions": [
+        "ainsi"
+      ],
+      "text": "Il ferme la porte, ain[s]i personne n'entre.",
+      "hint": "Une seule lettre fait le son se ici."
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 3,
+      "notions": [
+        "chateaux"
+      ],
+      "text": "Les ch[â]teaux ont de hautes tours.",
+      "hint": "C'est un A avec un accent. Appuie longtemps sur le A."
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 3,
+      "notions": [
+        "region",
+        "g-ei"
+      ],
+      "text": "On voit loin dans toute la [région].",
+      "hint": "Écris le mot en entier. N'oublie pas l'accent."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "chateaux",
+        "forts"
+      ],
+      "word": "des châteaux forts",
+      "say": "On visite des châteaux forts."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "plongeante",
+        "ge-aou"
+      ],
+      "word": "une vue plongeante",
+      "say": "Le garde admire une vue plongeante."
+    }
+  ],
+  "images": {
+    "g-ei": {
+      "prompt": "a cute giraffe wearing a red knitted vest standing in a green meadow, a small orange road cone next to it, blue sky",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 11
+    },
+    "ge-aou": {
+      "prompt": "a cute pigeon sitting on a wooden crate full of oranges, a glass of orange juice with a straw beside the crate, a sunny market square",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 44
+    },
+    "chateaux": {
+      "prompt": "two medieval stone castles on two green hills, round towers with red flags, high walls and a wooden drawbridge, blue sky, no people",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 11
+    },
+    "habitants": {
+      "prompt": "cute rabbits dressed as medieval villagers carrying baskets of vegetables, walking through the open gate of a stone castle, small thatched cottages behind them",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 22
+    },
+    "plongeante": {
+      "prompt": "view from the top of a tall stone castle tower looking down at a tiny village, green fields and a winding river far below, a cute owl perched on the battlement in the foreground",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 33
+    },
+    "larges": {
+      "prompt": "a medieval stone castle surrounded by a very wide moat full of blue water, a long wooden bridge crossing the moat, ducks swimming, no people",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 22
+    },
+    "bonaguil": {
+      "prompt": "a large medieval stone fortress on a rocky spur above a green forest, a tall narrow keep, round towers with conical roofs, high ramparts and a drawbridge, warm evening light, no people",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 11
+    }
+  }
+}

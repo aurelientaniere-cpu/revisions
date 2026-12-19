@@ -92,6 +92,8 @@ function home() {
 
 /* ---------- Matières et leçons ---------- */
 const CATEGORIES = [
+  // Recueil : réunit des leçons d'autres matières (champ `collections` de la leçon), sans les en retirer.
+  { id: 'noel', name: 'Révision de Noël', emoji: '🎄', color: '#2f8f5b' },
   { id: 'histoire', name: 'Histoire', emoji: '🏰', color: '#8a6bc7' },
   { id: 'geographie', name: 'Géographie', emoji: '🗺️', color: '#3a9a8a' },
   { id: 'orthographe', name: 'Orthographe', emoji: '✏️', color: '#c0703c' },
@@ -99,7 +101,7 @@ const CATEGORIES = [
   { id: 'sciences', name: 'Sciences', emoji: '🔬', color: '#4f8fd0' },
   { id: 'anglais', name: 'Anglais', emoji: '🇬🇧', color: '#3a6fb5' },
 ];
-const lessonsOf = (cat) => lessons.filter((L) => L.category === cat.id);
+const lessonsOf = (cat) => lessons.filter((L) => L.category === cat.id || (L.collections || []).includes(cat.id));
 
 // Date d'évaluation : celle de l'espace parent (state.evals, sur l'iPad), sinon celle de la leçon (`due`).
 const DAY = 864e5;

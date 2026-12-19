@@ -742,17 +742,20 @@ function diffView(typed, good) {
 
 function ecrire(item, { root, lesson, done }) {
   const notion = lesson.notionById[item.notions[0]] || {};
-  const word = item.word;
   const mode = item.mode || 'dictee';
-  const shown = mode === 'dictee' ? P.writeHear : mode === 'memo' ? P.writeMemo : P.writeCopy;
-  let speech = mode === 'dictee' ? [P.writeWord, word, item.say] : [shown, word];
+  // mode « trou » : une phrase dont une partie [entre crochets] est à écrire (lettres manquantes d'un mot, ou mot de la phrase).
+  const gap = mode === 'trou' ? item.text.match(/^(.*)\[([^\]]+)\](.*)$/s) : null;
+  const word = gap ? gap[2] : item.word;
+  const sayText = gap ? item.say || gap[1] + gap[2] + gap[3] : item.say;
+  const shown = gap ? P.writeGap : mode === 'dictee' ? P.writeHear : mode === 'memo' ? P.writeMemo : P.writeCopy;
+  let speech = gap ? [P.writeGap, sayText] : mode === 'dictee' ? [P.writeWord, word, item.say] : [shown, word];
   const label = h('div', { class: 'text' }, shown);
   let errors = 0, copying = false, over = false;
 
   const prompt = h('div', { class: 'prompt' },
     mode === 'dictee' && lesson.img(notion.id) ? h('img', { class: 'thumb', src: lesson.img(notion.id), alt: '' }) : null,
     label,
-    h('button', { class: 'icon speak', 'aria-label': 'Écouter', onclick: () => say(copying ? [P.writeCopyNow, word] : speech) }, '🔊'));
+    h('button', { class: 'icon speak', 'aria-label': 'Écouter', onclick: () => say(copying ? [gap ? P.writeCopyGap : P.writeCopyNow, word] : speech) }, '🔊'));
   const model = h('div', { class: 'write-model' });
   const input = h('input', {
     class: 'write-input', type: 'text', lang: 'fr', autocomplete: 'off', autocorrect: 'off',
@@ -769,8 +772,13 @@ function ecrire(item, { root, lesson, done }) {
 
   // Les pièges de la notion ne valent que pour le mot lui-même (pas pour « rencontrent »).
   const spell = notion.spell && notion.spell.replace(/[[\]]/g, '') === word ? notion.spell : word;
-  const showModel = () => model.replaceChildren(spellView(spell, 'spell-word write-word'));
-  if (mode !== 'dictee') showModel();
+  // Phrase à trou : le trou est une ligne vide, remplie (surlignée) quand c'est réussi.
+  const gapView = (filled) => h('div', { class: 'write-sentence' }, gap[1],
+    filled ? h('span', { class: 'trap' }, word) : h('span', { class: 'gap-blank', style: `min-width: ${Math.max(2, word.length * 0.7)}em` }, ' '),
+    gap[3]);
+  const showModel = () => model.replaceChildren(gap ? gapView(true) : spellView(spell, 'spell-word write-word'));
+  if (gap) model.replaceChildren(gapView(false));
+  else if (mode !== 'dictee') showModel();
   if (mode === 'memo') {
     inputRow.hidden = true;
     model.append(h('button', { class: 'big', onclick: () => {
@@ -788,7 +796,7 @@ function ecrire(item, { root, lesson, done }) {
   function check() {
     if (over) return;
     const v = tidy(input.value);
-    if (!v) { hint(fb, [P.writeEmpty]); input.focus(); return; }
+    if (!v) { hint(fb, [gap ? P.writeEmptyGap : P.writeEmpty]); input.focus(); return; }
     if (v === word) {
       over = true;
       input.classList.add('good');
@@ -797,14 +805,14 @@ function ecrire(item, { root, lesson, done }) {
       ok.hidden = true;
       diff.replaceChildren(diffView(v, word)); // tout en vert
       showModel();
-      fin(copying ? 'fail' : errors ? 'partial' : 'ok', copying ? [P.writeCopyOk, item.say] : [pick(P.bravo), item.say]);
+      fin(copying ? 'fail' : errors ? 'partial' : 'ok', copying ? [P.writeCopyOk, sayText] : [pick(P.bravo), sayText]);
       return;
     }
     errors++;
     diff.replaceChildren(diffView(v, word));
     if (copying || errors === 1) {
       const why = v.toLowerCase() === word.toLowerCase() ? P.writeCapital
-        : noAccent(v) === noAccent(word) ? P.writeAccent : P.writeAlmost;
+        : noAccent(v) === noAccent(word) ? (word.includes('ç') && !v.includes('ç') ? P.writeCedille : P.writeAccent) : P.writeAlmost;
       hint(fb, [why, copying || why !== P.writeAlmost ? null : item.hint || notion.tip]);
       input.focus();
       return;
@@ -813,7 +821,7 @@ function ecrire(item, { root, lesson, done }) {
     copying = true;
     showModel();
     input.value = '';
-    hint(fb, [P.writeCopyNow, word]);
+    hint(fb, [gap ? P.writeCopyGap : P.writeCopyNow, word]);
     input.focus();
   }
 

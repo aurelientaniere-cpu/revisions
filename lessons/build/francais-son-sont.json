@@ -1,0 +1,1073 @@
+{
+ "id": "francais-son-sont",
+ "category": "orthographe",
+ "collections": [
+  "noel"
+ ],
+ "subject": "Français",
+ "title": "Écrire son ou sont",
+ "subtitle": "Jaune-rouge-bleu",
+ "emoji": "🎨",
+ "color": "#d6a21f",
+ "due": "2027-01-05",
+ "ordered": true,
+ "newPerSession": 3,
+ "source": "Orthographe 10, « Écrire son ou sont » : guide du maître (dictée « Jaune-rouge-bleu », exercices d'entrainement, dictées flash), histoire des arts.",
+ "summary": [
+  "Sont, avec un T à la fin, c'est le verbe être au présent, avec ils ou elles : les couleurs sont vives.",
+  "Pour vérifier, je mets la phrase au passé : les couleurs étaient vives. Si je peux dire étaient, j'écris S, O, N, T.",
+  "Son, sans T, est un déterminant possessif. Il veut dire : le sien. Le peintre range son atelier.",
+  "Pour vérifier, je le remplace par mon : mon atelier. Si je peux dire mon, j'écris S, O, N.",
+  "Les huit mots à savoir écrire : raconte, jour, atelier, tableau, l'envers, le sens, intéressantes, cherche.",
+  "La dictée. Un jour, le peintre regarde son tableau à l'envers, dans son atelier.",
+  "Les formes et les couleurs sont débarrassées de leur sens. Elles sont très intéressantes.",
+  "Le peintre raconte qu'il cherche alors une nouvelle façon de peindre.",
+  "Le tableau. Jaune-rouge-bleu a été peint par Vassily Kandinsky en 1925. C'est une huile sur toile. On peut la voir au musée Pompidou, à Paris.",
+  "C'est de l'art abstrait : le tableau ne représente rien de précis.",
+  "Il montre les trois couleurs primaires. Le jaune lumineux est à gauche, avec des lignes droites. Le rouge est au centre. Le bleu sombre est à droite, avec des lignes courbes.",
+  "Kandinsky disait qu'il voyait la musique en couleurs."
+ ],
+ "notions": [
+  {
+   "id": "sont-verbe",
+   "term": "sont",
+   "nom": "sont : le verbe être",
+   "emoji": "👫",
+   "def": "sont, avec un T, c'est le verbe être au présent avec ils ou elles : les formes sont colorées",
+   "noAuto": true,
+   "tip": "Si je peux dire « étaient », j'écris S, O, N, T."
+  },
+  {
+   "id": "son-poss",
+   "term": "son",
+   "nom": "son : le sien",
+   "emoji": "🎒",
+   "def": "son, sans T, est un déterminant possessif qui veut dire le sien : son atelier, son chien",
+   "noAuto": true,
+   "tip": "Si je peux dire « mon », j'écris S, O, N."
+  },
+  {
+   "id": "tableau",
+   "term": "tableau",
+   "nom": "un tableau",
+   "emoji": "🖼️",
+   "def": "une peinture faite sur une toile, qu'on accroche au mur",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "ta[bl][eau]",
+   "tip": "B, L au milieu. Le son o de la fin s'écrit E, A, U, comme dans bateau."
+  },
+  {
+   "id": "atelier",
+   "term": "atelier",
+   "nom": "un atelier",
+   "emoji": "🖌️",
+   "def": "la pièce où un peintre ou un artisan travaille",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "a[t]el[ier]",
+   "tip": "Un seul T et un seul L. La fin s'écrit I, E, R."
+  },
+  {
+   "id": "jour",
+   "term": "jour",
+   "nom": "un jour",
+   "emoji": "☀️",
+   "def": "le moment où il fait clair, entre le matin et le soir",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "jo[ur]",
+   "tip": "Le son ou s'écrit O, U. Le mot finit par un R, sans E après."
+  },
+  {
+   "id": "raconte",
+   "term": "raconte",
+   "nom": "elle raconte",
+   "emoji": "📖",
+   "def": "dire une histoire ou ce qui s'est passé : elle raconte une histoire",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "rac[on]te",
+   "tip": "Un seul C. Le son on s'écrit O, N. Et un E muet à la fin."
+  },
+  {
+   "id": "cherche",
+   "term": "cherche",
+   "nom": "il cherche",
+   "emoji": "🔍",
+   "def": "essayer de trouver quelque chose : il cherche son pinceau",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "cher[ch]e",
+   "tip": "Le son che s'écrit deux fois avec C, H. Et un E muet à la fin."
+  },
+  {
+   "id": "sens",
+   "term": "sens",
+   "nom": "le sens",
+   "emoji": "💡",
+   "def": "ce que quelque chose veut dire",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "sen[s]",
+   "tip": "E, N au milieu, et un S au début comme à la fin."
+  },
+  {
+   "id": "envers",
+   "term": "envers",
+   "nom": "l'envers",
+   "emoji": "🙃",
+   "def": "le côté qu'on ne montre pas d'habitude, le contraire de l'endroit",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "en[v]e[rs]",
+   "tip": "E, N au début. À la fin, on entend le R, puis il y a un S muet."
+  },
+  {
+   "id": "interessantes",
+   "term": "intéressantes",
+   "nom": "intéressantes",
+   "emoji": "🤩",
+   "def": "qui donnent envie d'écouter ou d'en savoir plus : des histoires intéressantes",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "int[é]re[ss]ant[es]",
+   "tip": "Un accent aigu, un seul R, deux S. À la fin, E, S : le mot est au féminin pluriel."
+  }
+ ],
+ "cards": [
+  {
+   "id": "ss-sont",
+   "name": "Sont, comme étaient",
+   "emoji": "👫",
+   "color": "#d6735b",
+   "notions": [
+    "sont-verbe"
+   ],
+   "image": "sont-verbe",
+   "desc": "Les chats sont sur le mur : si je peux dire étaient, j'écris sont avec un T."
+  },
+  {
+   "id": "ss-son",
+   "name": "Son, comme mon",
+   "emoji": "🎒",
+   "color": "#5b7fd6",
+   "notions": [
+    "son-poss"
+   ],
+   "image": "son-poss",
+   "desc": "Son cartable, c'est le sien : si je peux dire mon, j'écris son sans T."
+  },
+  {
+   "id": "ss-atelier",
+   "name": "L'atelier du peintre",
+   "emoji": "🖌️",
+   "color": "#3fa3c4",
+   "notions": [
+    "atelier",
+    "tableau"
+   ],
+   "image": "atelier",
+   "desc": "Dans son atelier, le peintre pose son tableau sur un chevalet."
+  },
+  {
+   "id": "ss-raconte",
+   "name": "Elle raconte",
+   "emoji": "📖",
+   "color": "#e0b020",
+   "notions": [
+    "raconte",
+    "jour",
+    "interessantes"
+   ],
+   "image": "raconte",
+   "desc": "Chaque jour, elle raconte des histoires intéressantes."
+  },
+  {
+   "id": "ss-cherche",
+   "name": "Il cherche",
+   "emoji": "🔍",
+   "color": "#8e5bd6",
+   "notions": [
+    "cherche",
+    "sens",
+    "envers"
+   ],
+   "image": "cherche",
+   "desc": "Il cherche le sens du tableau, à l'endroit comme à l'envers."
+  },
+  {
+   "id": "ss-legende",
+   "name": "Jaune-rouge-bleu",
+   "emoji": "🎨",
+   "color": "#f5b700",
+   "notions": "all",
+   "level": 3,
+   "legend": true,
+   "image": "legende",
+   "desc": "Tu connais toute la leçon : son et sont, les mots, et le tableau de Kandinsky !"
+  }
+ ],
+ "items": [
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "tableau"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "tableau",
+    "tablau",
+    "tablo",
+    "tabloe",
+    "tabbleau",
+    "tableaut"
+   ],
+   "hint": "La fin s'écrit comme dans bateau.",
+   "explain": "On écrit : tableau, avec E, A, U à la fin.",
+   "id": "francais-son-sont#f5b1dfe4"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "tableau"
+   ],
+   "word": "tableau",
+   "say": "Ce tableau est très coloré.",
+   "id": "francais-son-sont#8e2be4df"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "tableau"
+   ],
+   "word": "tableau",
+   "say": "Ce tableau est très coloré.",
+   "id": "francais-son-sont#097ea3ef"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "atelier"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "atelier",
+    "attelier",
+    "atellier",
+    "atelié",
+    "hatelier",
+    "atelyer"
+   ],
+   "hint": "Aucune lettre n'est doublée dans ce mot.",
+   "explain": "On écrit : atelier, avec un seul T et un seul L.",
+   "id": "francais-son-sont#81ba59a7"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "atelier"
+   ],
+   "word": "atelier",
+   "say": "Le peintre travaille dans un atelier.",
+   "id": "francais-son-sont#259026e1"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "atelier"
+   ],
+   "word": "atelier",
+   "say": "Le peintre travaille dans un atelier.",
+   "id": "francais-son-sont#16733489"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "jour"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "jour",
+    "joure",
+    "jourre",
+    "joor",
+    "geour",
+    "jourt"
+   ],
+   "hint": "Le mot s'arrête sur la lettre qu'on entend en dernier.",
+   "explain": "On écrit : jour, avec O, U, R.",
+   "id": "francais-son-sont#a9dad428"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "jour"
+   ],
+   "word": "jour",
+   "say": "C'est un beau jour.",
+   "id": "francais-son-sont#6e420f37"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "jour"
+   ],
+   "word": "jour",
+   "say": "C'est un beau jour.",
+   "id": "francais-son-sont#69601ee7"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "raconte"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "raconte",
+    "racconte",
+    "rakonte",
+    "raquonte",
+    "racomte",
+    "raconthe"
+   ],
+   "hint": "Écoute bien : ra, con, te. Une seule lettre fait le son que.",
+   "explain": "On écrit : raconte, avec un seul C et O, N.",
+   "id": "francais-son-sont#5f964d5f"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "raconte"
+   ],
+   "word": "raconte",
+   "say": "La maîtresse raconte une histoire.",
+   "id": "francais-son-sont#ebe3c0d9"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "raconte"
+   ],
+   "word": "raconte",
+   "say": "La maîtresse raconte une histoire.",
+   "id": "francais-son-sont#217a41a1"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "cherche"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "cherche",
+    "chairche",
+    "chèrche",
+    "cherge",
+    "serche",
+    "chershe"
+   ],
+   "hint": "Le même son revient deux fois, écrit avec les deux mêmes lettres.",
+   "explain": "On écrit : cherche, avec deux fois C, H.",
+   "id": "francais-son-sont#42fe8c13"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "cherche"
+   ],
+   "word": "cherche",
+   "say": "Le chat cherche la souris.",
+   "id": "francais-son-sont#16d52e07"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "cherche"
+   ],
+   "word": "cherche",
+   "say": "Le chat cherche la souris.",
+   "id": "francais-son-sont#c81671d7"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "sens"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "sens",
+    "sence",
+    "sensse",
+    "senz",
+    "cence",
+    "sanse"
+   ],
+   "hint": "La première lettre revient à la fin du mot.",
+   "explain": "On écrit : sens, avec E, N et un S à la fin.",
+   "id": "francais-son-sont#33a1aee0"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "sens"
+   ],
+   "word": "sens",
+   "say": "Je ne comprends pas le sens de ce mot.",
+   "id": "francais-son-sont#c45ac9c2"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "sens"
+   ],
+   "word": "sens",
+   "say": "Je ne comprends pas le sens de ce mot.",
+   "id": "francais-son-sont#3c88dd86"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "envers"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "envers",
+    "enver",
+    "envère",
+    "envert",
+    "enverre",
+    "envair"
+   ],
+   "hint": "Il y a une lettre muette tout à la fin.",
+   "explain": "On écrit : envers, avec un S muet.",
+   "id": "francais-son-sont#e066567e"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "envers"
+   ],
+   "word": "envers",
+   "say": "Ton pull est à l'envers.",
+   "id": "francais-son-sont#bad4a840"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "envers"
+   ],
+   "word": "envers",
+   "say": "Ton pull est à l'envers.",
+   "id": "francais-son-sont#575011b4"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "interessantes"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "intéressantes",
+    "intéresantes",
+    "intérressantes",
+    "interressantes",
+    "intéressentes",
+    "intairessantes"
+   ],
+   "hint": "Compte bien les R et les S.",
+   "explain": "On écrit : intéressantes, avec un seul R et deux S.",
+   "id": "francais-son-sont#5611b364"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "interessantes"
+   ],
+   "word": "intéressantes",
+   "say": "Elle lit des histoires intéressantes.",
+   "id": "francais-son-sont#0953c3ca"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "interessantes"
+   ],
+   "word": "intéressantes",
+   "say": "Elle lit des histoires intéressantes.",
+   "id": "francais-son-sont#5475ec8e"
+  },
+  {
+   "type": "qcm",
+   "diff": 2,
+   "notions": [
+    "sont-verbe"
+   ],
+   "q": "Par quel mot puis-je remplacer « sont », avec un T, pour vérifier ?",
+   "choices": [
+    "étaient",
+    "mon",
+    "avaient",
+    "ses"
+   ],
+   "hint": "Essaie de dire la phrase au passé.",
+   "explain": "Les couleurs sont vives : les couleurs étaient vives.",
+   "id": "francais-son-sont#86012774"
+  },
+  {
+   "type": "qcm",
+   "diff": 2,
+   "notions": [
+    "son-poss"
+   ],
+   "q": "Par quel mot puis-je remplacer « son », sans T, pour vérifier ?",
+   "choices": [
+    "mon",
+    "étaient",
+    "avaient",
+    "sous"
+   ],
+   "hint": "Imagine que la chose est à toi.",
+   "explain": "Son atelier : je peux dire mon atelier.",
+   "id": "francais-son-sont#dc6ffd6a"
+  },
+  {
+   "type": "qcm",
+   "diff": 2.5,
+   "notions": [
+    "sont-verbe"
+   ],
+   "q": "Dans « Les formes sont colorées », quel mot est le verbe ?",
+   "choices": [
+    "sont",
+    "formes",
+    "colorées",
+    "les"
+   ],
+   "hint": "Quel mot change si je dis la phrase au passé ?",
+   "explain": "Les formes étaient colorées : sont est le verbe être.",
+   "id": "francais-son-sont#20389241"
+  },
+  {
+   "type": "qcm",
+   "diff": 2.5,
+   "notions": [
+    "son-poss"
+   ],
+   "q": "Pourquoi écrit-on « son », sans T, dans « Le peintre range son atelier » ?",
+   "choices": [
+    "C'est l'atelier du peintre : je peux dire « mon atelier »",
+    "C'est le verbe être",
+    "Je peux dire « étaient »",
+    "Parce qu'il y a un seul peintre"
+   ],
+   "hint": "À qui est l'atelier ?",
+   "explain": "Son atelier, c'est le sien. Je peux dire : mon atelier.",
+   "id": "francais-son-sont#62f61912"
+  },
+  {
+   "type": "vf",
+   "diff": 2,
+   "notions": [
+    "sont-verbe"
+   ],
+   "q": "Dans « Les lignes sont droites », je peux dire « étaient » : j'écris « sont » avec un T.",
+   "answer": true,
+   "explain": "Les lignes étaient droites : c'est le verbe être.",
+   "id": "francais-son-sont#dbd6c497"
+  },
+  {
+   "type": "vf",
+   "diff": 2,
+   "notions": [
+    "son-poss"
+   ],
+   "q": "Dans « Il prend son pinceau », on écrit « sont » avec un T.",
+   "answer": false,
+   "explain": "Je peux dire mon pinceau : j'écris son, sans T.",
+   "id": "francais-son-sont#65db16f2"
+  },
+  {
+   "type": "placer",
+   "layout": "phrase",
+   "diff": 2,
+   "notions": [
+    "son-poss",
+    "tableau"
+   ],
+   "q": "Remets la phrase de la dictée dans l'ordre.",
+   "targets": [
+    {
+     "id": "1"
+    },
+    {
+     "id": "2"
+    },
+    {
+     "id": "3"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "Un jour, le peintre",
+     "target": "1"
+    },
+    {
+     "text": "regarde son tableau",
+     "target": "2"
+    },
+    {
+     "text": "à l'envers.",
+     "target": "3"
+    }
+   ],
+   "id": "francais-son-sont#d20a645d"
+  },
+  {
+   "type": "trous",
+   "diff": 2,
+   "notions": [
+    "sont-verbe",
+    "son-poss"
+   ],
+   "text": [
+    "Les couleurs [sont|son] vives et le peintre aime [son|sont] tableau."
+   ],
+   "q": "Son ou sont ? Essaie de dire « étaient » ou « mon ».",
+   "id": "francais-son-sont#c13dcdbd"
+  },
+  {
+   "type": "trous",
+   "diff": 2.5,
+   "notions": [
+    "sont-verbe",
+    "sens"
+   ],
+   "text": [
+    "Les formes et les couleurs [sont|son] débarrassées de leur [sens|sence|sanse]."
+   ],
+   "q": "La dictée. Choisis le mot bien écrit.",
+   "id": "francais-son-sont#1cd09018"
+  },
+  {
+   "type": "trous",
+   "diff": 2.5,
+   "notions": [
+    "son-poss",
+    "cherche",
+    "atelier"
+   ],
+   "text": [
+    "Le peintre [cherche|chairche|chèrche] [son|sont] pinceau dans l'[atelier|attelier|atellier]."
+   ],
+   "q": "Choisis le mot bien écrit.",
+   "id": "francais-son-sont#c128d376"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "sont-verbe"
+   ],
+   "text": "Les tableaux [sont] dans l'atelier.",
+   "hint": "Essaie de dire la phrase au passé.",
+   "id": "francais-son-sont#2fd55526"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "son-poss"
+   ],
+   "text": "Elle raconte [son] voyage.",
+   "hint": "À qui est le voyage ? Essaie avec « mon ».",
+   "id": "francais-son-sont#b5db8e38"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "son-poss"
+   ],
+   "text": "Ce soir, [son] avion a du retard.",
+   "hint": "Peux-tu dire « mon avion » ?",
+   "id": "francais-son-sont#96330cb1"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "sont-verbe"
+   ],
+   "text": "Les livres [sont] posés sur la table.",
+   "hint": "Peux-tu dire « étaient » à la place ?",
+   "id": "francais-son-sont#81cfaf24"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2.5,
+   "notions": [
+    "sont-verbe"
+   ],
+   "text": "Ces histoires [sont] intéressantes.",
+   "hint": "Essaie de dire la phrase au passé.",
+   "id": "francais-son-sont#0c716c27"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2.5,
+   "notions": [
+    "son-poss"
+   ],
+   "text": "Il cherche [son] petit frère.",
+   "hint": "C'est le petit frère de qui ? Essaie avec « mon ».",
+   "id": "francais-son-sont#7bcac0d8"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 3,
+   "notions": [
+    "sont-verbe"
+   ],
+   "text": "Ses parents [sont] fâchés.",
+   "hint": "Attention au piège : peux-tu dire « étaient » ?",
+   "id": "francais-son-sont#ac9ceb84"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "tableau"
+   ],
+   "text": "Elle accroche un tabl[eau] au mur.",
+   "hint": "Trois lettres pour le son o, comme à la fin de bateau.",
+   "id": "francais-son-sont#d4c847a6"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2.5,
+   "notions": [
+    "envers"
+   ],
+   "text": "Il a mis son bonnet à l'enve[rs].",
+   "hint": "Deux lettres : on entend la première, la deuxième est muette.",
+   "id": "francais-son-sont#55dae905"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2.5,
+   "notions": [
+    "interessantes"
+   ],
+   "text": "Ces images sont intére[ss]antes.",
+   "hint": "Pense à la règle du S entre deux voyelles.",
+   "id": "francais-son-sont#ae6deccf"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 3,
+   "notions": [
+    "interessantes"
+   ],
+   "text": "Il raconte des histoires [intéressantes].",
+   "hint": "Un accent, un seul R, deux S, et la marque du féminin pluriel.",
+   "id": "francais-son-sont#e31b3ddb"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 3,
+   "notions": [
+    "tableau"
+   ],
+   "text": "Dans l'atelier, il y a un grand [tableau].",
+   "hint": "Pense à la fin du mot bateau.",
+   "id": "francais-son-sont#36796332"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 3,
+   "notions": [
+    "envers"
+   ],
+   "text": "Elle regarde l'[envers] du tableau.",
+   "hint": "Le mot finit par une lettre muette.",
+   "id": "francais-son-sont#3b506750"
+  }
+ ],
+ "images": {
+  "sont-verbe": {
+   "prompt": "two cute cats sitting side by side on a low stone garden wall, one orange cat and one grey cat, green garden behind, blue sky, nothing else",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 11
+  },
+  "son-poss": {
+   "prompt": "a cute young fox wearing a blue coat walking to school and hugging a big red school bag against its chest, a small village street behind",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 22
+  },
+  "tableau": {
+   "prompt": "a framed painting of a green hill with a small red house hanging on a pale wall, a cute grey cat sitting on the floor and looking up at the painting, a quiet room",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 11
+  },
+  "atelier": {
+   "prompt": "a bright artist workshop with a big window, a cute rabbit wearing a paint-stained apron painting on a canvas on a wooden easel, pots of paint and brushes on a table",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 22
+  },
+  "jour": {
+   "prompt": "a sunny morning in the countryside, a big bright sun rising over green hills, a cute rooster standing on a wooden fence, a small farmhouse, clear blue sky",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 11
+  },
+  "raconte": {
+   "prompt": "a kind old owl wearing round glasses sitting in an armchair and telling a story from an open book, three cute little rabbits sitting on a rug and listening, a cosy room",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 22
+  },
+  "cherche": {
+   "prompt": "a cute little fox wearing a green jacket holding a big magnifying glass and searching in the tall grass of a garden, looking curious, sunny day",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 11
+  },
+  "legende": {
+   "prompt": "an abstract painting on a wooden easel in a bright artist workshop, on the left a glowing yellow area with thin straight black lines, in the center a large red square, on the right a big dark blue circle with curved black lines, pots of yellow, red and blue paint on the floor, no people",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 11
+  }
+ },
+ "speech": [
+  "Atelier",
+  "Attention au piège : peux-tu dire « étaient » ?",
+  "Aucune lettre n'est doublée dans ce mot.",
+  "B, L au milieu. Le son o de la fin s'écrit E, A, U, comme dans bateau.",
+  "C'est de l'art abstrait : le tableau ne représente rien de précis.",
+  "C'est l'atelier du peintre : je peux dire « mon atelier »",
+  "C'est le petit frère de qui ? Essaie avec « mon ».",
+  "C'est le verbe être",
+  "C'est un beau jour.",
+  "Ce soir, son avion a du retard.",
+  "Ce tableau est très coloré.",
+  "Ces histoires sont intéressantes.",
+  "Ces images sont intéressantes.",
+  "Chaque jour, elle raconte des histoires intéressantes.",
+  "Cherche",
+  "Choisis le mot bien écrit.",
+  "Compte bien les R et les S.",
+  "Dans l'atelier, il y a un grand tableau.",
+  "Dans son atelier, le peintre pose son tableau sur un chevalet.",
+  "Dans « Les formes sont colorées », quel mot est le verbe ?",
+  "Deux lettres : on entend la première, la deuxième est muette.",
+  "E, N au début. À la fin, on entend le R, puis il y a un S muet.",
+  "E, N au milieu, et un S au début comme à la fin.",
+  "Elle accroche un tableau au mur.",
+  "Elle lit des histoires intéressantes.",
+  "Elle raconte",
+  "Elle raconte : dire une histoire ou ce qui s'est passé : elle raconte une histoire.",
+  "Elle raconte son voyage.",
+  "Elle regarde l'envers du tableau.",
+  "Envers",
+  "Essaie de dire la phrase au passé.",
+  "Il a mis son bonnet à l'envers.",
+  "Il cherche",
+  "Il cherche : essayer de trouver quelque chose : il cherche son pinceau.",
+  "Il cherche le sens du tableau, à l'endroit comme à l'envers.",
+  "Il cherche son petit frère.",
+  "Il montre les trois couleurs primaires. Le jaune lumineux est à gauche, avec des lignes droites. Le rouge est au centre. Le bleu sombre est à droite, avec des lignes courbes.",
+  "Il raconte des histoires intéressantes.",
+  "Il y a une lettre muette tout à la fin.",
+  "Imagine que la chose est à toi.",
+  "Intéressantes",
+  "Intéressantes : qui donnent envie d'écouter ou d'en savoir plus : des histoires intéressantes.",
+  "Jaune-rouge-bleu",
+  "Je ne comprends pas le sens de ce mot.",
+  "Je peux dire mon pinceau : j'écris son, sans T.",
+  "Je peux dire « étaient »",
+  "Jour",
+  "Kandinsky disait qu'il voyait la musique en couleurs.",
+  "L'atelier du peintre",
+  "L'envers : le côté qu'on ne montre pas d'habitude, le contraire de l'endroit.",
+  "La dictée. Choisis le mot bien écrit.",
+  "La dictée. Un jour, le peintre regarde son tableau à l'envers, dans son atelier.",
+  "La fin s'écrit comme dans bateau.",
+  "La maîtresse raconte une histoire.",
+  "La première lettre revient à la fin du mot.",
+  "Le chat cherche la souris.",
+  "Le mot finit par une lettre muette.",
+  "Le mot s'arrête sur la lettre qu'on entend en dernier.",
+  "Le même son revient deux fois, écrit avec les deux mêmes lettres.",
+  "Le peintre cherche son pinceau dans l'atelier.",
+  "Le peintre raconte qu'il cherche alors une nouvelle façon de peindre.",
+  "Le peintre travaille dans un atelier.",
+  "Le sens : ce que quelque chose veut dire.",
+  "Le son che s'écrit deux fois avec C, H. Et un E muet à la fin.",
+  "Le son ou s'écrit O, U. Le mot finit par un R, sans E après.",
+  "Le tableau. Jaune-rouge-bleu a été peint par Vassily Kandinsky en 1925. C'est une huile sur toile. On peut la voir au musée Pompidou, à Paris.",
+  "Les chats sont sur le mur : si je peux dire étaient, j'écris sont avec un T.",
+  "Les couleurs sont vives : les couleurs étaient vives.",
+  "Les couleurs sont vives et le peintre aime son tableau.",
+  "Les formes et les couleurs sont débarrassées de leur sens.",
+  "Les formes et les couleurs sont débarrassées de leur sens. Elles sont très intéressantes.",
+  "Les formes étaient colorées : sont est le verbe être.",
+  "Les huit mots à savoir écrire : raconte, jour, atelier, tableau, l'envers, le sens, intéressantes, cherche.",
+  "Les lignes étaient droites : c'est le verbe être.",
+  "Les livres sont posés sur la table.",
+  "Les tableaux sont dans l'atelier.",
+  "On écrit : atelier, avec un seul T et un seul L.",
+  "On écrit : cherche, avec deux fois C, H.",
+  "On écrit : envers, avec un S muet.",
+  "On écrit : intéressantes, avec un seul R et deux S.",
+  "On écrit : jour, avec O, U, R.",
+  "On écrit : raconte, avec un seul C et O, N.",
+  "On écrit : sens, avec E, N et un S à la fin.",
+  "On écrit : tableau, avec E, A, U à la fin.",
+  "Par quel mot puis-je remplacer « son », sans T, pour vérifier ?",
+  "Par quel mot puis-je remplacer « sont », avec un T, pour vérifier ?",
+  "Parce qu'il y a un seul peintre",
+  "Pense à la fin du mot bateau.",
+  "Pense à la règle du S entre deux voyelles.",
+  "Peux-tu dire « mon avion » ?",
+  "Peux-tu dire « étaient » à la place ?",
+  "Pour vérifier, je le remplace par mon : mon atelier. Si je peux dire mon, j'écris S, O, N.",
+  "Pour vérifier, je mets la phrase au passé : les couleurs étaient vives. Si je peux dire étaient, j'écris S, O, N, T.",
+  "Pourquoi écrit-on « son », sans T, dans « Le peintre range son atelier » ?",
+  "Quel mot change si je dis la phrase au passé ?",
+  "Quel mot est bien écrit ?",
+  "Raconte",
+  "Remets la phrase de la dictée dans l'ordre.",
+  "Sens",
+  "Ses parents sont fâchés.",
+  "Si je peux dire « mon », j'écris S, O, N.",
+  "Si je peux dire « étaient », j'écris S, O, N, T.",
+  "Son",
+  "Son : le sien : son, sans T, est un déterminant possessif qui veut dire le sien : son atelier, son chien.",
+  "Son atelier : je peux dire mon atelier.",
+  "Son atelier, c'est le sien. Je peux dire : mon atelier.",
+  "Son cartable, c'est le sien : si je peux dire mon, j'écris son sans T.",
+  "Son ou sont ? Essaie de dire « étaient » ou « mon ».",
+  "Son, comme mon",
+  "Son, sans T, est un déterminant possessif. Il veut dire : le sien. Le peintre range son atelier.",
+  "Sont",
+  "Sont : le verbe être : sont, avec un T, c'est le verbe être au présent avec ils ou elles : les formes sont colorées.",
+  "Sont, avec un T à la fin, c'est le verbe être au présent, avec ils ou elles : les couleurs sont vives.",
+  "Sont, comme étaient",
+  "Tableau",
+  "Ton pull est à l'envers.",
+  "Trois lettres pour le son o, comme à la fin de bateau.",
+  "Tu connais toute la leçon : son et sont, les mots, et le tableau de Kandinsky !",
+  "Un accent aigu, un seul R, deux S. À la fin, E, S : le mot est au féminin pluriel.",
+  "Un accent, un seul R, deux S, et la marque du féminin pluriel.",
+  "Un atelier : la pièce où un peintre ou un artisan travaille.",
+  "Un jour : le moment où il fait clair, entre le matin et le soir.",
+  "Un jour, le peintre",
+  "Un jour, le peintre regarde son tableau à l'envers.",
+  "Un seul C. Le son on s'écrit O, N. Et un E muet à la fin.",
+  "Un seul T et un seul L. La fin s'écrit I, E, R.",
+  "Un tableau : une peinture faite sur une toile, qu'on accroche au mur.",
+  "Vrai ou faux ? Dans « Il prend son pinceau », on écrit « sont » avec un T.",
+  "Vrai ou faux ? Dans « Les lignes sont droites », je peux dire « étaient » : j'écris « sont » avec un T.",
+  "atelier",
+  "avaient",
+  "cherche",
+  "colorées",
+  "eau",
+  "envers",
+  "formes",
+  "intéressantes",
+  "jour",
+  "les",
+  "mon",
+  "raconte",
+  "regarde son tableau",
+  "rs",
+  "sens",
+  "ses",
+  "son",
+  "sont",
+  "sous",
+  "ss",
+  "tableau",
+  "À qui est l'atelier ?",
+  "À qui est le voyage ? Essaie avec « mon ».",
+  "Écoute bien : ra, con, te. Une seule lettre fait le son que.",
+  "à l'envers.",
+  "étaient"
+ ]
+}

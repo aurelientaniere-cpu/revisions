@@ -2881,7 +2881,7 @@
    "w": 768,
    "h": 768,
    "out_w": 600,
-   "seed": 42
+   "seed": 7
   },
   "cluny": {
    "prompt": "the great medieval abbey of Cluny seen from above: many stone buildings with round arches, a main church with several octagonal towers, green hills",
@@ -2923,7 +2923,7 @@
    "w": 768,
    "h": 768,
    "out_w": 600,
-   "seed": 42
+   "seed": 11
   },
   "marchand": {
    "prompt": "a medieval merchant behind his market stall selling colorful cloth and baskets, smiling",
@@ -2937,7 +2937,7 @@
    "w": 768,
    "h": 768,
    "out_w": 600,
-   "seed": 42
+   "seed": 7
   },
   "eglise": {
    "prompt": "a medieval town church with a bell tower, bells ringing, townspeople walking to it",
@@ -2993,7 +2993,7 @@
    "w": 768,
    "h": 768,
    "out_w": 600,
-   "seed": 42
+   "seed": 11
   },
   "tour": {
    "prompt": "a medieval stone guard tower on a town wall, a guard with a spear looking far away from the top",

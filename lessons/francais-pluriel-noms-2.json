@@ -1,0 +1,1044 @@
+{
+  "id": "francais-pluriel-noms-2",
+  "category": "orthographe",
+  "collections": [
+    "noel"
+  ],
+  "subject": "Français",
+  "title": "Le pluriel des noms (2)",
+  "subtitle": "Les Très Riches Heures du duc de Berry",
+  "emoji": "📖",
+  "color": "#7a4fb5",
+  "due": "2027-01-05",
+  "ordered": true,
+  "newPerSession": 3,
+  "source": "Orthographe 13, « Le pluriel des noms (2) » : guide du maître (dictée « Les Très Riches Heures du duc de Berry », exercices d'entrainement, dictées flash), histoire des arts.",
+  "summary": [
+    "Pour écrire un nom au pluriel, je regarde comment il finit au singulier.",
+    "Les noms qui finissent par E, A, U prennent un X au pluriel : une peau, des peaux. Un château, des châteaux.",
+    "Les noms qui finissent par A, U prennent aussi un X : un joyau, des joyaux. Sauf des landaus, avec un S.",
+    "Les noms qui finissent par A, L changent : ils finissent par A, U, X au pluriel. Un animal, des animaux. Un cheval, des chevaux.",
+    "Six exceptions gardent le A, L et prennent un S : des bals, des carnavals, des chacals, des festivals, des récitals, des régals.",
+    "Les neuf mots à savoir écrire : avant, l'invention, la main, des peaux, des animaux, parfois, des années, médiévaux, des couleurs.",
+    "La dictée. Avant l'invention de l'imprimerie, les livres étaient recopiés à la main.",
+    "On écrivait sur des peaux d'animaux très fines.",
+    "Parfois, il fallait des années pour finir un seul livre.",
+    "Les peintres médiévaux aimaient les couleurs vives.",
+    "L'œuvre. Les Très Riches Heures du duc de Berry est un livre de prières du Moyen Âge.",
+    "Il a été commencé par les frères de Limbourg et peint à la main sur du parchemin : une peau d'animal très fine.",
+    "Ses petites peintures s'appellent des miniatures. Celle du mois d'août montre des seigneurs qui chassent au faucon, des baigneurs, des paysans aux champs et un château."
+  ],
+  "notions": [
+    {
+      "id": "pl-eau-au",
+      "term": "eau, au",
+      "nom": "les noms en eau et en au : un X au pluriel",
+      "emoji": "🏰",
+      "def": "un nom qui finit par E, A, U ou par A, U prend un X au pluriel : des châteaux, des tuyaux",
+      "noAuto": true,
+      "tip": "Je garde tout le mot et j'ajoute un X : un oiseau, des oiseaux."
+    },
+    {
+      "id": "pl-al",
+      "term": "al",
+      "nom": "les noms en al : A, U, X au pluriel",
+      "emoji": "🐴",
+      "def": "un nom qui finit par A, L finit par A, U, X au pluriel : un cheval, des chevaux",
+      "noAuto": true,
+      "tip": "Le A, L s'en va et devient A, U, X : un animal, des animaux."
+    },
+    {
+      "id": "pl-sauf",
+      "term": "les exceptions",
+      "nom": "les exceptions : un S au pluriel",
+      "emoji": "🎭",
+      "def": "quelques noms gardent un S au pluriel : des landaus, des bals, des carnavals, des chacals, des festivals, des récitals, des régals",
+      "noAuto": true,
+      "tip": "Au bal du carnaval, le chacal en landau fait un régal au festival."
+    },
+    {
+      "id": "peaux",
+      "term": "peaux",
+      "nom": "des peaux",
+      "emoji": "📜",
+      "def": "la peau recouvre le corps des animaux et des personnes ; ici, il y en a plusieurs",
+      "group": "ortho",
+      "noAuto": true,
+      "spell": "pe[au][x]",
+      "tip": "Une peau, des peaux : le nom finit par E, A, U, alors j'ajoute un X."
+    },
+    {
+      "id": "animaux",
+      "term": "animaux",
+      "nom": "des animaux",
+      "emoji": "🐾",
+      "def": "des êtres vivants qui bougent et qui mangent, comme le chien, l'oiseau ou le cheval",
+      "group": "ortho",
+      "noAuto": true,
+      "spell": "anim[aux]",
+      "tip": "Un animal, des animaux : le A, L devient A, U, X."
+    },
+    {
+      "id": "medievaux",
+      "term": "médiévaux",
+      "nom": "médiévaux",
+      "emoji": "⚔️",
+      "def": "du Moyen Âge, quand on parle de plusieurs choses : des châteaux médiévaux",
+      "group": "ortho",
+      "noAuto": true,
+      "spell": "m[é]di[é]v[aux]",
+      "tip": "Médiéval, médiévaux : le A, L devient A, U, X. Et deux E avec un accent."
+    },
+    {
+      "id": "avant",
+      "term": "avant",
+      "nom": "avant",
+      "emoji": "⏪",
+      "def": "plus tôt, quand une chose se passe en premier",
+      "group": "ortho",
+      "noAuto": true,
+      "spell": "a[v]an[t]",
+      "tip": "Un T muet à la fin, comme dans devant."
+    },
+    {
+      "id": "invention",
+      "term": "invention",
+      "nom": "l'invention",
+      "emoji": "💡",
+      "def": "une chose nouvelle que quelqu'un a imaginée et fabriquée pour la première fois",
+      "group": "ortho",
+      "noAuto": true,
+      "spell": "inven[ti]on",
+      "tip": "On entend sion, mais on écrit T, I, O, N. On entend le T dans inventer."
+    },
+    {
+      "id": "main",
+      "term": "main",
+      "nom": "la main",
+      "emoji": "✋",
+      "def": "la partie du corps au bout du bras, avec cinq doigts",
+      "group": "ortho",
+      "noAuto": true,
+      "spell": "m[ai]n",
+      "tip": "Le son in s'écrit ici A, I, N, comme dans le pain et dans demain."
+    },
+    {
+      "id": "parfois",
+      "term": "parfois",
+      "nom": "parfois",
+      "emoji": "🔁",
+      "def": "de temps en temps, pas toujours",
+      "group": "ortho",
+      "noAuto": true,
+      "spell": "par[f]oi[s]",
+      "tip": "Comme une fois : un S muet à la fin. Et parfois s'écrit en un seul mot."
+    },
+    {
+      "id": "annees",
+      "term": "années",
+      "nom": "des années",
+      "emoji": "📅",
+      "def": "une année dure douze mois, d'un anniversaire au suivant ; ici, il y en a plusieurs",
+      "group": "ortho",
+      "noAuto": true,
+      "spell": "a[nn][é]es",
+      "tip": "Deux N, comme dans anniversaire. Puis É, E, et un S au pluriel."
+    },
+    {
+      "id": "couleurs",
+      "term": "couleurs",
+      "nom": "des couleurs",
+      "emoji": "🎨",
+      "def": "le rouge, le bleu, le jaune, le vert : ce que l'on voit sur une peinture",
+      "group": "ortho",
+      "noAuto": true,
+      "spell": "cou[l]eur[s]",
+      "tip": "Un seul L. Et un S à la fin quand il y en a plusieurs."
+    }
+  ],
+  "cards": [
+    {
+      "id": "pn2-eau",
+      "name": "Des châteaux, des tuyaux",
+      "emoji": "🏰",
+      "color": "#5b7fd6",
+      "notions": [
+        "pl-eau-au"
+      ],
+      "image": "pl-eau-au",
+      "desc": "Un nom en eau ou en au prend un X au pluriel."
+    },
+    {
+      "id": "pn2-al",
+      "name": "Un cheval, des chevaux",
+      "emoji": "🐴",
+      "color": "#c0703c",
+      "notions": [
+        "pl-al"
+      ],
+      "image": "pl-al",
+      "desc": "Un nom en al finit par A, U, X au pluriel."
+    },
+    {
+      "id": "pn2-sauf",
+      "name": "Le bal des exceptions",
+      "emoji": "🎭",
+      "color": "#d65d8a",
+      "notions": [
+        "pl-sauf"
+      ],
+      "image": "pl-sauf",
+      "desc": "Des bals, des carnavals, des chacals, des festivals, des récitals, des régals, des landaus : un S."
+    },
+    {
+      "id": "pn2-animaux",
+      "name": "Les peaux des animaux",
+      "emoji": "🐾",
+      "color": "#2f9e6a",
+      "notions": [
+        "peaux",
+        "animaux"
+      ],
+      "image": "animaux",
+      "desc": "Une peau, des peaux. Un animal, des animaux. Deux pluriels avec un X."
+    },
+    {
+      "id": "pn2-medievaux",
+      "name": "Des années médiévales",
+      "emoji": "⚔️",
+      "color": "#8e5bd6",
+      "notions": [
+        "medievaux",
+        "annees"
+      ],
+      "image": "medievaux",
+      "desc": "Médiéval veut dire : du Moyen Âge. Au pluriel : des châteaux médiévaux."
+    },
+    {
+      "id": "pn2-invention",
+      "name": "Avant l'invention",
+      "emoji": "💡",
+      "color": "#3fa3c4",
+      "notions": [
+        "avant",
+        "invention",
+        "parfois"
+      ],
+      "image": "invention",
+      "desc": "Avant l'invention de l'imprimerie, il fallait parfois des années pour faire un livre."
+    },
+    {
+      "id": "pn2-couleurs",
+      "name": "Les couleurs à la main",
+      "emoji": "🎨",
+      "color": "#e0792b",
+      "notions": [
+        "main",
+        "couleurs"
+      ],
+      "image": "couleurs",
+      "desc": "Chaque page était peinte à la main, avec des couleurs très vives."
+    },
+    {
+      "id": "pn2-legende",
+      "name": "Les Très Riches Heures",
+      "emoji": "📖",
+      "color": "#f5b700",
+      "notions": "all",
+      "level": 3,
+      "legend": true,
+      "image": "heures",
+      "desc": "Tu connais toute la leçon : les pluriels en X, les exceptions, les mots, et le livre du duc de Berry !"
+    }
+  ],
+  "items": [
+    {
+      "type": "qcm",
+      "spell": true,
+      "diff": 2,
+      "notions": [
+        "peaux"
+      ],
+      "q": "Quel mot est bien écrit ?",
+      "choices": [
+        "peaux",
+        "peaus",
+        "paux",
+        "peauxs",
+        "peos",
+        "paus"
+      ],
+      "hint": "Pense au singulier : une peau. Que faut-il ajouter au pluriel ?",
+      "explain": "On écrit : peaux, avec E, A, U, puis un X."
+    },
+    {
+      "type": "ecrire",
+      "mode": "memo",
+      "diff": 2,
+      "notions": [
+        "peaux"
+      ],
+      "word": "peaux",
+      "say": "Les pages sont faites avec des peaux très fines."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "peaux"
+      ],
+      "word": "peaux",
+      "say": "Les pages sont faites avec des peaux très fines."
+    },
+    {
+      "type": "qcm",
+      "spell": true,
+      "diff": 2,
+      "notions": [
+        "animaux"
+      ],
+      "q": "Quel mot est bien écrit ?",
+      "choices": [
+        "animaux",
+        "animals",
+        "animaus",
+        "animauxs",
+        "animeaux",
+        "annimaux"
+      ],
+      "hint": "Pense au singulier : un animal. Que devient la fin du nom au pluriel ?",
+      "explain": "On écrit : animaux, avec A, U, X à la fin."
+    },
+    {
+      "type": "ecrire",
+      "mode": "memo",
+      "diff": 2,
+      "notions": [
+        "animaux"
+      ],
+      "word": "animaux",
+      "say": "Les animaux courent dans la forêt."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "animaux"
+      ],
+      "word": "animaux",
+      "say": "Les animaux courent dans la forêt."
+    },
+    {
+      "type": "qcm",
+      "spell": true,
+      "diff": 2,
+      "notions": [
+        "medievaux"
+      ],
+      "q": "Quel mot est bien écrit ?",
+      "choices": [
+        "médiévaux",
+        "médiévals",
+        "médiévaus",
+        "médiévauxs",
+        "médiéveaux",
+        "médiévos"
+      ],
+      "hint": "Pense au singulier : médiéval. Que devient la fin du mot au pluriel ?",
+      "explain": "On écrit : médiévaux, avec A, U, X à la fin."
+    },
+    {
+      "type": "ecrire",
+      "mode": "memo",
+      "diff": 2,
+      "notions": [
+        "medievaux"
+      ],
+      "word": "médiévaux",
+      "say": "Ce sont des châteaux médiévaux."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "medievaux"
+      ],
+      "word": "médiévaux",
+      "say": "Ce sont des châteaux médiévaux."
+    },
+    {
+      "type": "qcm",
+      "spell": true,
+      "diff": 2,
+      "notions": [
+        "avant"
+      ],
+      "q": "Quel mot est bien écrit ?",
+      "choices": [
+        "avant",
+        "avan",
+        "avand",
+        "avans",
+        "havant",
+        "avantt"
+      ],
+      "hint": "Il y a une lettre muette à la fin, la même que dans devant.",
+      "explain": "On écrit : avant, avec un T muet à la fin."
+    },
+    {
+      "type": "ecrire",
+      "mode": "memo",
+      "diff": 2,
+      "notions": [
+        "avant"
+      ],
+      "word": "avant",
+      "say": "Je me lave les mains avant le repas."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "avant"
+      ],
+      "word": "avant",
+      "say": "Je me lave les mains avant le repas."
+    },
+    {
+      "type": "qcm",
+      "spell": true,
+      "diff": 2,
+      "notions": [
+        "invention"
+      ],
+      "q": "Quel mot est bien écrit ?",
+      "choices": [
+        "invention",
+        "invension",
+        "invantion",
+        "invencion",
+        "inventtion",
+        "envention"
+      ],
+      "hint": "Pense au verbe inventer : quelle lettre entends-tu avant la fin ?",
+      "explain": "On écrit : invention, avec T, I, O, N."
+    },
+    {
+      "type": "ecrire",
+      "mode": "memo",
+      "diff": 2,
+      "notions": [
+        "invention"
+      ],
+      "word": "invention",
+      "say": "L'imprimerie est une grande invention."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "invention"
+      ],
+      "word": "invention",
+      "say": "L'imprimerie est une grande invention."
+    },
+    {
+      "type": "qcm",
+      "spell": true,
+      "diff": 2,
+      "notions": [
+        "main"
+      ],
+      "q": "Quel mot est bien écrit ?",
+      "choices": [
+        "main",
+        "mein",
+        "meint",
+        "meain",
+        "mayn",
+        "mainn"
+      ],
+      "hint": "Le son in s'écrit ici comme dans le pain.",
+      "explain": "On écrit : main, avec A, I, N."
+    },
+    {
+      "type": "ecrire",
+      "mode": "memo",
+      "diff": 2,
+      "notions": [
+        "main"
+      ],
+      "word": "main",
+      "say": "Ce livre est peint à la main."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "main"
+      ],
+      "word": "main",
+      "say": "Ce livre est peint à la main."
+    },
+    {
+      "type": "qcm",
+      "spell": true,
+      "diff": 2,
+      "notions": [
+        "parfois"
+      ],
+      "q": "Quel mot est bien écrit ?",
+      "choices": [
+        "parfois",
+        "parfoi",
+        "parfoit",
+        "parfoix",
+        "parfoie",
+        "parffois"
+      ],
+      "hint": "Pense au mot fois : quelle lettre muette le termine ?",
+      "explain": "On écrit : parfois, avec un S muet à la fin, comme une fois."
+    },
+    {
+      "type": "ecrire",
+      "mode": "memo",
+      "diff": 2,
+      "notions": [
+        "parfois"
+      ],
+      "word": "parfois",
+      "say": "Le seigneur part parfois à la chasse."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "parfois"
+      ],
+      "word": "parfois",
+      "say": "Le seigneur part parfois à la chasse."
+    },
+    {
+      "type": "qcm",
+      "spell": true,
+      "diff": 2,
+      "notions": [
+        "annees"
+      ],
+      "q": "Quel mot est bien écrit ?",
+      "choices": [
+        "années",
+        "anées",
+        "annés",
+        "annéez",
+        "hannées",
+        "anés"
+      ],
+      "hint": "Pense au mot anniversaire. Et regarde bien la fin du mot.",
+      "explain": "On écrit : années, avec deux N, puis É, E, S."
+    },
+    {
+      "type": "ecrire",
+      "mode": "memo",
+      "diff": 2,
+      "notions": [
+        "annees"
+      ],
+      "word": "années",
+      "say": "Les peintres ont travaillé pendant des années."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "annees"
+      ],
+      "word": "années",
+      "say": "Les peintres ont travaillé pendant des années."
+    },
+    {
+      "type": "qcm",
+      "spell": true,
+      "diff": 2,
+      "notions": [
+        "couleurs"
+      ],
+      "q": "Quel mot est bien écrit ?",
+      "choices": [
+        "couleurs",
+        "couleures",
+        "coulleurs",
+        "coulers",
+        "couleurx",
+        "kouleurs"
+      ],
+      "hint": "Il y en a plusieurs : regarde bien la fin du mot.",
+      "explain": "On écrit : couleurs, avec un seul L et un S à la fin."
+    },
+    {
+      "type": "ecrire",
+      "mode": "memo",
+      "diff": 2,
+      "notions": [
+        "couleurs"
+      ],
+      "word": "couleurs",
+      "say": "Les couleurs de cette image sont très belles."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "couleurs"
+      ],
+      "word": "couleurs",
+      "say": "Les couleurs de cette image sont très belles."
+    },
+    {
+      "type": "qcm",
+      "spell": true,
+      "diff": 2,
+      "notions": [
+        "pl-al"
+      ],
+      "q": "Quel est le pluriel de « un cheval » ?",
+      "choices": [
+        "des chevaux",
+        "des chevals",
+        "des chevaus",
+        "des chevauxs",
+        "des chevales"
+      ],
+      "hint": "Regarde la fin du nom au singulier : A, L.",
+      "explain": "Un cheval, des chevaux : le A, L devient A, U, X."
+    },
+    {
+      "type": "qcm",
+      "spell": true,
+      "diff": 2.5,
+      "notions": [
+        "pl-sauf"
+      ],
+      "q": "Quel est le pluriel de « un landau » ?",
+      "choices": [
+        "des landaus",
+        "des landaux",
+        "des landeaux",
+        "des landauxs",
+        "des landos"
+      ],
+      "hint": "Attention, ce nom fait partie des exceptions.",
+      "explain": "Un landau, des landaus : c'est une exception, avec un S."
+    },
+    {
+      "type": "qcm",
+      "diff": 2.5,
+      "notions": [
+        "pl-sauf",
+        "pl-al"
+      ],
+      "q": "Lequel de ces noms ne prend PAS de X au pluriel ?",
+      "choices": [
+        "un carnaval",
+        "un journal",
+        "un bateau",
+        "un tuyau"
+      ],
+      "hint": "Cherche l'exception : elle fait comme un bal.",
+      "explain": "Des carnavals, avec un S. Mais des journaux, des bateaux, des tuyaux."
+    },
+    {
+      "type": "qcm",
+      "diff": 2,
+      "notions": [
+        "pl-eau-au"
+      ],
+      "q": "Pour bien écrire « des tuyaux », que dois-je regarder ?",
+      "choices": [
+        "La fin du nom au singulier",
+        "La première lettre du nom",
+        "Le nombre de lettres du nom",
+        "Si le nom est masculin ou féminin"
+      ],
+      "hint": "Dis le nom au singulier : un tuyau. Qu'est-ce qui compte pour choisir ?",
+      "explain": "Tuyau finit par A, U : j'ajoute un X."
+    },
+    {
+      "type": "vf",
+      "diff": 2,
+      "notions": [
+        "pl-eau-au"
+      ],
+      "q": "Au pluriel, « un oiseau » s'écrit avec un X à la fin.",
+      "answer": true,
+      "explain": "Un oiseau, des oiseaux : les noms en E, A, U prennent un X."
+    },
+    {
+      "type": "vf",
+      "diff": 2.5,
+      "notions": [
+        "pl-sauf"
+      ],
+      "q": "Tous les noms qui finissent par A, L s'écrivent avec A, U, X au pluriel.",
+      "answer": false,
+      "explain": "Pas tous : des bals, des carnavals, des chacals, des festivals, des récitals, des régals."
+    },
+    {
+      "type": "placer",
+      "layout": "tri",
+      "diff": 2,
+      "sample": 8,
+      "notions": [
+        "pl-eau-au",
+        "pl-al",
+        "pl-sauf"
+      ],
+      "q": "Comment finit chaque nom au pluriel ? Regarde la fin du nom.",
+      "explain": "Eau et au : un X. Al : A, U, X. Les exceptions : un S.",
+      "targets": [
+        {
+          "id": "x",
+          "label": "j'ajoute x",
+          "emoji": "🏰",
+          "color": "#5b7fd6"
+        },
+        {
+          "id": "aux",
+          "label": "al devient aux",
+          "emoji": "🐴",
+          "color": "#c0703c"
+        },
+        {
+          "id": "s",
+          "label": "exception : j'ajoute s",
+          "emoji": "🎭",
+          "color": "#d65d8a"
+        }
+      ],
+      "tokens": [
+        {
+          "text": "peau",
+          "target": "x"
+        },
+        {
+          "text": "château",
+          "target": "x"
+        },
+        {
+          "text": "oiseau",
+          "target": "x"
+        },
+        {
+          "text": "tuyau",
+          "target": "x"
+        },
+        {
+          "text": "animal",
+          "target": "aux"
+        },
+        {
+          "text": "cheval",
+          "target": "aux"
+        },
+        {
+          "text": "journal",
+          "target": "aux"
+        },
+        {
+          "text": "métal",
+          "target": "aux"
+        },
+        {
+          "text": "bal",
+          "target": "s"
+        },
+        {
+          "text": "carnaval",
+          "target": "s"
+        },
+        {
+          "text": "chacal",
+          "target": "s"
+        },
+        {
+          "text": "festival",
+          "target": "s"
+        },
+        {
+          "text": "landau",
+          "target": "s"
+        }
+      ]
+    },
+    {
+      "type": "placer",
+      "layout": "phrase",
+      "diff": 2,
+      "notions": [
+        "avant",
+        "invention",
+        "main"
+      ],
+      "q": "Remets la phrase de la dictée dans l'ordre.",
+      "targets": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ],
+      "tokens": [
+        {
+          "text": "Avant l'invention de l'imprimerie,",
+          "target": "1"
+        },
+        {
+          "text": "les livres étaient recopiés",
+          "target": "2"
+        },
+        {
+          "text": "à la main.",
+          "target": "3"
+        }
+      ]
+    },
+    {
+      "type": "trous",
+      "diff": 2,
+      "notions": [
+        "pl-al",
+        "animaux",
+        "avant"
+      ],
+      "text": [
+        "[Avant|Avan|Avand], les seigneurs chassaient des [animaux|animals|animaus] dans la forêt."
+      ],
+      "q": "La dictée. Choisis le mot bien écrit."
+    },
+    {
+      "type": "trous",
+      "diff": 2.5,
+      "notions": [
+        "pl-eau-au",
+        "peaux",
+        "couleurs",
+        "parfois"
+      ],
+      "text": [
+        "On écrivait sur des [peaux|peaus|peauxs] très fines.",
+        "Les [couleurs|couleures|coulleurs] brillent [parfois|parfoi|parfoit] comme de l'or."
+      ],
+      "q": "La dictée. Choisis le mot bien écrit."
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 2,
+      "notions": [
+        "pl-al",
+        "animaux"
+      ],
+      "text": "La forêt est pleine d'anim[aux].",
+      "hint": "Je cherche la fin du nom au singulier : un animal."
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 2.5,
+      "notions": [
+        "pl-al",
+        "animaux"
+      ],
+      "text": "Le lapin est un petit anim[al].",
+      "hint": "Un seul ou plusieurs ? Regarde le petit mot devant le nom."
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 2,
+      "notions": [
+        "pl-eau-au",
+        "peaux"
+      ],
+      "text": "Les pages du livre sont des pe[aux] très fines.",
+      "hint": "Je cherche la fin du nom au singulier : une peau."
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 2.5,
+      "notions": [
+        "pl-eau-au",
+        "peaux"
+      ],
+      "text": "Le parchemin est une pe[au] d'animal.",
+      "hint": "Une seule ou plusieurs ? Regarde le petit mot devant le nom."
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 2,
+      "notions": [
+        "pl-al",
+        "medievaux"
+      ],
+      "text": "On visite des châteaux médiév[aux].",
+      "hint": "Je cherche la fin du mot au singulier : un château médiéval."
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 2,
+      "notions": [
+        "couleurs"
+      ],
+      "text": "Le peintre choisit de belles couleur[s].",
+      "hint": "Il y en a plusieurs : quelle lettre faut-il à la fin ?"
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 2,
+      "notions": [
+        "annees"
+      ],
+      "text": "Le livre a été peint pendant des a[nn]ées.",
+      "hint": "Pense au mot anniversaire."
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 2,
+      "notions": [
+        "main"
+      ],
+      "text": "Les livres étaient recopiés à la m[ai]n.",
+      "hint": "Le son in s'écrit ici comme dans le pain."
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 2,
+      "notions": [
+        "avant"
+      ],
+      "text": "Avan[t] l'imprimerie, les livres étaient rares.",
+      "hint": "Il manque une lettre muette, la même qu'à la fin de devant."
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 2,
+      "notions": [
+        "invention"
+      ],
+      "text": "L'inven[ti]on de l'imprimerie a tout changé.",
+      "hint": "Pense au verbe inventer."
+    },
+    {
+      "type": "ecrire",
+      "mode": "trou",
+      "diff": 2,
+      "notions": [
+        "parfois"
+      ],
+      "text": "Un oiseau se pose parfoi[s] sur la tour.",
+      "hint": "Il manque une lettre muette, la même qu'à la fin de une fois."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "couleurs",
+        "pl-al",
+        "animaux"
+      ],
+      "word": "les couleurs des animaux",
+      "say": "Ce livre montre les couleurs des animaux."
+    },
+    {
+      "type": "ecrire",
+      "mode": "dictee",
+      "diff": 3,
+      "notions": [
+        "pl-eau-au",
+        "peaux",
+        "animaux"
+      ],
+      "word": "les peaux des animaux",
+      "say": "On utilisait les peaux des animaux."
+    }
+  ],
+  "images": {
+    "pl-eau-au": {
+      "prompt": "three small stone castles with pointed blue roofs on green hills, several colorful little birds flying above them, a small wooden boat on a river in front, nothing else",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 11
+    },
+    "pl-al": {
+      "prompt": "two cute brown horses standing side by side in a green meadow, a small rabbit and a hedgehog sitting in the grass in front of them, a wooden fence behind",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 22
+    },
+    "pl-sauf": {
+      "prompt": "a cute jackal wearing a colorful carnival costume and a feathered mask, dancing at a village festival with paper lanterns and garlands, an old fashioned baby pram with big wheels beside it, a table with a big cake",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 55
+    },
+    "animaux": {
+      "prompt": "a group of cute forest animals sitting together in a sunny clearing, a deer, a fox, a rabbit, a hedgehog and a squirrel, tall trees and ferns around them, no people",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 11
+    },
+    "medievaux": {
+      "prompt": "two medieval stone castles with towers and colorful flags on green hills, a cute bear dressed as a knight in shining armor holding a wooden shield in front, a stone bridge over a river",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 22
+    },
+    "invention": {
+      "prompt": "an old wooden printing press in a cozy workshop, a cute mouse wearing a small apron pulling the lever, a pile of identical freshly printed blank pages and closed books on a table, no letters",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 22
+    },
+    "couleurs": {
+      "prompt": "many small clay pots filled with bright paints, red, blue, yellow, green and gold, on a wooden table, fine paintbrushes and a feather beside them, a cute squirrel painter wearing a beret looking at them, no letters",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 11
+    },
+    "heures": {
+      "prompt": "close-up of a medieval painted miniature in gold frame, a colorful countryside scene with a small blue-roofed castle on a hill, riders on horses with falcons, peasants in a field, bright blue sky, only pictures and ornaments, completely blank margins",
+      "w": 768,
+      "h": 768,
+      "out_w": 600,
+      "seed": 11
+    }
+  }
+}

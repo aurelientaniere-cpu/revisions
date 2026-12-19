@@ -1,0 +1,1229 @@
+{
+ "id": "francais-c-cedille",
+ "category": "orthographe",
+ "collections": [
+  "noel"
+ ],
+ "subject": "Français",
+ "title": "Écrire c ou ç",
+ "subtitle": "Le château de Chambord",
+ "emoji": "🏛️",
+ "color": "#b5483f",
+ "due": "2027-01-05",
+ "ordered": true,
+ "newPerSession": 3,
+ "source": "Orthographe 12, « Écrire c ou ç » : guide du maître (dictée « Le château de Chambord », exercices d'entrainement, dictées flash), histoire des arts.",
+ "summary": [
+  "La lettre C fait le son se devant les voyelles E et I : voici, célèbre, les citadelles.",
+  "Pour entendre le son se devant A, O, U, j'écris un C cédille : ça, un garçon, un glaçon.",
+  "Jamais de cédille devant E ou I.",
+  "Les mots à savoir écrire : les Temps modernes, la paix, les citadelles, abandonnées, un palais, le château, il donne, la Renaissance.",
+  "Le texte. La Renaissance est le début des Temps modernes.",
+  "Avec la paix, les citadelles sont abandonnées.",
+  "Les rois préfèrent vivre dans un palais ou dans un beau château.",
+  "Le roi y donne de grandes fêtes.",
+  "Le château. Chambord a été construit à la Renaissance, pour le roi François Premier.",
+  "Il a des centaines de pièces et de cheminées.",
+  "Son grand escalier est double. On peut monter sans croiser ceux qui descendent.",
+  "Avec ses larges fenêtres, c'est un palais pour le plaisir, plus qu'un château fort."
+ ],
+ "notions": [
+  {
+   "id": "c-ei",
+   "term": "c",
+   "nom": "la lettre c : le son se devant e et i",
+   "emoji": "🍒",
+   "def": "devant e et i, le C tout seul fait le son se : cerise, citron, voici",
+   "noAuto": true,
+   "tip": "Jamais de cédille devant E ou I : merci, les citadelles, la Renaissance."
+  },
+  {
+   "id": "c-cedille",
+   "term": "ç",
+   "nom": "C cédille : le son se devant a, o, u",
+   "emoji": "🧊",
+   "def": "devant a, o, u, j'ajoute une cédille sous le C pour entendre le son se : ça, garçon, glaçon",
+   "noAuto": true,
+   "tip": "Sans la cédille, le C devant A, O, U fait le son que, comme dans cabane."
+  },
+  {
+   "id": "temps-modernes",
+   "term": "Temps modernes",
+   "nom": "les Temps modernes",
+   "emoji": "🧭",
+   "def": "la grande époque de l'histoire qui vient juste après le Moyen Âge",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "[T]emp[s] [m]oderne[s]",
+   "tip": "Deux mots. Une majuscule à Temps seulement. Temps finit par P, S. Et un S à la fin de modernes."
+  },
+  {
+   "id": "paix",
+   "term": "paix",
+   "nom": "la paix",
+   "emoji": "🕊️",
+   "def": "le moment où il n'y a plus de guerre",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "pai[x]",
+   "tip": "Un X muet à la fin. Au milieu, A, I."
+  },
+  {
+   "id": "citadelles",
+   "term": "citadelles",
+   "nom": "les citadelles",
+   "emoji": "🏯",
+   "def": "des forteresses qui protègent une ville",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "[c]itade[ll]e[s]",
+   "tip": "Le C est devant un I : pas de cédille. Deux L, et un S car il y en a plusieurs."
+  },
+  {
+   "id": "abandonnees",
+   "term": "abandonnées",
+   "nom": "abandonnées",
+   "emoji": "🕸️",
+   "def": "laissées toutes seules, sans plus personne dedans",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "aban[d]o[nn][ées]",
+   "tip": "Un seul D, deux N. À la fin : É, E, S, car on parle des citadelles."
+  },
+  {
+   "id": "palais",
+   "term": "palais",
+   "nom": "un palais",
+   "emoji": "👑",
+   "def": "une très grande et belle maison, pour un roi ou une reine",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "pa[l]ai[s]",
+   "tip": "Un seul L. Et un S muet à la fin, même quand il n'y en a qu'un."
+  },
+  {
+   "id": "chateau",
+   "term": "château",
+   "nom": "le château",
+   "emoji": "🏰",
+   "def": "une grande demeure avec des tours, pour un roi ou un seigneur",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "ch[â]t[eau]",
+   "tip": "Un petit chapeau sur le A. À la fin, le son o s'écrit E, A, U."
+  },
+  {
+   "id": "donne",
+   "term": "donne",
+   "nom": "il donne",
+   "emoji": "🤲",
+   "def": "du verbe donner : il offre quelque chose à quelqu'un",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "do[nn]e",
+   "tip": "Deux N, comme dans le verbe donner."
+  },
+  {
+   "id": "renaissance",
+   "term": "Renaissance",
+   "nom": "la Renaissance",
+   "emoji": "🎨",
+   "def": "l'époque des grands artistes et des beaux châteaux, au début des Temps modernes",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "Rena[iss]an[c]e",
+   "tip": "Une majuscule, car c'est une époque. Deux S au milieu, puis un C devant le E final."
+  }
+ ],
+ "cards": [
+  {
+   "id": "cc-c",
+   "name": "C comme cerise",
+   "emoji": "🍒",
+   "color": "#d6735b",
+   "notions": [
+    "c-ei"
+   ],
+   "image": "c-ei",
+   "desc": "Cerise, citron, merci : devant e et i, le C suffit."
+  },
+  {
+   "id": "cc-cedille",
+   "name": "C cédille comme glaçon",
+   "emoji": "🧊",
+   "color": "#5b7fd6",
+   "notions": [
+    "c-cedille"
+   ],
+   "image": "c-cedille",
+   "desc": "Glaçon, garçon, ça : devant a, o, u, j'ajoute la cédille."
+  },
+  {
+   "id": "cc-citadelles",
+   "name": "Les citadelles",
+   "emoji": "🏯",
+   "color": "#8a6d3b",
+   "notions": [
+    "citadelles",
+    "abandonnees"
+   ],
+   "image": "citadelles",
+   "desc": "Quand la guerre s'arrête, les citadelles sont abandonnées."
+  },
+  {
+   "id": "cc-paix",
+   "name": "La paix",
+   "emoji": "🕊️",
+   "color": "#3fa3c4",
+   "notions": [
+    "paix"
+   ],
+   "image": "paix",
+   "desc": "On pose les épées : c'est la paix."
+  },
+  {
+   "id": "cc-palais",
+   "name": "Le palais",
+   "emoji": "👑",
+   "color": "#2f9e6a",
+   "notions": [
+    "palais",
+    "donne"
+   ],
+   "image": "palais",
+   "desc": "Le roi donne une fête dans son palais."
+  },
+  {
+   "id": "cc-temps",
+   "name": "Les Temps modernes",
+   "emoji": "🧭",
+   "color": "#8e5bd6",
+   "notions": [
+    "temps-modernes",
+    "renaissance",
+    "chateau"
+   ],
+   "image": "chateau",
+   "desc": "La Renaissance ouvre les Temps modernes : on construit de beaux châteaux."
+  },
+  {
+   "id": "cc-legende",
+   "name": "Le château de Chambord",
+   "emoji": "🏰",
+   "color": "#f5b700",
+   "notions": "all",
+   "level": 3,
+   "legend": true,
+   "image": "chambord",
+   "desc": "Tu connais toute la leçon : c et ç, les mots, et le château de François Premier !"
+  }
+ ],
+ "items": [
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "temps-modernes"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "Temps modernes",
+    "Temp modernes",
+    "Tems modernes",
+    "Tamps modernes",
+    "Temps modairnes",
+    "Temps maudernes"
+   ],
+   "hint": "Pense au mot temps, celui qui passe.",
+   "explain": "On écrit : Temps modernes, avec une majuscule à Temps, qui finit par P, S.",
+   "id": "francais-c-cedille#24203ae5"
+  },
+  {
+   "type": "ecrire",
+   "mode": "copie",
+   "diff": 1.5,
+   "notions": [
+    "temps-modernes"
+   ],
+   "word": "Temps modernes",
+   "say": "Chambord date des Temps modernes.",
+   "id": "francais-c-cedille#3bb554e9"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "temps-modernes"
+   ],
+   "word": "Temps modernes",
+   "say": "Chambord date des Temps modernes.",
+   "id": "francais-c-cedille#3957e641"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "temps-modernes"
+   ],
+   "word": "Temps modernes",
+   "say": "Chambord date des Temps modernes.",
+   "id": "francais-c-cedille#e3f1dee9"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "paix"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "paix",
+    "pai",
+    "pèx",
+    "paixe",
+    "paiz",
+    "pex"
+   ],
+   "hint": "Une lettre muette se cache à la fin.",
+   "explain": "On écrit : paix, avec A, I, et un X muet.",
+   "id": "francais-c-cedille#7a95e1f9"
+  },
+  {
+   "type": "ecrire",
+   "mode": "copie",
+   "diff": 1.5,
+   "notions": [
+    "paix"
+   ],
+   "word": "paix",
+   "say": "Le roi veut la paix.",
+   "id": "francais-c-cedille#2d058255"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "paix"
+   ],
+   "word": "paix",
+   "say": "Le roi veut la paix.",
+   "id": "francais-c-cedille#2afa46b5"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "paix"
+   ],
+   "word": "paix",
+   "say": "Le roi veut la paix.",
+   "id": "francais-c-cedille#9b63f5dd"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "citadelles"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "citadelles",
+    "sitadelles",
+    "çitadelles",
+    "citadeles",
+    "citadèles",
+    "cytadelles"
+   ],
+   "hint": "Regarde la lettre qui suit le C, puis compte les L.",
+   "explain": "On écrit : citadelles, avec un C sans cédille et deux L.",
+   "id": "francais-c-cedille#b1a79c87"
+  },
+  {
+   "type": "ecrire",
+   "mode": "copie",
+   "diff": 1.5,
+   "notions": [
+    "citadelles"
+   ],
+   "word": "citadelles",
+   "say": "Les citadelles protègent les villes.",
+   "id": "francais-c-cedille#e80db203"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "citadelles"
+   ],
+   "word": "citadelles",
+   "say": "Les citadelles protègent les villes.",
+   "id": "francais-c-cedille#e6ebb583"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "citadelles"
+   ],
+   "word": "citadelles",
+   "say": "Les citadelles protègent les villes.",
+   "id": "francais-c-cedille#3a6267e3"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "abandonnees"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "abandonnées",
+    "abandonées",
+    "abendonnées",
+    "abbandonnées",
+    "abantonnées",
+    "abandonnaies"
+   ],
+   "hint": "Compte bien les D et les N.",
+   "explain": "On écrit : abandonnées, avec un seul D et deux N.",
+   "id": "francais-c-cedille#6d9795ec"
+  },
+  {
+   "type": "ecrire",
+   "mode": "copie",
+   "diff": 1.5,
+   "notions": [
+    "abandonnees"
+   ],
+   "word": "abandonnées",
+   "say": "Les vieilles tours sont abandonnées.",
+   "id": "francais-c-cedille#4727584e"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "abandonnees"
+   ],
+   "word": "abandonnées",
+   "say": "Les vieilles tours sont abandonnées.",
+   "id": "francais-c-cedille#d48093f0"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "abandonnees"
+   ],
+   "word": "abandonnées",
+   "say": "Les vieilles tours sont abandonnées.",
+   "id": "francais-c-cedille#e8ec6804"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "palais"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "palais",
+    "palai",
+    "pallais",
+    "palaix",
+    "palait",
+    "palè"
+   ],
+   "hint": "Une lettre muette se cache à la fin.",
+   "explain": "On écrit : palais, avec un seul L et un S muet.",
+   "id": "francais-c-cedille#573d589d"
+  },
+  {
+   "type": "ecrire",
+   "mode": "copie",
+   "diff": 1.5,
+   "notions": [
+    "palais"
+   ],
+   "word": "palais",
+   "say": "Le roi habite un beau palais.",
+   "id": "francais-c-cedille#d055f9a7"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "palais"
+   ],
+   "word": "palais",
+   "say": "Le roi habite un beau palais.",
+   "id": "francais-c-cedille#0024252f"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "palais"
+   ],
+   "word": "palais",
+   "say": "Le roi habite un beau palais.",
+   "id": "francais-c-cedille#a8ef8a1f"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "chateau"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "château",
+    "chateau",
+    "châto",
+    "châtau",
+    "chatteau",
+    "shâteau"
+   ],
+   "hint": "Regarde bien le A, puis la fin du mot.",
+   "explain": "On écrit : château, avec un accent sur le A, et E, A, U à la fin.",
+   "id": "francais-c-cedille#51c1428d"
+  },
+  {
+   "type": "ecrire",
+   "mode": "copie",
+   "diff": 1.5,
+   "notions": [
+    "chateau"
+   ],
+   "word": "château",
+   "say": "Le château a de hautes tours.",
+   "id": "francais-c-cedille#13257488"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "chateau"
+   ],
+   "word": "château",
+   "say": "Le château a de hautes tours.",
+   "id": "francais-c-cedille#aefc0ffa"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "chateau"
+   ],
+   "word": "château",
+   "say": "Le château a de hautes tours.",
+   "id": "francais-c-cedille#7ba4ea1e"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "donne"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "donne",
+    "done",
+    "dônne",
+    "daune",
+    "donnne",
+    "dohne"
+   ],
+   "hint": "Pense au verbe donner.",
+   "explain": "On écrit : donne, avec deux N.",
+   "id": "francais-c-cedille#019dc991"
+  },
+  {
+   "type": "ecrire",
+   "mode": "copie",
+   "diff": 1.5,
+   "notions": [
+    "donne"
+   ],
+   "word": "donne",
+   "say": "Le roi donne une grande fête.",
+   "id": "francais-c-cedille#47a1d5c9"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "donne"
+   ],
+   "word": "donne",
+   "say": "Le roi donne une grande fête.",
+   "id": "francais-c-cedille#29cc97a1"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "donne"
+   ],
+   "word": "donne",
+   "say": "Le roi donne une grande fête.",
+   "id": "francais-c-cedille#c6c6bb49"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "renaissance"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "Renaissance",
+    "Renaisance",
+    "Renaissanse",
+    "Renèssance",
+    "Rennaissance",
+    "Renaissence"
+   ],
+   "hint": "On entend deux fois le son se : il ne s'écrit pas deux fois pareil.",
+   "explain": "On écrit : Renaissance, avec deux S, puis un C devant le E.",
+   "id": "francais-c-cedille#6948f070"
+  },
+  {
+   "type": "ecrire",
+   "mode": "copie",
+   "diff": 1.5,
+   "notions": [
+    "renaissance"
+   ],
+   "word": "Renaissance",
+   "say": "Ce château date de la Renaissance.",
+   "id": "francais-c-cedille#74885c87"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "renaissance"
+   ],
+   "word": "Renaissance",
+   "say": "Ce château date de la Renaissance.",
+   "id": "francais-c-cedille#6d67ef8f"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "renaissance"
+   ],
+   "word": "Renaissance",
+   "say": "Ce château date de la Renaissance.",
+   "id": "francais-c-cedille#9a7f697f"
+  },
+  {
+   "type": "qcm",
+   "diff": 2,
+   "notions": [
+    "c-ei"
+   ],
+   "q": "Pourquoi n'y a-t-il pas de cédille dans « citadelles » ?",
+   "choices": [
+    "Parce que le C est devant un I",
+    "Parce que le mot est trop court",
+    "Parce que le C est au milieu du mot",
+    "Parce que c'est un mot poli"
+   ],
+   "hint": "Regarde la lettre juste après le C.",
+   "explain": "Devant E et I, le C fait déjà le son se.",
+   "id": "francais-c-cedille#8b2df07f"
+  },
+  {
+   "type": "qcm",
+   "diff": 2,
+   "notions": [
+    "c-cedille"
+   ],
+   "q": "Dans « garçon », à quoi sert la cédille ?",
+   "choices": [
+    "À faire le son se devant le O",
+    "À faire le son que devant le O",
+    "À montrer que le mot est au pluriel",
+    "À rendre la lettre muette"
+   ],
+   "hint": "Lis le mot à voix haute, puis imagine-le sans cédille.",
+   "explain": "Sans cédille, le C devant O ferait le son que.",
+   "id": "francais-c-cedille#aaaf0c71"
+  },
+  {
+   "type": "qcm",
+   "diff": 2,
+   "notions": [
+    "c-ei",
+    "c-cedille"
+   ],
+   "q": "Dans quel mot le C ne fait PAS le son se ?",
+   "choices": [
+    "copain",
+    "cerise",
+    "citron",
+    "merci"
+   ],
+   "hint": "Regarde la lettre qui suit chaque C.",
+   "explain": "Devant O, le C sans cédille fait le son que : copain.",
+   "id": "francais-c-cedille#7c72a286"
+  },
+  {
+   "type": "qcm",
+   "diff": 3,
+   "notions": [
+    "c-cedille"
+   ],
+   "q": "Que se passe-t-il si j'oublie la cédille de « reçu » ?",
+   "choices": [
+    "On entend le son que, comme dans reculer",
+    "On entend le son ch, comme dans chat",
+    "Le mot devient un pluriel",
+    "Rien ne change"
+   ],
+   "hint": "Lis le mot sans la cédille, dans ta tête.",
+   "explain": "Devant U, le C seul fait le son que. Il faut la cédille.",
+   "id": "francais-c-cedille#4b6729fc"
+  },
+  {
+   "type": "vf",
+   "diff": 2,
+   "notions": [
+    "c-ei"
+   ],
+   "q": "On peut mettre une cédille devant un E.",
+   "answer": false,
+   "explain": "Jamais de cédille devant E ou I : le C fait déjà le son se.",
+   "id": "francais-c-cedille#d3d8c859"
+  },
+  {
+   "type": "vf",
+   "diff": 2,
+   "notions": [
+    "c-cedille"
+   ],
+   "q": "Dans « glaçon », la cédille est devant un O.",
+   "answer": true,
+   "explain": "Devant A, O, U, la cédille donne le son se.",
+   "id": "francais-c-cedille#962ce204"
+  },
+  {
+   "type": "placer",
+   "layout": "tri",
+   "diff": 2,
+   "sample": 8,
+   "notions": [
+    "c-ei",
+    "c-cedille"
+   ],
+   "q": "Range chaque mot. Regarde la lettre qui suit le C.",
+   "explain": "Devant E et I, le C suffit. Devant A, O, U, il faut la cédille.",
+   "targets": [
+    {
+     "id": "c",
+     "label": "c (devant e, i)",
+     "emoji": "🍒",
+     "color": "#d6735b"
+    },
+    {
+     "id": "cc",
+     "label": "ç (devant a, o, u)",
+     "emoji": "🧊",
+     "color": "#5b7fd6"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "cerise",
+     "target": "c"
+    },
+    {
+     "text": "citron",
+     "target": "c"
+    },
+    {
+     "text": "citadelles",
+     "target": "c"
+    },
+    {
+     "text": "cinéma",
+     "target": "c"
+    },
+    {
+     "text": "ciel",
+     "target": "c"
+    },
+    {
+     "text": "merci",
+     "target": "c"
+    },
+    {
+     "text": "décembre",
+     "target": "c"
+    },
+    {
+     "text": "Renaissance",
+     "target": "c"
+    },
+    {
+     "text": "garçon",
+     "target": "cc"
+    },
+    {
+     "text": "leçon",
+     "target": "cc"
+    },
+    {
+     "text": "façade",
+     "target": "cc"
+    },
+    {
+     "text": "reçu",
+     "target": "cc"
+    },
+    {
+     "text": "maçon",
+     "target": "cc"
+    },
+    {
+     "text": "glaçon",
+     "target": "cc"
+    },
+    {
+     "text": "français",
+     "target": "cc"
+    },
+    {
+     "text": "ça",
+     "target": "cc"
+    }
+   ],
+   "id": "francais-c-cedille#04975178"
+  },
+  {
+   "type": "placer",
+   "layout": "phrase",
+   "diff": 2,
+   "notions": [
+    "paix",
+    "citadelles",
+    "abandonnees"
+   ],
+   "q": "Remets la phrase dans l'ordre.",
+   "targets": [
+    {
+     "id": "1"
+    },
+    {
+     "id": "2"
+    },
+    {
+     "id": "3"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "Avec la paix,",
+     "target": "1"
+    },
+    {
+     "text": "les citadelles",
+     "target": "2"
+    },
+    {
+     "text": "sont abandonnées.",
+     "target": "3"
+    }
+   ],
+   "id": "francais-c-cedille#61a29409"
+  },
+  {
+   "type": "trous",
+   "diff": 2,
+   "notions": [
+    "c-ei",
+    "c-cedille"
+   ],
+   "q": "C ou C cédille ? Regarde la lettre qui suit.",
+   "text": [
+    "Le [garçon|garcon|garson] visite les [citadelles|çitadelles|sitadelles].",
+    "[Voici|Voiçi|Voissi] un palais de la [Renaissance|Renaissançe|Renaissanse]."
+   ],
+   "id": "francais-c-cedille#534e297e"
+  },
+  {
+   "type": "trous",
+   "diff": 3,
+   "notions": [
+    "c-ei",
+    "c-cedille"
+   ],
+   "q": "C ou C cédille ? Regarde la lettre qui suit.",
+   "text": [
+    "Le [maçon|macon|masson] répare le palais.",
+    "Au-dessus du château, le [ciel|çiel|siel] est tout bleu."
+   ],
+   "id": "francais-c-cedille#daf0c706"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "c-ei",
+    "citadelles"
+   ],
+   "text": "Les [c]itadelles sont en haut.",
+   "hint": "La lettre qui suit est un I.",
+   "id": "francais-c-cedille#3aba115a"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "c-ei",
+    "renaissance"
+   ],
+   "text": "C'est la Renaissan[c]e.",
+   "hint": "La lettre qui suit est un E.",
+   "id": "francais-c-cedille#e2b4f720"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "paix"
+   ],
+   "text": "Le roi signe la pai[x].",
+   "hint": "C'est une lettre muette.",
+   "id": "francais-c-cedille#d9e1b165"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "palais"
+   ],
+   "text": "Le roi vit dans un palai[s].",
+   "hint": "C'est une lettre muette.",
+   "id": "francais-c-cedille#1702fc62"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "donne"
+   ],
+   "text": "Il me do[nn]e la main.",
+   "hint": "Pense au verbe donner.",
+   "id": "francais-c-cedille#2c9dead4"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "chateau"
+   ],
+   "text": "Le ch[â]teau a des tours.",
+   "hint": "On entend le son a.",
+   "id": "francais-c-cedille#517cc863"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 3,
+   "notions": [
+    "abandonnees"
+   ],
+   "text": "Les tours sont abandonn[ées].",
+   "hint": "Les tours : c'est féminin, et il y en a plusieurs.",
+   "id": "francais-c-cedille#d4198225"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 3,
+   "notions": [
+    "temps-modernes"
+   ],
+   "text": "C'est le début des [Temps modernes].",
+   "hint": "Deux mots, et une seule majuscule.",
+   "id": "francais-c-cedille#93b134f3"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "citadelles",
+    "abandonnees"
+   ],
+   "word": "les citadelles abandonnées",
+   "say": "On visite les citadelles abandonnées.",
+   "id": "francais-c-cedille#2f49afba"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "palais",
+    "renaissance"
+   ],
+   "word": "un palais de la Renaissance",
+   "say": "Chambord est un palais de la Renaissance.",
+   "id": "francais-c-cedille#7de1962e"
+  }
+ ],
+ "images": {
+  "c-ei": {
+   "prompt": "a wicker basket full of red cherries and two yellow lemons on a wooden table, a cute small mouse sitting next to the basket holding one cherry",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 11
+  },
+  "c-cedille": {
+   "prompt": "a cute penguin wearing a red scarf holding a tall glass of lemonade full of ice cubes, big ice cubes on the snow around it, an igloo behind",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 22
+  },
+  "citadelles": {
+   "prompt": "an old stone fortress with thick walls and square towers on top of a rocky hill above a small town, empty and quiet, green ivy growing on the walls, birds flying around the towers",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 11
+  },
+  "paix": {
+   "prompt": "a cute rabbit knight and a cute fox knight shaking hands and smiling in a flowery meadow, their wooden shields left on the grass, a white dove flying above them",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 22
+  },
+  "palais": {
+   "prompt": "an elegant white stone palace with many large windows and a garden with a fountain, a cute fox wearing a green velvet jacket and a small golden crown standing at the big door",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 11
+  },
+  "chateau": {
+   "prompt": "a fairytale castle with round towers and pointed blue slate roofs beside a calm river, a stone bridge, a cute orange cat wearing a small blue cape walking on the bridge",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 22
+  },
+  "chambord": {
+   "prompt": "a grand French Renaissance castle of white stone with four big round towers, grey slate roofs and dozens of tall chimneys and turrets, reflected in a calm canal, green park and forest around, morning light",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 11
+  }
+ },
+ "speech": [
+  "Abandonnées",
+  "Abandonnées : laissées toutes seules, sans plus personne dedans.",
+  "Au-dessus du château, le ciel est tout bleu.",
+  "Avec la paix,",
+  "Avec la paix, les citadelles sont abandonnées.",
+  "Avec ses larges fenêtres, c'est un palais pour le plaisir, plus qu'un château fort.",
+  "C",
+  "C comme cerise",
+  "C cédille : le son se devant a, o, u : devant a, o, u, j'ajoute une cédille sous le C pour entendre le son se : ça, garçon, glaçon.",
+  "C cédille comme glaçon",
+  "C ou C cédille ? Regarde la lettre qui suit.",
+  "C'est la Renaissance.",
+  "C'est le début des Temps modernes.",
+  "C'est une lettre muette.",
+  "Ce château date de la Renaissance.",
+  "Cerise, citron, merci : devant e et i, le C suffit.",
+  "Chambord date des Temps modernes.",
+  "Chambord est un palais de la Renaissance.",
+  "Château",
+  "Citadelles",
+  "Compte bien les D et les N.",
+  "Dans quel mot le C ne fait PAS le son se ?",
+  "Dans « garçon », à quoi sert la cédille ?",
+  "Deux N, comme dans le verbe donner.",
+  "Deux mots, et une seule majuscule.",
+  "Deux mots. Une majuscule à Temps seulement. Temps finit par P, S. Et un S à la fin de modernes.",
+  "Devant A, O, U, la cédille donne le son se.",
+  "Devant E et I, le C fait déjà le son se.",
+  "Devant E et I, le C suffit. Devant A, O, U, il faut la cédille.",
+  "Devant O, le C sans cédille fait le son que : copain.",
+  "Devant U, le C seul fait le son que. Il faut la cédille.",
+  "Donne",
+  "Glaçon, garçon, ça : devant a, o, u, j'ajoute la cédille.",
+  "Il a des centaines de pièces et de cheminées.",
+  "Il donne : du verbe donner : il offre quelque chose à quelqu'un.",
+  "Il me donne la main.",
+  "Jamais de cédille devant E ou I : le C fait déjà le son se.",
+  "Jamais de cédille devant E ou I : merci, les citadelles, la Renaissance.",
+  "Jamais de cédille devant E ou I.",
+  "La Renaissance : l'époque des grands artistes et des beaux châteaux, au début des Temps modernes.",
+  "La Renaissance ouvre les Temps modernes : on construit de beaux châteaux.",
+  "La lettre C fait le son se devant les voyelles E et I : voici, célèbre, les citadelles.",
+  "La lettre c : le son se devant e et i : devant e et i, le C tout seul fait le son se : cerise, citron, voici.",
+  "La lettre qui suit est un E.",
+  "La lettre qui suit est un I.",
+  "La paix",
+  "La paix : le moment où il n'y a plus de guerre.",
+  "Le C est devant un I : pas de cédille. Deux L, et un S car il y en a plusieurs.",
+  "Le château : une grande demeure avec des tours, pour un roi ou un seigneur.",
+  "Le château a de hautes tours.",
+  "Le château a des tours.",
+  "Le château de Chambord",
+  "Le château. Chambord a été construit à la Renaissance, pour le roi François Premier.",
+  "Le garçon visite les citadelles.",
+  "Le maçon répare le palais.",
+  "Le mot devient un pluriel",
+  "Le palais",
+  "Le roi donne une fête dans son palais.",
+  "Le roi donne une grande fête.",
+  "Le roi habite un beau palais.",
+  "Le roi signe la paix.",
+  "Le roi veut la paix.",
+  "Le roi vit dans un palais.",
+  "Le roi y donne de grandes fêtes.",
+  "Le texte. La Renaissance est le début des Temps modernes.",
+  "Les Temps modernes",
+  "Les Temps modernes : la grande époque de l'histoire qui vient juste après le Moyen Âge.",
+  "Les citadelles",
+  "Les citadelles : des forteresses qui protègent une ville.",
+  "Les citadelles protègent les villes.",
+  "Les citadelles sont en haut.",
+  "Les mots à savoir écrire : les Temps modernes, la paix, les citadelles, abandonnées, un palais, le château, il donne, la Renaissance.",
+  "Les rois préfèrent vivre dans un palais ou dans un beau château.",
+  "Les tours : c'est féminin, et il y en a plusieurs.",
+  "Les tours sont abandonnées.",
+  "Les vieilles tours sont abandonnées.",
+  "Lis le mot sans la cédille, dans ta tête.",
+  "Lis le mot à voix haute, puis imagine-le sans cédille.",
+  "On entend deux fois le son se : il ne s'écrit pas deux fois pareil.",
+  "On entend le son a.",
+  "On entend le son ch, comme dans chat",
+  "On entend le son que, comme dans reculer",
+  "On pose les épées : c'est la paix.",
+  "On visite les citadelles abandonnées.",
+  "On écrit : Renaissance, avec deux S, puis un C devant le E.",
+  "On écrit : Temps modernes, avec une majuscule à Temps, qui finit par P, S.",
+  "On écrit : abandonnées, avec un seul D et deux N.",
+  "On écrit : château, avec un accent sur le A, et E, A, U à la fin.",
+  "On écrit : citadelles, avec un C sans cédille et deux L.",
+  "On écrit : donne, avec deux N.",
+  "On écrit : paix, avec A, I, et un X muet.",
+  "On écrit : palais, avec un seul L et un S muet.",
+  "Paix",
+  "Palais",
+  "Parce que c'est un mot poli",
+  "Parce que le C est au milieu du mot",
+  "Parce que le C est devant un I",
+  "Parce que le mot est trop court",
+  "Pense au mot temps, celui qui passe.",
+  "Pense au verbe donner.",
+  "Pour entendre le son se devant A, O, U, j'écris un C cédille : ça, un garçon, un glaçon.",
+  "Pourquoi n'y a-t-il pas de cédille dans « citadelles » ?",
+  "Quand la guerre s'arrête, les citadelles sont abandonnées.",
+  "Que se passe-t-il si j'oublie la cédille de « reçu » ?",
+  "Quel mot est bien écrit ?",
+  "Range chaque mot. Regarde la lettre qui suit le C.",
+  "Regarde bien le A, puis la fin du mot.",
+  "Regarde la lettre juste après le C.",
+  "Regarde la lettre qui suit chaque C.",
+  "Regarde la lettre qui suit le C, puis compte les L.",
+  "Remets la phrase dans l'ordre.",
+  "Renaissance",
+  "Rien ne change",
+  "Sans cédille, le C devant O ferait le son que.",
+  "Sans la cédille, le C devant A, O, U fait le son que, comme dans cabane.",
+  "Son grand escalier est double. On peut monter sans croiser ceux qui descendent.",
+  "Temps modernes",
+  "Tu connais toute la leçon : c et ç, les mots, et le château de François Premier !",
+  "Un X muet à la fin. Au milieu, A, I.",
+  "Un palais : une très grande et belle maison, pour un roi ou une reine.",
+  "Un petit chapeau sur le A. À la fin, le son o s'écrit E, A, U.",
+  "Un seul D, deux N. À la fin : É, E, S, car on parle des citadelles.",
+  "Un seul L. Et un S muet à la fin, même quand il n'y en a qu'un.",
+  "Une lettre muette se cache à la fin.",
+  "Une majuscule, car c'est une époque. Deux S au milieu, puis un C devant le E final.",
+  "Voici un palais de la Renaissance.",
+  "Vrai ou faux ? Dans « glaçon », la cédille est devant un O.",
+  "Vrai ou faux ? On peut mettre une cédille devant un E.",
+  "abandonnées",
+  "c",
+  "c (devant e, i)",
+  "cerise",
+  "château",
+  "ciel",
+  "cinéma",
+  "citadelles",
+  "citron",
+  "copain",
+  "donne",
+  "décembre",
+  "façade",
+  "français",
+  "garçon",
+  "glaçon",
+  "les citadelles",
+  "les citadelles abandonnées",
+  "leçon",
+  "maçon",
+  "merci",
+  "nn",
+  "paix",
+  "palais",
+  "reçu",
+  "s",
+  "sont abandonnées.",
+  "un palais de la Renaissance",
+  "x",
+  "À faire le son que devant le O",
+  "À faire le son se devant le O",
+  "À montrer que le mot est au pluriel",
+  "À rendre la lettre muette",
+  "Ç",
+  "â",
+  "ç (devant a, o, u)",
+  "ça",
+  "ées"
+ ]
+}

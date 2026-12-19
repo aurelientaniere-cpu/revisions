@@ -312,6 +312,9 @@ button.icon { min-height: 56px; min-width: 56px; padding: 8px; font-size: 26px; 
 .write-model { display: flex; flex-direction: column; align-items: center; gap: 16px; }
 /* Le mot à recopier : grand, sur une carte pastel bien visible */
 .write-word { font-size: 76px; line-height: 1.25; letter-spacing: .1em; padding: 14px 44px; background: var(--primary-soft); border: 2px solid #ddd5fa; border-radius: 28px; box-shadow: var(--shadow); }
+.write-sentence { font-size: 48px; font-weight: 700; line-height: 1.5; text-align: center; padding: 14px 32px; background: var(--primary-soft); border: 2px solid #ddd5fa; border-radius: 28px; box-shadow: var(--shadow); }
+.write-sentence .trap { background: #ffd3ad; border-radius: 8px; padding: 0 6px; }
+.gap-blank { display: inline-block; border-bottom: 6px solid var(--primary); margin: 0 6px; height: 1em; vertical-align: -.1em; }
 .write-row { display: flex; gap: 14px; align-items: stretch; }
 .write-row[hidden] { display: none; }
 .write-input { flex: 1; min-width: 0; min-height: 112px; font: inherit; font-size: 60px; font-weight: 700; letter-spacing: .1em; padding: 8px 24px; border: 3px solid var(--primary); border-radius: 28px; background: #fff; color: var(--ink); text-align: center; box-shadow: var(--shadow); -webkit-user-select: text; user-select: text; }
@@ -328,6 +331,7 @@ button.icon { min-height: 56px; min-width: 56px; padding: 8px; font-size: 26px; 
 .diff-word .gap { background: var(--hint-soft); border: 3px dashed var(--hint); }
 @media (max-width: 760px) {
   .write-word { font-size: 52px; padding: 10px 24px; }
+  .write-sentence { font-size: 34px; padding: 10px 18px; }
   .write-input { font-size: 42px; min-height: 88px; }
   .diff-word { font-size: 40px; gap: 6px; }
   .diff-word span { min-width: 42px; }

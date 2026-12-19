@@ -1,0 +1,1149 @@
+{
+ "id": "francais-on-ont",
+ "category": "orthographe",
+ "collections": [
+  "noel"
+ ],
+ "subject": "Français",
+ "title": "Écrire on ou ont",
+ "subtitle": "Le jazz : Summertime",
+ "emoji": "🎷",
+ "color": "#3d5a99",
+ "due": "2027-01-05",
+ "ordered": true,
+ "newPerSession": 3,
+ "english": [
+  "Summertime"
+ ],
+ "source": "Orthographe 11, « Écrire on ou ont » : guide du maître (dictée « Le jazz : Summertime », exercices d'entrainement, dictées flash), histoire des arts.",
+ "summary": [
+  "Ont, avec un T, c'est le verbe avoir : ils ont, elles ont. Je peux dire avaient.",
+  "Les musiciens ont une trompette : les musiciens avaient une trompette. J'écris O, N, T.",
+  "On, sans T, est un pronom. Je peux dire il ou elle.",
+  "On écoute du jazz : il écoute du jazz. J'écris O, N.",
+  "Les neuf mots à savoir écrire : le début, l'Amérique, noirs, inventé, les chants, les esclaves, l'Afrique, pour, travailler.",
+  "Attention. Amérique et Afrique sont des noms propres : ils commencent par une majuscule.",
+  "Les chants, ce sont des chansons : un T muet, comme dans chanter, puis un S au pluriel.",
+  "La dictée. On sait que le jazz est né en Amérique, au début du siècle dernier.",
+  "Des musiciens noirs ont inventé cette musique.",
+  "Ils ont aimé les chants des esclaves venus d'Afrique pour travailler dans les champs.",
+  "L'œuvre. Summertime est une chanson de jazz, écrite en Amérique pour un opéra.",
+  "C'est une berceuse douce : elle dit que l'été, la vie est facile.",
+  "Une grande chanteuse la chante, et un trompettiste joue avec elle. Beaucoup d'artistes l'ont reprise."
+ ],
+ "notions": [
+  {
+   "id": "ont-verbe",
+   "term": "ont",
+   "nom": "ont : le verbe avoir",
+   "emoji": "🎒",
+   "def": "ont, avec un T, c'est le verbe avoir : ils ont, elles ont",
+   "noAuto": true,
+   "tip": "Si je peux dire avaient, j'écris O, N, T."
+  },
+  {
+   "id": "on-pronom",
+   "term": "on",
+   "nom": "on : le pronom",
+   "emoji": "🙋",
+   "def": "on, sans T, est un pronom : il remplace une ou plusieurs personnes",
+   "noAuto": true,
+   "tip": "Si je peux dire il ou elle, j'écris O, N."
+  },
+  {
+   "id": "debut",
+   "term": "début",
+   "nom": "le début",
+   "emoji": "🏁",
+   "def": "le moment où quelque chose commence",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "déb[u][t]",
+   "tip": "Un accent aigu sur le E, et un T muet à la fin, comme dans débuter."
+  },
+  {
+   "id": "amerique",
+   "term": "Amérique",
+   "nom": "l'Amérique",
+   "emoji": "🌎",
+   "def": "un très grand continent, de l'autre côté de l'océan Atlantique",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "[A]mé[r]ique",
+   "tip": "Une majuscule, car c'est un nom propre. Un accent aigu sur le E, et un seul R."
+  },
+  {
+   "id": "noirs",
+   "term": "noirs",
+   "nom": "noirs",
+   "emoji": "⚫",
+   "def": "de la couleur la plus sombre, quand il y en a plusieurs",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "noir[s]",
+   "tip": "Un S à la fin, car il y en a plusieurs : des chats noirs."
+  },
+  {
+   "id": "invente",
+   "term": "inventé",
+   "nom": "inventé",
+   "emoji": "💡",
+   "def": "créé pour la toute première fois",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "inv[en]té",
+   "tip": "Le son an s'écrit E, N. À la fin, un E accent aigu."
+  },
+  {
+   "id": "chants",
+   "term": "chants",
+   "nom": "les chants",
+   "emoji": "🎤",
+   "def": "des chansons, la musique que l'on fait avec sa voix",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "chan[t][s]",
+   "tip": "Un T muet, comme dans chanter, puis un S car il y en a plusieurs."
+  },
+  {
+   "id": "esclaves",
+   "term": "esclaves",
+   "nom": "les esclaves",
+   "emoji": "⛓️",
+   "def": "des personnes privées de liberté, que l'on forçait à travailler sans les payer",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "esc[l]ave[s]",
+   "tip": "E, S, C, puis un L juste après le C. Un S à la fin, car ils sont plusieurs."
+  },
+  {
+   "id": "afrique",
+   "term": "Afrique",
+   "nom": "l'Afrique",
+   "emoji": "🌍",
+   "def": "un très grand continent, au sud de l'Europe",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "[A]fri[qu]e",
+   "tip": "Une majuscule, car c'est un nom propre. Un seul F, et le son ke s'écrit Q, U."
+  },
+  {
+   "id": "pour",
+   "term": "pour",
+   "nom": "pour",
+   "emoji": "🎯",
+   "def": "un petit mot qui dit dans quel but on fait quelque chose",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "pou[r]",
+   "tip": "O, U pour le son ou, puis un R. Rien après le R."
+  },
+  {
+   "id": "travailler",
+   "term": "travailler",
+   "nom": "travailler",
+   "emoji": "💪",
+   "def": "faire un effort pour fabriquer ou apprendre quelque chose",
+   "group": "ortho",
+   "noAuto": true,
+   "spell": "trav[ai][ll]er",
+   "tip": "Comme le travail : A, I, puis deux L pour le son ye."
+  }
+ ],
+ "cards": [
+  {
+   "id": "oo-ont",
+   "name": "Ont comme avaient",
+   "emoji": "🎒",
+   "color": "#d6735b",
+   "notions": [
+    "ont-verbe"
+   ],
+   "image": "ont-verbe",
+   "desc": "Ils ont un cartable : ils avaient un cartable. Ont, avec un T."
+  },
+  {
+   "id": "oo-on",
+   "name": "On comme il",
+   "emoji": "🙋",
+   "color": "#5b7fd6",
+   "notions": [
+    "on-pronom"
+   ],
+   "image": "on-pronom",
+   "desc": "On chante : il chante. On, sans T."
+  },
+  {
+   "id": "oo-continents",
+   "name": "Deux continents",
+   "emoji": "🌍",
+   "color": "#2f9e6a",
+   "notions": [
+    "amerique",
+    "afrique"
+   ],
+   "image": "afrique",
+   "desc": "L'Amérique et l'Afrique : deux noms propres, avec une majuscule."
+  },
+  {
+   "id": "oo-chants",
+   "name": "Les chants",
+   "emoji": "🎤",
+   "color": "#c0703c",
+   "notions": [
+    "chants",
+    "esclaves",
+    "noirs"
+   ],
+   "image": "chants",
+   "desc": "Les chants des esclaves noirs ont donné naissance au jazz."
+  },
+  {
+   "id": "oo-debut",
+   "name": "Une invention",
+   "emoji": "💡",
+   "color": "#8e5bd6",
+   "notions": [
+    "debut",
+    "invente"
+   ],
+   "image": "invente",
+   "desc": "Au début, des musiciens ont inventé une nouvelle musique : le jazz."
+  },
+  {
+   "id": "oo-travail",
+   "name": "Pour travailler",
+   "emoji": "💪",
+   "color": "#d6a35b",
+   "notions": [
+    "pour",
+    "travailler"
+   ],
+   "image": "travailler",
+   "desc": "Pour, avec un R. Travailler, avec deux L, comme le travail."
+  },
+  {
+   "id": "oo-legende",
+   "name": "Summertime",
+   "emoji": "🌞",
+   "color": "#f5b700",
+   "notions": "all",
+   "level": 3,
+   "legend": true,
+   "image": "summertime",
+   "desc": "Tu connais toute la leçon : on et ont, les mots, et la berceuse du jazz !"
+  }
+ ],
+ "items": [
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "debut"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "début",
+    "débu",
+    "débue",
+    "débus",
+    "daibut",
+    "débutt"
+   ],
+   "hint": "Pense au verbe débuter.",
+   "explain": "On écrit : début, avec un T muet à la fin.",
+   "id": "francais-on-ont#6237f4fc"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "debut"
+   ],
+   "word": "début",
+   "say": "Le début du film est drôle.",
+   "id": "francais-on-ont#5f64a48a"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "debut"
+   ],
+   "word": "début",
+   "say": "Le début du film est drôle.",
+   "id": "francais-on-ont#98feae4e"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "amerique"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "Amérique",
+    "amérique",
+    "Amérike",
+    "Amérrique",
+    "Amairique",
+    "Amériqe"
+   ],
+   "hint": "C'est un nom propre. Regarde bien la première lettre.",
+   "explain": "On écrit : Amérique, avec une majuscule et un seul R.",
+   "id": "francais-on-ont#e8a3acbe"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "amerique"
+   ],
+   "word": "Amérique",
+   "say": "Le jazz est né en Amérique.",
+   "id": "francais-on-ont#96bebf0d"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "amerique"
+   ],
+   "word": "Amérique",
+   "say": "Le jazz est né en Amérique.",
+   "id": "francais-on-ont#42d54395"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "noirs"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "noirs",
+    "nwars",
+    "noars",
+    "noirss",
+    "noirx",
+    "noirts"
+   ],
+   "hint": "Il y en a plusieurs. Quelle lettre à la fin ?",
+   "explain": "On écrit : noirs, avec O, I, R et un S au pluriel.",
+   "id": "francais-on-ont#77191e86"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "noirs"
+   ],
+   "word": "noirs",
+   "say": "Les chats noirs dorment au soleil.",
+   "id": "francais-on-ont#319f990a"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "noirs"
+   ],
+   "word": "noirs",
+   "say": "Les chats noirs dorment au soleil.",
+   "id": "francais-on-ont#d4b1f6ce"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "invente"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "inventé",
+    "invanté",
+    "imventé",
+    "inventté",
+    "invemté",
+    "invantai"
+   ],
+   "hint": "Le son an s'écrit ici avec un E.",
+   "explain": "On écrit : inventé, avec E, N et un E accent aigu.",
+   "id": "francais-on-ont#e3799e26"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "invente"
+   ],
+   "word": "inventé",
+   "say": "Il a inventé un nouveau jeu.",
+   "id": "francais-on-ont#674e6a1b"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "invente"
+   ],
+   "word": "inventé",
+   "say": "Il a inventé un nouveau jeu.",
+   "id": "francais-on-ont#be94c27b"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "chants"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "chants",
+    "chans",
+    "chents",
+    "chanst",
+    "shants",
+    "chamts"
+   ],
+   "hint": "Pense au verbe chanter, puis au pluriel.",
+   "explain": "On écrit : chants, avec un T comme chanter, puis un S.",
+   "id": "francais-on-ont#fda9bd8b"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "chants"
+   ],
+   "word": "chants",
+   "say": "Les chants des oiseaux sont jolis.",
+   "id": "francais-on-ont#e40534e0"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "chants"
+   ],
+   "word": "chants",
+   "say": "Les chants des oiseaux sont jolis.",
+   "id": "francais-on-ont#d0973d54"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "esclaves"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "esclaves",
+    "esclavs",
+    "esklaves",
+    "escalves",
+    "ésclaves",
+    "essclaves"
+   ],
+   "hint": "Dis le mot lentement : ès, cla, ve.",
+   "explain": "On écrit : esclaves, avec E, S, C, L.",
+   "id": "francais-on-ont#72bfca33"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "esclaves"
+   ],
+   "word": "esclaves",
+   "say": "Les esclaves n'étaient pas libres.",
+   "id": "francais-on-ont#1785be07"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "esclaves"
+   ],
+   "word": "esclaves",
+   "say": "Les esclaves n'étaient pas libres.",
+   "id": "francais-on-ont#552181d7"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "afrique"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "Afrique",
+    "afrique",
+    "Affrique",
+    "Afrike",
+    "Afriqe",
+    "Aphrique"
+   ],
+   "hint": "C'est un nom propre. Regarde bien la première lettre.",
+   "explain": "On écrit : Afrique, avec une majuscule, un seul F, et Q, U.",
+   "id": "francais-on-ont#96541808"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "afrique"
+   ],
+   "word": "Afrique",
+   "say": "Les lions vivent en Afrique.",
+   "id": "francais-on-ont#08afb3bc"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "afrique"
+   ],
+   "word": "Afrique",
+   "say": "Les lions vivent en Afrique.",
+   "id": "francais-on-ont#edb47ea0"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "pour"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "pour",
+    "poure",
+    "pourr",
+    "pourt",
+    "pourd",
+    "pouhr"
+   ],
+   "hint": "C'est un tout petit mot : il s'arrête juste après le R.",
+   "explain": "On écrit : pour, P, O, U, R.",
+   "id": "francais-on-ont#f80bf0fd"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "pour"
+   ],
+   "word": "pour",
+   "say": "Je prends un livre pour lire.",
+   "id": "francais-on-ont#a39b64f9"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "pour"
+   ],
+   "word": "pour",
+   "say": "Je prends un livre pour lire.",
+   "id": "francais-on-ont#eeec96c1"
+  },
+  {
+   "type": "qcm",
+   "spell": true,
+   "diff": 2,
+   "notions": [
+    "travailler"
+   ],
+   "q": "Quel mot est bien écrit ?",
+   "choices": [
+    "travailler",
+    "travailer",
+    "travayer",
+    "travallier",
+    "traivailler",
+    "travaillér"
+   ],
+   "hint": "Pense au mot travail, puis au son ye.",
+   "explain": "On écrit : travailler, avec A, I et deux L.",
+   "id": "francais-on-ont#e23dd26e"
+  },
+  {
+   "type": "ecrire",
+   "mode": "memo",
+   "diff": 2,
+   "notions": [
+    "travailler"
+   ],
+   "word": "travailler",
+   "say": "Il faut travailler pour apprendre.",
+   "id": "francais-on-ont#d726ef67"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "travailler"
+   ],
+   "word": "travailler",
+   "say": "Il faut travailler pour apprendre.",
+   "id": "francais-on-ont#ca6d4437"
+  },
+  {
+   "type": "qcm",
+   "diff": 2,
+   "notions": [
+    "ont-verbe"
+   ],
+   "q": "Par quel mot peut-on remplacer « ont » pour vérifier ?",
+   "choices": [
+    "avaient",
+    "il",
+    "étaient",
+    "mon"
+   ],
+   "hint": "Mets la phrase au passé.",
+   "explain": "Ils ont un piano : ils avaient un piano. C'est le verbe avoir.",
+   "id": "francais-on-ont#ce9ad6e4"
+  },
+  {
+   "type": "qcm",
+   "diff": 2,
+   "notions": [
+    "on-pronom"
+   ],
+   "q": "Par quel mot peut-on remplacer « on » pour vérifier ?",
+   "choices": [
+    "il",
+    "avaient",
+    "sont",
+    "les"
+   ],
+   "hint": "On est un pronom, comme je ou tu.",
+   "explain": "On chante : il chante. La phrase marche encore.",
+   "id": "francais-on-ont#69f2b3b3"
+  },
+  {
+   "type": "qcm",
+   "diff": 3,
+   "notions": [
+    "ont-verbe",
+    "on-pronom"
+   ],
+   "q": "Dans quelle phrase faut-il écrire « ont », avec un T ?",
+   "choices": [
+    "Les musiciens … une trompette.",
+    "Ce soir, … écoute du jazz.",
+    "À l'école, … chante souvent.",
+    "Demain, … ira au concert."
+   ],
+   "hint": "Cherche la phrase où tu peux dire avaient.",
+   "explain": "Les musiciens avaient une trompette : j'écris ont.",
+   "id": "francais-on-ont#6f2657b9"
+  },
+  {
+   "type": "vf",
+   "diff": 2,
+   "notions": [
+    "ont-verbe"
+   ],
+   "q": "Dans « Ils ont faim », je peux dire « Ils avaient faim ».",
+   "answer": true,
+   "explain": "Donc j'écris ont, avec un T : c'est le verbe avoir.",
+   "id": "francais-on-ont#ff5de755"
+  },
+  {
+   "type": "vf",
+   "diff": 2,
+   "notions": [
+    "on-pronom"
+   ],
+   "q": "Dans « On aime le jazz », je peux dire « Il aime le jazz ».",
+   "answer": true,
+   "explain": "Donc j'écris on, sans T : c'est un pronom.",
+   "id": "francais-on-ont#f3fd19a2"
+  },
+  {
+   "type": "vf",
+   "diff": 2,
+   "notions": [
+    "chants"
+   ],
+   "q": "Les chants d'une chorale s'écrivent avec un P, comme les champs de blé.",
+   "answer": false,
+   "explain": "Les chants, comme chanter, s'écrivent avec un T, puis un S au pluriel.",
+   "id": "francais-on-ont#23276743"
+  },
+  {
+   "type": "placer",
+   "layout": "phrase",
+   "diff": 2,
+   "notions": [
+    "ont-verbe",
+    "on-pronom"
+   ],
+   "q": "Remets la phrase dans l'ordre.",
+   "targets": [
+    {
+     "id": "1"
+    },
+    {
+     "id": "2"
+    },
+    {
+     "id": "3"
+    }
+   ],
+   "tokens": [
+    {
+     "text": "On sait que",
+     "target": "1"
+    },
+    {
+     "text": "des musiciens noirs",
+     "target": "2"
+    },
+    {
+     "text": "ont inventé le jazz.",
+     "target": "3"
+    }
+   ],
+   "id": "francais-on-ont#974516d9"
+  },
+  {
+   "type": "trous",
+   "diff": 2,
+   "notions": [
+    "ont-verbe",
+    "on-pronom"
+   ],
+   "q": "On ou ont ? Essaie de dire il, ou avaient.",
+   "text": [
+    "Quand [on|ont] écoute du jazz, [on|ont] a envie de danser.",
+    "Les esclaves [ont|on] chanté pour se donner du courage.",
+    "[On|Ont] ne les voit plus, car ils [ont|on] disparu."
+   ],
+   "id": "francais-on-ont#b72b7ad0"
+  },
+  {
+   "type": "trous",
+   "diff": 3,
+   "notions": [
+    "chants"
+   ],
+   "q": "Comment écrit-on les chansons ? Pense à chanter.",
+   "text": [
+    "La chorale apprend des [chants|champs|chans] de Noël.",
+    "Les [chants|champs|chanst] des esclaves étaient tristes."
+   ],
+   "id": "francais-on-ont#acb402b8"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "ont-verbe"
+   ],
+   "text": "Ils [ont] fait une bêtise.",
+   "hint": "Peux-tu dire avaient à la place ?",
+   "id": "francais-on-ont#84b297b6"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "on-pronom"
+   ],
+   "text": "Le soir, [on] entend le vent.",
+   "hint": "Peux-tu dire il à la place ?",
+   "id": "francais-on-ont#a75aafae"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "ont-verbe"
+   ],
+   "text": "Les esclaves [ont] chanté dans les champs.",
+   "hint": "Peux-tu dire avaient à la place ?",
+   "id": "francais-on-ont#96fc604c"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "on-pronom"
+   ],
+   "text": "En Amérique, [on] écoute du jazz.",
+   "hint": "Peux-tu dire il à la place ?",
+   "id": "francais-on-ont#719fa793"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "on-pronom"
+   ],
+   "text": "Demain, [on] prendra le car pour travailler.",
+   "hint": "Peux-tu dire il à la place ?",
+   "id": "francais-on-ont#183a7c61"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 3,
+   "notions": [
+    "ont-verbe"
+   ],
+   "text": "Papi et Mamie nous [ont] téléphoné.",
+   "hint": "Attention au petit mot nous. Peux-tu dire avaient ?",
+   "id": "francais-on-ont#3802cbca"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "debut"
+   ],
+   "text": "Au débu[t] du concert, tout le monde se tait.",
+   "hint": "Pense au verbe débuter.",
+   "id": "francais-on-ont#f35134b3"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "chants"
+   ],
+   "text": "Les oiseaux nous offrent leurs chan[ts].",
+   "hint": "Pense à chanter, et il y en a plusieurs.",
+   "id": "francais-on-ont#3fe4d704"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "noirs"
+   ],
+   "text": "Elle porte des souliers noir[s].",
+   "hint": "Il y en a plusieurs. Quelle lettre à la fin ?",
+   "id": "francais-on-ont#d7807306"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 2,
+   "notions": [
+    "invente"
+   ],
+   "text": "Ils ont inv[en]té une nouvelle musique.",
+   "hint": "Le son an s'écrit ici comme dans le mot vent.",
+   "id": "francais-on-ont#4f8f507b"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 3,
+   "notions": [
+    "travailler"
+   ],
+   "text": "Ils partent tôt pour trava[ill]er.",
+   "hint": "Pense au mot travail, puis au son ye.",
+   "id": "francais-on-ont#48e34548"
+  },
+  {
+   "type": "ecrire",
+   "mode": "trou",
+   "diff": 3,
+   "notions": [
+    "afrique"
+   ],
+   "text": "Les girafes vivent en [Afrique].",
+   "hint": "C'est un nom propre : comment commence-t-il ?",
+   "id": "francais-on-ont#7e22f20a"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "noirs",
+    "invente"
+   ],
+   "word": "noirs ont inventé",
+   "say": "Des musiciens noirs ont inventé le jazz.",
+   "id": "francais-on-ont#a1e9a275"
+  },
+  {
+   "type": "ecrire",
+   "mode": "dictee",
+   "diff": 3,
+   "notions": [
+    "pour",
+    "travailler"
+   ],
+   "word": "pour travailler",
+   "say": "Ils se lèvent tôt pour travailler.",
+   "id": "francais-on-ont#507ca073"
+  }
+ ],
+ "images": {
+  "ont-verbe": {
+   "prompt": "three cute young foxes in school clothes walking to school, each one wearing a colorful backpack, a small school building behind them, sunny morning",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 11
+  },
+  "on-pronom": {
+   "prompt": "a cute bear, a cute rabbit and a cute hedgehog in sweaters singing together around a small campfire in a forest clearing, musical notes floating in the air",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 22
+  },
+  "debut": {
+   "prompt": "a cute rabbit, a cute turtle and a cute fox standing on the starting line of a running track, a checkered flag raised, sunny meadow",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 11
+  },
+  "noirs": {
+   "prompt": "two cute black cats sitting side by side on a red rooftop, a big yellow moon behind them, soft evening sky",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 22
+  },
+  "invente": {
+   "prompt": "a cute fox inventor wearing round glasses in a cosy wooden workshop, holding a glowing light bulb, gears and tools on the table",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 11
+  },
+  "chants": {
+   "prompt": "three cute little yellow birds in tiny scarves singing together on a branch with their beaks wide open, musical notes floating around, spring blossoms",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 22
+  },
+  "afrique": {
+   "prompt": "an african savanna at sunset, a tall acacia tree, a cute giraffe and a cute baby elephant walking in golden grass, warm orange sky",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 11
+  },
+  "travailler": {
+   "prompt": "a cute beaver in overalls building a small wooden dam on a river, carrying a log, a little toolbox beside him, sunny forest",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 22
+  },
+  "summertime": {
+   "prompt": "a peaceful summer evening by a calm river, a wooden porch with a rocking chair and a cradle, a golden trumpet resting on the chair, fireflies, cotton fields far away, warm sunset sky, no people",
+   "w": 768,
+   "h": 768,
+   "out_w": 600,
+   "seed": 22
+  }
+ },
+ "speech": [
+  "Afrique",
+  "Amérique",
+  "Attention au petit mot nous. Peux-tu dire avaient ?",
+  "Attention. Amérique et Afrique sont des noms propres : ils commencent par une majuscule.",
+  "Au début du concert, tout le monde se tait.",
+  "Au début, des musiciens ont inventé une nouvelle musique : le jazz.",
+  "C'est un nom propre : comment commence-t-il ?",
+  "C'est un nom propre. Regarde bien la première lettre.",
+  "C'est un tout petit mot : il s'arrête juste après le R.",
+  "C'est une berceuse douce : elle dit que l'été, la vie est facile.",
+  "Ce soir, … écoute du jazz.",
+  "Chants",
+  "Cherche la phrase où tu peux dire avaient.",
+  "Comme le travail : A, I, puis deux L pour le son ye.",
+  "Comment écrit-on les chansons ? Pense à chanter.",
+  "Dans quelle phrase faut-il écrire « ont », avec un T ?",
+  "Demain, on prendra le car pour travailler.",
+  "Demain, … ira au concert.",
+  "Des musiciens noirs ont inventé cette musique.",
+  "Des musiciens noirs ont inventé le jazz.",
+  "Deux continents",
+  "Dis le mot lentement : ès, cla, ve.",
+  "Donc j'écris on, sans T : c'est un pronom.",
+  "Donc j'écris ont, avec un T : c'est le verbe avoir.",
+  "Début",
+  "E, S, C, puis un L juste après le C. Un S à la fin, car ils sont plusieurs.",
+  "Elle porte des souliers noirs.",
+  "En Amérique, on écoute du jazz.",
+  "Esclaves",
+  "Il a inventé un nouveau jeu.",
+  "Il faut travailler pour apprendre.",
+  "Il y en a plusieurs. Quelle lettre à la fin ?",
+  "Ils ont aimé les chants des esclaves venus d'Afrique pour travailler dans les champs.",
+  "Ils ont fait une bêtise.",
+  "Ils ont inventé une nouvelle musique.",
+  "Ils ont un cartable : ils avaient un cartable. Ont, avec un T.",
+  "Ils ont un piano : ils avaient un piano. C'est le verbe avoir.",
+  "Ils partent tôt pour travailler.",
+  "Ils se lèvent tôt pour travailler.",
+  "Inventé",
+  "Inventé : créé pour la toute première fois.",
+  "Je prends un livre pour lire.",
+  "L'Afrique : un très grand continent, au sud de l'Europe.",
+  "L'Amérique : un très grand continent, de l'autre côté de l'océan Atlantique.",
+  "L'Amérique et l'Afrique : deux noms propres, avec une majuscule.",
+  "L'œuvre. Summertime est une chanson de jazz, écrite en Amérique pour un opéra.",
+  "La chorale apprend des chants de Noël.",
+  "La dictée. On sait que le jazz est né en Amérique, au début du siècle dernier.",
+  "Le début : le moment où quelque chose commence.",
+  "Le début du film est drôle.",
+  "Le jazz est né en Amérique.",
+  "Le soir, on entend le vent.",
+  "Le son an s'écrit E, N. À la fin, un E accent aigu.",
+  "Le son an s'écrit ici avec un E.",
+  "Le son an s'écrit ici comme dans le mot vent.",
+  "Les chants",
+  "Les chants : des chansons, la musique que l'on fait avec sa voix.",
+  "Les chants des esclaves noirs ont donné naissance au jazz.",
+  "Les chants des esclaves étaient tristes.",
+  "Les chants des oiseaux sont jolis.",
+  "Les chants, ce sont des chansons : un T muet, comme dans chanter, puis un S au pluriel.",
+  "Les chants, comme chanter, s'écrivent avec un T, puis un S au pluriel.",
+  "Les chats noirs dorment au soleil.",
+  "Les esclaves : des personnes privées de liberté, que l'on forçait à travailler sans les payer.",
+  "Les esclaves n'étaient pas libres.",
+  "Les esclaves ont chanté dans les champs.",
+  "Les esclaves ont chanté pour se donner du courage.",
+  "Les girafes vivent en Afrique.",
+  "Les lions vivent en Afrique.",
+  "Les musiciens avaient une trompette : j'écris ont.",
+  "Les musiciens ont une trompette : les musiciens avaient une trompette. J'écris O, N, T.",
+  "Les musiciens … une trompette.",
+  "Les neuf mots à savoir écrire : le début, l'Amérique, noirs, inventé, les chants, les esclaves, l'Afrique, pour, travailler.",
+  "Les oiseaux nous offrent leurs chants.",
+  "Mets la phrase au passé.",
+  "Noirs",
+  "Noirs : de la couleur la plus sombre, quand il y en a plusieurs.",
+  "O, U pour le son ou, puis un R. Rien après le R.",
+  "On",
+  "On : le pronom : on, sans T, est un pronom : il remplace une ou plusieurs personnes.",
+  "On chante : il chante. La phrase marche encore.",
+  "On chante : il chante. On, sans T.",
+  "On comme il",
+  "On est un pronom, comme je ou tu.",
+  "On ne les voit plus, car ils ont disparu.",
+  "On ou ont ? Essaie de dire il, ou avaient.",
+  "On sait que",
+  "On sait que des musiciens noirs ont inventé le jazz.",
+  "On écoute du jazz : il écoute du jazz. J'écris O, N.",
+  "On écrit : Afrique, avec une majuscule, un seul F, et Q, U.",
+  "On écrit : Amérique, avec une majuscule et un seul R.",
+  "On écrit : chants, avec un T comme chanter, puis un S.",
+  "On écrit : début, avec un T muet à la fin.",
+  "On écrit : esclaves, avec E, S, C, L.",
+  "On écrit : inventé, avec E, N et un E accent aigu.",
+  "On écrit : noirs, avec O, I, R et un S au pluriel.",
+  "On écrit : pour, P, O, U, R.",
+  "On écrit : travailler, avec A, I et deux L.",
+  "On, sans T, est un pronom. Je peux dire il ou elle.",
+  "Ont",
+  "Ont : le verbe avoir : ont, avec un T, c'est le verbe avoir : ils ont, elles ont.",
+  "Ont comme avaient",
+  "Ont, avec un T, c'est le verbe avoir : ils ont, elles ont. Je peux dire avaient.",
+  "Papi et Mamie nous ont téléphoné.",
+  "Par quel mot peut-on remplacer « on » pour vérifier ?",
+  "Par quel mot peut-on remplacer « ont » pour vérifier ?",
+  "Pense au mot travail, puis au son ye.",
+  "Pense au verbe chanter, puis au pluriel.",
+  "Pense au verbe débuter.",
+  "Pense à chanter, et il y en a plusieurs.",
+  "Peux-tu dire avaient à la place ?",
+  "Peux-tu dire il à la place ?",
+  "Pour",
+  "Pour : un petit mot qui dit dans quel but on fait quelque chose.",
+  "Pour travailler",
+  "Pour, avec un R. Travailler, avec deux L, comme le travail.",
+  "Quand on écoute du jazz, on a envie de danser.",
+  "Quel mot est bien écrit ?",
+  "Remets la phrase dans l'ordre.",
+  "Si je peux dire avaient, j'écris O, N, T.",
+  "Si je peux dire il ou elle, j'écris O, N.",
+  "Summertime",
+  "Travailler",
+  "Travailler : faire un effort pour fabriquer ou apprendre quelque chose.",
+  "Tu connais toute la leçon : on et ont, les mots, et la berceuse du jazz !",
+  "Un S à la fin, car il y en a plusieurs : des chats noirs.",
+  "Un T muet, comme dans chanter, puis un S car il y en a plusieurs.",
+  "Un accent aigu sur le E, et un T muet à la fin, comme dans débuter.",
+  "Une grande chanteuse la chante, et un trompettiste joue avec elle. Beaucoup d'artistes l'ont reprise.",
+  "Une invention",
+  "Une majuscule, car c'est un nom propre. Un accent aigu sur le E, et un seul R.",
+  "Une majuscule, car c'est un nom propre. Un seul F, et le son ke s'écrit Q, U.",
+  "Vrai ou faux ? Dans « Ils ont faim », je peux dire « Ils avaient faim ».",
+  "Vrai ou faux ? Dans « On aime le jazz », je peux dire « Il aime le jazz ».",
+  "Vrai ou faux ? Les chants d'une chorale s'écrivent avec un P, comme les champs de blé.",
+  "avaient",
+  "chants",
+  "des musiciens noirs",
+  "début",
+  "en",
+  "esclaves",
+  "il",
+  "ill",
+  "inventé",
+  "les",
+  "mon",
+  "noirs",
+  "noirs ont inventé",
+  "on",
+  "ont",
+  "ont inventé le jazz.",
+  "pour",
+  "pour travailler",
+  "s",
+  "sont",
+  "t",
+  "travailler",
+  "ts",
+  "À l'école, … chante souvent.",
+  "étaient"
+ ]
+}

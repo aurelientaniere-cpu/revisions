@@ -41,6 +41,7 @@
   "ordreDone": "Tout est dans l'ordre.",
   "noLesson": "Pas encore de leçon ici. Bientôt !",
   "categories": {
+    "noel": "Révision de Noël",
     "histoire": "Histoire",
     "geographie": "Géographie",
     "orthographe": "Orthographe",
@@ -78,6 +79,10 @@
   "writeAccent": "Presque ! Attention aux accents. Sur l'iPad, appuie longtemps sur la lettre e pour trouver é.",
   "writeCopyNow": "Voici le mot. Recopie-le :",
   "writeCopyOk": "Bien recopié ! Tu le réécriras bientôt.",
+  "writeCedille": "Presque ! Il faut une cédille sous le c. Sur l'iPad, appuie longtemps sur la lettre c pour trouver ç.",
+  "writeGap": "Écoute la phrase, puis écris ce qui manque.",
+  "writeEmptyGap": "Écris d'abord ce qui manque.",
+  "writeCopyGap": "Voici ce qui manque. Recopie-le :",
   "newTip": "Nouvelle astuce.",
   "boulierTooMany": "Il y a trop de boules. Touche une boule à gauche pour la renvoyer.",
   "boulierTooFew": "Il manque des boules. Compte bien.",

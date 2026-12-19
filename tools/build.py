@@ -114,9 +114,10 @@ def item_key(it):
     """Empreinte stable d'un exercice (type + question + réponses) : l'app s'en sert
     pour retenir, d'une séance à l'autre, quels exercices ont déjà été posés."""
     parts = [it["type"], it.get("layout", ""), it.get("q", ""), it.get("sentence", ""), str(it.get("target", ""))]
-    parts += it.get("choices", []) + it.get("text", [])
+    text = it.get("text", [])
+    parts += it.get("choices", []) + ([text] if isinstance(text, str) else text)
     if it["type"] == "ecrire":
-        parts += [it["word"], it.get("mode", "dictee")]
+        parts += [it.get("word", ""), it.get("mode", "dictee")]
     if "answer" in it:
         parts.append(str(it["answer"]))
     parts += [f"{k['text']}>{k['target']}" for k in it.get("tokens", [])]
@@ -142,6 +143,10 @@ def item_speech(it):
     elif t == "trous":
         out.append(it.get("q", ""))
         out += [trous_sentence(x) for x in it["text"]]
+    elif t == "ecrire" and it.get("mode") == "trou":
+        # Phrase lue en entier (bonne réponse comprise) ; la partie à écrire est relue seule si l'enfant la recopie.
+        gap = re.sub(r"\[([^\]]+)\]", r"\1", it["text"])
+        out += [it.get("say") or gap, re.search(r"\[([^\]]+)\]", it["text"]).group(1)]
     elif t == "ecrire":
         out += [it["word"], it.get("say", "")]
     elif t == "vf":
@@ -182,8 +187,10 @@ def build(src):
             bad = [x for x in it["text"] if not re.search(r"\[[^\]]*\|", x)]
             if bad:
                 sys.exit(f"{src} : item {i} (trous) : phrase sans trou {bad}")
-        if it["type"] == "ecrire" and it.get("mode", "dictee") not in ("copie", "memo", "dictee"):
+        if it["type"] == "ecrire" and it.get("mode", "dictee") not in ("copie", "memo", "dictee", "trou"):
             sys.exit(f"{src} : item {i} (ecrire) : mode inconnu")
+        if it["type"] == "ecrire" and it.get("mode") == "trou" and len(re.findall(r"\[[^\]]+\]", it.get("text", ""))) != 1:
+            sys.exit(f"{src} : item {i} (ecrire, trou) : il faut exactement un [trou] dans « text »")
         if it.get("audio") and not (LESSONS / "music" / f"{it['audio']}.m4a").exists():
             sys.exit(f"{src} : item {i} : extrait lessons/music/{it['audio']}.m4a introuvable")
     seen_ids = set()
