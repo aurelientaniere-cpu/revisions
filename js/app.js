@@ -61,7 +61,9 @@ function home() {
   // Les maths n'ont pas d'évaluation : une tuile maths (celle qui en a le plus besoin) reste toujours dans la ligne.
   const maths = lessons.filter((L) => L.category === 'maths');
   const mathsTile = maths.length ? bestLesson(maths) : null;
-  const others = (evals.length ? evals.map((e) => e.L) : toRevise).filter((L) => L !== mathsTile && L.category !== 'maths');
+  const noelCat = CATEGORIES.find((c) => c.id === 'noel');
+  const noelLessons = lessonsOf(noelCat).filter((L) => !isPast(L));
+  const others = (evals.length ? evals.map((e) => e.L) : toRevise).filter((L) => L !== mathsTile && L.category !== 'maths' && !noelLessons.includes(L));
   const top = [...others.slice(0, mathsTile ? 2 : 3), mathsTile].filter(Boolean);
 
   screen(
@@ -82,10 +84,11 @@ function home() {
         h('div', { class: 'row' },
           best ? h('button', { class: 'primary big', onclick: () => start(best) }, '▶ C’est parti !') : null,
           h('button', { class: 'big', onclick: album }, '🃏 Mon album')))),
+    noelLessons.length ? noelBanner(noelCat, noelLessons) : null,
     top.length ? h('h2', {}, evals.length && !mathsTile ? '📅 Bientôt une évaluation' : '⭐ À réviser') : null,
     top.length ? h('div', { class: 'top-lessons' }, top.map((L) => lessonTile(L, true))) : null,
     h('h2', {}, 'Mes matières'),
-    h('div', { class: 'categories' }, CATEGORIES.map(categoryTile)),
+    h('div', { class: 'categories' }, CATEGORIES.filter((c) => c.id !== 'noel' || !noelLessons.length).map(categoryTile)),
   );
   if (newEgg) say(P.newEgg);
 }
@@ -147,6 +150,18 @@ function lessonTile(L, mini = false) {
       h('button', { class: 'primary', onclick: () => start(L) }, due ? '▶ Réviser' : '▶ S’entraîner'),
       mini ? h('button', { class: 'icon', 'aria-label': 'Écouter', onclick: () => listen(L) }, '🎧')
         : h('button', { onclick: () => listen(L) }, '🎧 Écouter')));
+}
+
+// Bandeau d'accueil : les leçons à réviser pendant les vacances (recueil `noel`).
+function noelBanner(cat, list) {
+  const pct = Math.round(list.reduce((a, L) => a + lessonProgress(L), 0) / list.length * 100);
+  return h('button', { class: 'panel noel-banner', style: `--c: ${cat.color}`, onclick: () => category(cat) },
+    h('span', { class: 'emoji' }, cat.emoji),
+    h('span', { class: 'banner-text' },
+      h('span', { class: 'name' }, cat.name),
+      h('span', { class: 'muted' }, `${list.length} leçons à réviser pendant les vacances`),
+      h('span', { class: 'meter' }, h('span', { style: { width: `${pct}%` } }))),
+    h('span', { class: 'go' }, '▶'));
 }
 
 function categoryTile(cat) {

@@ -441,3 +441,9 @@ button.icon { min-height: 56px; min-width: 56px; padding: 8px; font-size: 26px; 
   .tboard.grille .num-choices { gap: 12px; }
   .tboard.grille .choice.num { min-height: 80px; font-size: 40px; }
 }
+
+.noel-banner { display: flex; align-items: center; gap: 16px; width: 100%; margin: 12px 0; padding: 18px 22px; text-align: left; border: 3px solid var(--c); background: color-mix(in srgb, var(--c) 12%, #fff); cursor: pointer; }
+.noel-banner .emoji { font-size: 48px; }
+.noel-banner .banner-text { display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.noel-banner .name { font-size: 26px; font-weight: 700; }
+.noel-banner .go { font-size: 32px; color: var(--c); }
