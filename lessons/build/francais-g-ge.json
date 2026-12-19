@@ -5,7 +5,7 @@
   "noel"
  ],
  "subject": "Français",
- "title": "Écrire g ou ge",
+ "title": "Écrire g ou ge (leçon 9)",
  "subtitle": "Le château de Bonaguil",
  "emoji": "🏰",
  "color": "#8a6d3b",
@@ -1045,7 +1045,7 @@
    "w": 768,
    "h": 768,
    "out_w": 600,
-   "seed": 22
+   "seed": 44
   },
   "chateaux": {
    "prompt": "two medieval stone castles on two green hills, round towers with red flags, high walls and a wooden drawbridge, blue sky, no people",
@@ -1066,7 +1066,7 @@
    "w": 768,
    "h": 768,
    "out_w": 600,
-   "seed": 11
+   "seed": 33
   },
   "larges": {
    "prompt": "a medieval stone castle surrounded by a very wide moat full of blue water, a long wooden bridge crossing the moat, ducks swimming, no people",

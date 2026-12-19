@@ -5,7 +5,7 @@
   "noel"
  ],
  "subject": "Français",
- "title": "Écrire on ou ont",
+ "title": "Écrire on ou ont (leçon 11)",
  "subtitle": "Le jazz : Summertime",
  "emoji": "🎷",
  "color": "#3d5a99",
@@ -932,7 +932,7 @@
    "w": 768,
    "h": 768,
    "out_w": 600,
-   "seed": 22
+   "seed": 55
   },
   "debut": {
    "prompt": "a cute rabbit, a cute turtle and a cute fox standing on the starting line of a running track, a checkered flag raised, sunny meadow",
@@ -974,14 +974,14 @@
    "w": 768,
    "h": 768,
    "out_w": 600,
-   "seed": 22
+   "seed": 44
   },
   "summertime": {
-   "prompt": "a peaceful summer evening by a calm river, a wooden porch with a rocking chair and a cradle, a golden trumpet resting on the chair, fireflies, cotton fields far away, warm sunset sky, no people",
+   "prompt": "a golden trumpet resting on a wooden rocking chair on a porch, evening summer light, a calm river and green fields behind, fireflies, empty scene",
    "w": 768,
    "h": 768,
    "out_w": 600,
-   "seed": 22
+   "seed": 55
   }
  },
  "speech": [

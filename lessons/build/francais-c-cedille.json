@@ -5,7 +5,7 @@
   "noel"
  ],
  "subject": "Français",
- "title": "Écrire c ou ç",
+ "title": "Écrire c ou ç (leçon 12)",
  "subtitle": "Le château de Chambord",
  "emoji": "🏛️",
  "color": "#b5483f",
@@ -1034,14 +1034,14 @@
    "w": 768,
    "h": 768,
    "out_w": 600,
-   "seed": 22
+   "seed": 33
   },
   "palais": {
    "prompt": "an elegant white stone palace with many large windows and a garden with a fountain, a cute fox wearing a green velvet jacket and a small golden crown standing at the big door",
    "w": 768,
    "h": 768,
    "out_w": 600,
-   "seed": 11
+   "seed": 44
   },
   "chateau": {
    "prompt": "a fairytale castle with round towers and pointed blue slate roofs beside a calm river, a stone bridge, a cute orange cat wearing a small blue cape walking on the bridge",
@@ -1055,7 +1055,7 @@
    "w": 768,
    "h": 768,
    "out_w": 600,
-   "seed": 11
+   "seed": 33
   }
  },
  "speech": [

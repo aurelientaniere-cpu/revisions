@@ -5,7 +5,7 @@
   "noel"
  ],
  "subject": "Français",
- "title": "Le pluriel des noms (2)",
+ "title": "Le pluriel des noms (2) (leçon 13)",
  "subtitle": "Les Très Riches Heures du duc de Berry",
  "emoji": "📖",
  "color": "#7a4fb5",
@@ -1053,7 +1053,7 @@
    "w": 768,
    "h": 768,
    "out_w": 600,
-   "seed": 11
+   "seed": 55
   },
   "animaux": {
    "prompt": "a group of cute forest animals sitting together in a sunny clearing, a deer, a fox, a rabbit, a hedgehog and a squirrel, tall trees and ferns around them, no people",
@@ -1084,7 +1084,7 @@
    "seed": 11
   },
   "heures": {
-   "prompt": "a large open medieval illuminated book on a wooden desk, its pages decorated with gold borders, tiny painted castles with blue roofs, horses and birds, a feather quill and small pots of blue and gold paint beside it, soft candle light, no letters",
+   "prompt": "close-up of a medieval painted miniature in gold frame, a colorful countryside scene with a small blue-roofed castle on a hill, riders on horses with falcons, peasants in a field, bright blue sky, only pictures and ornaments, completely blank margins",
    "w": 768,
    "h": 768,
    "out_w": 600,

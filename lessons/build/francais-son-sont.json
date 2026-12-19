@@ -5,7 +5,7 @@
   "noel"
  ],
  "subject": "Français",
- "title": "Écrire son ou sont",
+ "title": "Écrire son ou sont (leçon 10)",
  "subtitle": "Jaune-rouge-bleu",
  "emoji": "🎨",
  "color": "#d6a21f",
@@ -882,7 +882,7 @@
    "w": 768,
    "h": 768,
    "out_w": 600,
-   "seed": 22
+   "seed": 55
   },
   "jour": {
    "prompt": "a sunny morning in the countryside, a big bright sun rising over green hills, a cute rooster standing on a wooden fence, a small farmhouse, clear blue sky",
