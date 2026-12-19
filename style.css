@@ -447,3 +447,5 @@ button.icon { min-height: 56px; min-width: 56px; padding: 8px; font-size: 26px; 
 .noel-banner .banner-text { display: flex; flex-direction: column; gap: 6px; flex: 1; }
 .noel-banner .name { font-size: 26px; font-weight: 700; }
 .noel-banner .go { font-size: 32px; color: var(--c); }
+
+.lesson-num { margin-top: 4px; font-size: 18px; font-weight: 700; color: var(--c); }
